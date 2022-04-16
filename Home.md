@@ -10,13 +10,5 @@ With Mezzmo and Kodi together, Mezzmo is a centralized uPNP server which maintai
 
 With the Mezzmo Kodi addon there is full integration into Kodi and its skins, database and features.  The addon will sync Kodi's database to Mezzmo in the background.  You no longer need to worry about messing with the Kodi database.  It's all taken care of for you.  If you need to build a new client or start over with an existing client, just install Kodi, then the Mezzmo addon and everything else is automatic.  Discovery of new media is automatic in Mezzmo with a full set of customization features for managing the metadata in your library.  
 
-### Mezzmo Metadata Editor
-![Mezzmo Metadata Editor](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_properties.jpg)
-
-### Kodi views
-![](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties.jpg)
-
-![](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties2.jpg)
-
 
 
