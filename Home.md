@@ -6,9 +6,29 @@
 
 Mezzmo Windows is a powerful and flexible media server that lets you stream all your media to your devices and web browsers inside your home and outside your home. Install it onto your PC or laptops and start streaming all your files in minutes!  
 
-With Mezzmo and Kodi together, Mezzmo is a centralized uPNP server which maintains your media libraries in one location but provides a powerful set of tools for metadata scraping, full customization of what each client sees, custom playlists with advanced query tools, full sharing of play counters, bookmarks (resume pointers) and similar with a full set of GUI based tools for easily maintaining your libraries.  Unlike many other uPNP solutions Mezzmo has full metadata support with Kodi.  This is one of many features which sets it apart from the others.
+With Mezzmo and Kodi together, Mezzmo is a centralized uPNP server which maintains your media libraries in one location but provides a powerful set of tools for metadata scraping, full customization of what each client sees, custom playlists with advanced query tools, full sharing of play counters, bookmarks (resume pointers) and similar with a full set of GUI based tools for easily maintaining your libraries.  Unlike many other uPNP solutions Mezzmo has full metadata support with Kodi.  This is one of many features which sets it apart from the others.  Additional features include full subtitle support, preferred audio stream settings, trailers, web based access, support for live streaming, integrated radio station addons and more.  These features are all part of Mezzmo.  For additional information, [click here](http://www.conceiva.com/products/mezzmo/features.asp).
 
 With the Mezzmo Kodi addon there is full integration into Kodi and its skins, database and features.  The addon will sync Kodi's database to Mezzmo in the background.  You no longer need to worry about messing with the Kodi database.  It's all taken care of for you.  If you need to build a new client or start over with an existing client, just install Kodi, then the Mezzmo addon and everything else is automatic.  Discovery of new media is automatic in Mezzmo with a full set of customization features for managing the metadata in your library.  
+
+
+**Mezzmo addon features**
+
+- Kodi 18 and 19 versions with 100% feature parity
+- Play and resume videos
+- Share resume points between other devices through the Mezzmo server
+- Shows media in the sort order from the server
+- More metadata than standard UPnP view with support for most uPNP servers
+- Full Mezzmo and Kodi database synchronization using a background process
+- Automatically stop paused playback user selectable timer
+- Performance statistics and log viewing
+- Option for managing Kodi artwork caching for Mezzmo
+- Modify video watched status in Mezzmo from the Kodi GUI
+- Automatically start on your favorite playlist  
+- Search for media in the server with prior search history
+- Default view modes for Movies, TV Shows and others
+- Play music
+- View Photos manually or with the built-in slideshow viewer
+- Automatic software updates
 
 
 
