@@ -20,19 +20,45 @@ The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ea
 <br> <br>
 
 **PIN to unlock all content** - Entering Mezzmo assigned PIN will override parental controls for this Kodi client <br>
-**Cache Mezzmo images** - Disable Kodi thumbnail caching always during Mezzmo browsing otherwise cache times are updated every 30 minutes.  Disabling can slow down performance.  <br>
+**Cache Mezzmo images** - Disable Kodi thumbnail caching always during Mezzmo browsing otherwise cache times are updated every 30 minutes.  Disabling can slow down performance.  Default is enabled.<br>
 **Kodi DB actor information copy** - Add Mezzmo actor information to Kodi database during playlist browsing.  Automatically disabled by background sync option when enabled and sync is achieved. <br>
 **Add TV Episodes to Kodi DB** - Add Mezzmo TV episodes to the Kodi database.  Default is enabled. <br>
+**Kodi DB Change detection** - Detect Mezzmo metadata changes during playlist browsing.  Automatically disabled by background sync option when enabled and sync is achieved. <br>
+**Mezzmo Background Sync** - Background sync process to keep Mezzmo and Kodi databases in sync.  Automatically disables real time updates when sync is achieved.  Default is normal. <br>
+- Off - Disables background sync process
+- Daily - Just performs once a day full sync between midnight and 6AM  
+- Normal - Hourly sync of 1/6th of the Mezzmo database.  Cycles through all Mezzmo records every 6 hours and checks newest records every hour.  Also performs daily sync.
+- Newest - Checks newest 400 Mezzmo records every hour and performs daily sync. 
 
-
-<br>
+**Automatic background Sync** - Kodi automatically manages the Mezzmo Background Sync setting based upon the sync state with Mezzmo.  Default is disabled but recommend enabling once you are comfortable with the background sync process. <br>
+**Mezzmo Duplicate Logging** -  Logs duplicate entries in the Mezzmo database to the Kodi logfile during daily sync process (Midnight to 6AM). A handy feature to keep your Mezzmo database clean.  A duplicate entry is two or more video titles with the exact same name.  <br>
+**Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Enable to see performance stats. <br>
+**Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br>
+**Kodi DB clear Mezzmo data on startup** - The daily sync process clears all Mezzmo data in the Kodi database and rebuilds it each day.  This option will clear it immediately.  The sync process will rebuild it, if enabled. 
+<br> <br>
 
 ### View
 
+The Mezzmo Kogi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
+
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/addon_settings3.jpg" width="90%" height="90%"> 
+<br> <br>
+
+**Only Show Mezzmo Servers** - The Mezzmo addon works with many other uPNP servers.  Disabling this will display all uPNP servers found.  Default is enabled. <br>
+**Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
+**Automatic Slideshow Viewer** - Enable slideshow viewer when browsing pictures.  When enabled a prompt will be displayed asking if the pictures should be shown using a slideshow viewer.  Default is enabled. <br>
+**View settings** - You can set your view preferences by skin (Estuary, Confluence, Aeon Nox 5).  If you don't see your skin use Confluence, which is also the default mapping.  The Mezzmo Kodi addon will detect the various media types and present them with the view mapping selected for each type.  If a playlist has mixed media types then the view will be based upon the last item in the list. <br> <br>
 
 
 ### Search
 
+Mezzmo offers a wide range of search capabilities from the Kodi addon.  These settings help you customize your searches.  
 
+<br>
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/addon_settings4.jpg" width="90%" height="90%"> 
+<br> <br>
+
+**Search History 0-30 (searches)** - Number of prior search histories to retain for quick searching.  Default is 10. <br>
+The remaining settings allow selecting which media types and metadata elements will be included in searches.
+<br> <br> <br>  
+
