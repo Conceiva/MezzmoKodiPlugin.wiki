@@ -26,7 +26,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and its skins, da
 - Automatically start on your favorite playlist  
 - Search for media in the server with prior search history
 - Default view modes for Movies, TV Shows and others
-- Play music
+- Play music with a resume playback capability
 - View Photos manually or with the built-in slideshow viewer
 - Automatic software updates
 
