@@ -1,8 +1,9 @@
 ### Mezzmo Main GUI
-![](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_main.jpg)
+
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_main.jpg" width="40%" height="40%"> 
 
 ### Mezzmo Metadata Editor
-![Mezzmo Metadata Editor](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_properties.jpg)
+
 
 ### Kodi views
 ![](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_video.jpg)
