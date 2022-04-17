@@ -1,6 +1,6 @@
 ### Mezzmo Main GUI
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_main.jpg" width="70%" height="70%"> 
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_main.jpg" width="90%" height="90%"> 
 
 ### Mezzmo Metadata Editor
 
@@ -8,10 +8,10 @@
 
 ### Kodi views
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_main.jpg" width="70%" height="70%"> 
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_main.jpg" width="90%" height="90%"> 
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_video.jpg" width="70%" height="70%"> 
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_video.jpg" width="90%" height="90%"> 
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties.jpg" width="70%" height="70%"> 
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties.jpg" width="90%" height="90%"> 
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties3.jpg" width="70%" height="70%"> 
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties3.jpg" width="90%" height="90%"> 
