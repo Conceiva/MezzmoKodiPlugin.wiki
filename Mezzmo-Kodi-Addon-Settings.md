@@ -26,8 +26,8 @@ The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ea
 
 
 <br>
-### View
 
+### View
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/addon_settings3.jpg" width="90%" height="90%"> 
 
