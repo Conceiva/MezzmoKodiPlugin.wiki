@@ -25,9 +25,9 @@ The Mezzmo Kodi Addon creates additional context menu items for playlists, folde
 **Mezzmo Mark Watched** - Sets Mezzmo and Kodi play counters to 1 for the selected item.  <br>
 **Mezzmo Mark Unwatched**  -   Sets Mezzmo and Kodi play counters to 0 and clears the last played time and bookmark / resume position for the selected item.   <br>
 
-All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position.  A better option for resetting the resume position with Mezzmo is to start teh video and go to where you want in the file.  Mezzmo automatically picks up the correct resume position when you stop / pause a file or saves it every 30 seconds to Mezzmo while a video or music file is playing.   
+All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position.  A better option for resetting the resume position with Mezzmo is to start the video and go to where you want in the file.  Mezzmo automatically picks up the correct resume position when you stop / pause a file or saves it every 30 seconds to Mezzmo while a video or music file is playing.   
 
-For music files there is an extra resume playback capability not currently available in native Kodi.  The addon with Mezzmo brings you this additional capability.  Great when lisetning to long tracks like audiobooks and similar.
+For music files there is an extra resume playback capability not currently available in native Kodi.  The addon with Mezzmo brings you this additional feature.  Great when listening to long tracks like audiobooks and similar.
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/item_context2.jpg" width="90%" height="90%"> <br>
 
