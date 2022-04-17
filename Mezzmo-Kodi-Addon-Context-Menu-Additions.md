@@ -11,9 +11,9 @@ The Mezzmo Kodi Addon creates additional context menu items for playlists, folde
 **Search** - Opens search dialog or search history (f enabled in settings) to allow searching of any content in your Mezzmo library. <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 **Mezzmo Clear Autostart** - Will be displayed when the autostart feature has been enabled on a playlist or folder. <br>
-**Mezzmo Set Autostart** - Will be displayed when the autostart feature hasn't been enabled.  Enabling autostart on a playlist or folder tells the Mezzmo Kodi Addon to immediately go to the selected folder / playlist upon starting.When you enable autostart, it will bring up a confirmation box like this.   <br> 
+**Mezzmo Set Autostart** - Will be displayed when the autostart feature hasn't been enabled.  Enabling autostart on a playlist or folder tells the Mezzmo Kodi Addon to immediately go to the selected folder / playlist upon starting.When you enable autostart, it will bring up a confirmation box like this.   **Note** - If you have a problem selecting the proper playlist / folder for autostart, try doing a refresh first of your current folder / playlist and then try Mezzmo Set Autostart again.<br> 
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/folder_context3.jpg" width="90%" height="90%"> <br> <br>
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/folder_context2.jpg" width="90%" height="90%"> <br> <br>
 
 
 **Individual Item Context Menu Additions**
