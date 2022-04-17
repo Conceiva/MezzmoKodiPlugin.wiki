@@ -1,9 +1,11 @@
 ## Mezzmo Kodi Addon Installation, Updates and Support
 
 ### Installation
+Using the Mezzmo and the Kodi addon is a simple process:
 
-Installation of the Mezzmo Kodi addon is as simple as downloading from GitHub and installing from the zipfile in Kodi.  Detailed instructions can be [found here](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_for_kodi_user_guide#installing_the_mezzmo_for_kodi_add-on_into_your_kodi_setup) . <br>
-Installation of Mezzmo itself can be [found here](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting) on the Mezzmo website.
+1. Install Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting) .
+2. Import your video, music and pictures into Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#adding_files_into_mezzmo)  [Supported media types.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#supported_formats)
+3. Installation of the Mezzmo Kodi addon is as simple as downloading from [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin) and installing from the zipfile in Kodi.  Detailed instructions can be [found here](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_for_kodi_user_guide#installing_the_mezzmo_for_kodi_add-on_into_your_kodi_setup) .
 <br> <br>
 
 ### Updates
