@@ -19,7 +19,7 @@ When duplicate logging is enabled you can see a history of all duplicate video f
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/logs4.jpg" width="90%" height="90%"> <br> <br>
 
-The general logs record everything else not covered above that the addon does and minotors includint the cache process, media starts / stops, addon startups / shutdowns and more.  
+The general logs record everything else not covered above that the addon does and monitors including the cache process, media starts / stops, addon startups / shutdowns and more.  
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/logs5.jpg" width="90%" height="90%"> <br> 
 
