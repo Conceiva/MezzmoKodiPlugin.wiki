@@ -59,6 +59,6 @@ Mezzmo offers a wide range of search capabilities from the Kodi addon.  These se
 <br> <br>
 
 **Search History 0-30 (searches)** - Number of prior search histories to retain for quick searching.  Default is 10. <br>
-The remaining settings allow selecting which media types and metadata elements will be included in searches.
+The remaining settings allow selecting which media types and metadata elements will be included in searches.  Searches can be initiated from the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions) on any folder or playlist. 
 <br> <br> <br>  
 
