@@ -12,8 +12,14 @@ Last updated April 18, 2022
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  it's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
 
+**Q.** Does the Mezzmo Kodi addon require Internet connectivity > <br>
+**A.** It isn't required but is desired mainly for Mezzmo Kodi addon automatic updates (although these can done locally) and for playing trailers on the Internet.  Mezzmo needs Internet for metadata scraping but nothing else.  Artwork and such is served from the Mezzmo server and cached by Kodi. Artwork cache expiration with the Mezzmo Kodi addon can be immediate or every 30 minutes, depending upon the addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).
+
 **Q.** Will Mezzmo and the Mezzmo Kodi addon support my large library ? <br>
 **A.**  Mezzmo has been tested with up to 500,000 items in its database and over 500TB in media content.  The Mezzmo Kodi Addon has been tested up to 17,000 videos and over 70,000 actors / actresses being written to the Kodi DB.  The Mezzmo Kodi addon should be able to support any library up to the ability of Kodi to render the number of items via Python.  If you have specific questions, please reach out in the [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support).
+
+**Q.** How many Kodi and non-Kodi clients can Mezmo stream concurrently ? <br>
+**A.** There are no built-in limits but Mezzmo has been tested streaming 8 concurrent Blu-Ray quality full bitrate streams (over 350mbps) with no issues.  The only known limitation is the speed of the LAN interface on the Mezzmo server.
 
 **Q.** Does the Mezzmo Kodi Addon interfere or interact with any other Kodi addons ? <br>
 **A.** By design the addon should not interfere with any other Kodi addons.  Some of its functionality can be used to replace a number of your current addons thereby reducing your Kodi complexity and overall maintenance.  As with any software installation, it is suggested that you backup your Kodi databases prior to installation.  The addon cannot account for every Kodi addon possibility, especially ones which write to the Kodi database.
@@ -32,6 +38,9 @@ Last updated April 18, 2022
 
 **Q.** What is the overhead when running the Mezzmo Kodi addon ? <br>
 **A.** The addon has been optimized to run as fast as possible under Kodi and minimize the overhead and resource requirements.  For example the background sync process runs in the background and disables real time checking / updates of Mezzmo media when sync is achieved.  The addon also maintains a separate database which tracks [overall performance](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) when browsing your Mezzmo library.  With this you can see the performance of your Kodi client working with Mezzmo.
+
+**Q.** What databases in Kodi does the Kodi Mezzmo Addon sync to  ? <br>
+**A.** Currently just the Video database.  Most of the content seen when browsing a Mezzmo srver comes from the Mezzmo server and not Kodi itself, this includes artwork.  The video database sync is to support things like actor look-ups and similar functionality in Kodi. Syncing the music database has been tested a few times but due to Kodi's limited music support and the signifiant support for music in Mezzmo, there was no perceived value in syncing the music database.  This can be reexamined if there is enough demand.  Kodi doesn't have a picture database to sync.    
 
 **Q.** Does the Mezzmo Kodi interface create its own interfaces in Kodi ?  <br>
 **A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library.
@@ -60,8 +69,8 @@ Last updated April 18, 2022
 
 ### Features and Functionality
 
-**Q.** What kind of media content is support by Mezzmo and the Mezzmo Kodi addon  <br>
-**A.** Almost all kinds of video, audio and picture content is support.  For a complete list see the Mezzmo website for [containers](http://www.mezzmo.com/wiki/doku.php?id=supported_container_formats) and media type support or contact Mezzmo [support](http://www.conceiva.com/support/default.asp) if you have questions.
+**Q.** What kind of media content is supported by Mezzmo and the Mezzmo Kodi addon  <br>
+**A.** Almost all kinds of video, audio and picture content is supported.  For a complete list see the Mezzmo website for [containers](http://www.mezzmo.com/wiki/doku.php?id=supported_container_formats) and media type support or contact Mezzmo [support](http://www.conceiva.com/support/default.asp) if you have questions.
 
 **Q.** What about H265 and bitstream audio ? <br>
 **A.** Both are fully supported, including at 4K at full UHD bitrates with no stuttering or often seen similar issues.  
