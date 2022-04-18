@@ -19,13 +19,16 @@ Last updated April 18, 2022
 **A.** By design the addon should not interfere with any other Kodi addons.  Some of its functionality can be used to replace a number of your current addons thereby reducing your Kodi complexity and overall maintenance.  As with any software installation, it is suggested that you backup your Kodi databases prior to installation.  The addon cannot account for every Kodi addon possibility, especially ones which write to the Kodi database.
 
 **Q.** Can I test Mezzmo and the Mezzmo Kodi Addon with my existing MySQL, MariaDB or similar installation ? <br>
-**A.** Yes, and this is recommended in you are wanting to migrate so that you can see the side-by-side improvements.  All you need to do is install the Mezzmo server software, point it at your existing library files, let it import them into its library and then install the Mezzmo Kodi client.  You can [look here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-overview) to see a better overview of how it works and can run in parallel.  There will be a little time up front to build your library and likely play with its organization, now that you'll have a set of powerful tools to customize your layout but you'll free up a lot of time previously spent managing Kodi clients, metadata importing and many other issues often encountered with these other solutions.
+**A.** Yes, and this is recommended if you are wanting to migrate so that you can see the side-by-side improvements.  All you need to do is install the Mezzmo server software, point it at your existing library files, let it import them into its library and then install the Mezzmo Kodi client.  You can [look here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-overview) to see a better overview of how it works and can run in parallel.  There will be a little time up front to build your library and likely play with its organization, now that you'll have a set of powerful tools to customize your layout but you'll free up a lot of time previously spent managing Kodi clients, metadata importing and many other issues often encountered with these other solutions.
 
 **Q.** Why does the Mezzmo Kodi Addon write to the Kodi database ?  <br>
 **A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.
 
 **Q.** How does the Mezzmo Kodi Addon keep is data separate in the Kodi database ? <br>
-**A.** The Kodi database has a table called path.  In this table are specific unique entries created by for Mezzmo servers and content by the addon.  All other Mezzmo data in the Kodi database are linked back to these unique entries.  All otehr Kodi DB data is ignored by the addon.
+**A.** The Kodi database has a table called path.  In this table are specific unique entries created by for Mezzmo servers and content by the addon.  All other Mezzmo data in the Kodi database are linked back to these unique entries.  All other Kodi DB data is ignored by the addon.
+
+**Q.** Will the background sync process impact the performance of my Kodi client ? <br>
+**A.** No.  The Mezzmo Kodi addon monitors the Kodi client.  Even though the background sync process has been tested while playing hit bitrate videos, if a file is playing it will skip the sync process for that interval.  You will be able to see this and the status of all background sync processing in the sync [log viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics). 
 
 **Q.** What is the overhead when running the Mezzmo Kodi addon ? <br>
 **A.** The addon has been optimized to run as fast as possible under Kodi and minimize the overhead and resource requirements.  For example the background sync process runs in the background and disables real time checking / updates of Mezzmo media when sync is achieved.  The addon also maintains a separate database which tracks [overall performance](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) when browsing your Mezzmo library.  With this you can see the performance of your Kodi client working with Mezzmo.
@@ -34,7 +37,7 @@ Last updated April 18, 2022
 **A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library.
 
 **Q.** Will the Mezzmo Kodi addon work with my current skin ? <br>
-**A.** Yes, the Mezzmo Kodi addon has no skin requirements and is designed to play nice with all skins.  It has the ability to manage views centrally by content type which can greatly improve your viewing experience and simplify managing Kodi views.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for more details.  
+**A.** Yes, the Mezzmo Kodi addon has no skin requirements and is designed to play nicely with all skins.  It has the ability to manage views centrally by content type which can greatly improve your viewing experience and simplify managing Kodi views.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for more details.  
 
 **Q.** Why isn't the Mezzmo Kodi Addon available via the Kodi repository ? <br>
 **A.** The current Kodi Repository [standards](https://kodi.wiki/view/Add-on_rules) do not allow for submitting Python addons which leverage direct database access and suggests using JSON RPC calls.  This method of accessing the Kodi database is too slow, not extensive enough and would cause issues with the Mezzmo Kodi addon.  This issue has been acknowledged by Team Kodi.
@@ -42,8 +45,8 @@ Last updated April 18, 2022
 **Q.** Where can I get the latest versions of the Mezzmo Kodi addon ? <br>
 **A.** The latest versions of the addon can always be found on [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin).
 
-**Q.** If the Kodi Mezzmo Addon is not in the Kodi Repository, how do II get updates ? <br>
-**A.** Starting with versions 1.1.4.4 and 2,1,4,4 the addon will do automatic updates against GitHub.  This is a standard third party repository feature in Kodi.  Note that automatic updates must be enabled in Kodi for this to work.  Otherwise you can download the latest versions from [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin) .
+**Q.** If the Kodi Mezzmo Addon is not in the Kodi Repository, how do I get updates ? <br>
+**A.** Starting with versions 1.1.4.4 and 2.1.4.4 the addon will do automatic updates against GitHub.  This is a standard third party repository feature in Kodi.  Note that automatic updates must be enabled in Kodi for this to work.  Otherwise you can download the latest versions from [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin) .
 
 **Q.** Are there plans to stop development on the Kodi 18 version of the Mezzmo Kodi addon ? <br>
 **A.** Not at this time but this could change in the future if it became very difficult to maintain feature parity between the various versions of Kodi.
