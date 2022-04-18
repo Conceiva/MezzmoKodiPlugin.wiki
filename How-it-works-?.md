@@ -18,13 +18,11 @@ Mezzmo provides a rich set of tools via its Media Devices function to control wh
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing3.jpg" width="70%" height="70%"> <br> 
 
 In this example Mezzmo has been configured just to serve 3 playlists to the specified Kodi client. 
-
 <br>
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing1.jpg" width="70%" height="70%"> <br>
 
 And here you see Kodi with the 3 playlists in the order specified.  This is just an example of the power of Mezzmo.  
-<br>
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing2.jpg" width="70%" height="70%"> <br>
 
