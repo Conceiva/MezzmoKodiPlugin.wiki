@@ -63,7 +63,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 **A.** Yes, you should be able to.  Please see the Mezzmo Kodi Addon with PVR Wiki [page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-with-PVRs) for more specific details.
 
 **Q.** How do I manage resume points ? <br>
-**A.** With Mezzmo and the Mezzmo Kodi addon, it is all automatic.  No more extra resume point addons should be required. While a file is playing the Mezzmo Kodi addon stores the resume point on the Mezzmo server every 30 seconds, just in case a Kodi client hangs, is rebooted etc.  In addition any time a file is paused or stopped, the resume point is stored immediately.  
+**A.** With Mezzmo and the Mezzmo Kodi addon, it is all automatic.  No more extra resume point addons should be required. While a file is playing the Mezzmo Kodi addon stores the resume point on the Mezzmo server every 30 seconds, just in case a Kodi client hangs, is rebooted etc.  In addition anytime a file is paused or stopped, the resume point is stored immediately.  When a file plays to the end the resume point is cleared.
 
 **Q.** How do I share resume points across Kodi clients ? <br>
 **A.** This is handled via a one time simple setting in your Mezzmo configuration.  Please see [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) for more details.
