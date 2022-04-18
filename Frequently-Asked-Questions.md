@@ -72,6 +72,9 @@ Last updated April 18, 2022
 **Q.** Can I still use my Kodi PVR ? <br>
 **A.** Yes, you should be able to.  Please see the Mezzmo Kodi Addon with PVR Wiki [page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-with-PVRs) for more specific details.
 
+**Q.** Do I still need my Kodi trailer addon ? <br>
+**A.** Trailer support is automatic with Mezzmo.  [Trailers](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/trailers1.jpg) will be scraped with the other metadata by Mezzmo.  There is one limitation if videos have multiple trailers then only the first one will be presented in Kodi.  If there is enough demand to revisit this limitation, it could be added into Mezzmo and the Mezzmo Kodi addon.
+
 **Q.** How do I manage resume points ? <br>
 **A.** With Mezzmo and the Mezzmo Kodi addon, it is all automatic.  No more extra resume point addons should be required. While a file is playing the Mezzmo Kodi addon stores the resume point on the Mezzmo server every 30 seconds, just in case a Kodi client hangs, is rebooted etc.  In addition anytime a file is paused or stopped, the resume point is stored immediately.  When a file plays to the end the resume point is cleared.
 
