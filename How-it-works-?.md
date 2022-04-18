@@ -20,10 +20,10 @@ And here you see Kodi with the 3 playlists in the order specified.  This is just
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing2.jpg" width="60%" height="60%"> <br>
 
-All metadata, artwork and media is sharable across all Kodi clients.  Mezzmo includes a builtin web server for local or remote / Internet based access to your media.  Resume points / bookmarks are also globally sharable.  By default they are local to each client.
+All metadata, artwork and media is sharable across all Kodi clients.  Mezzmo includes a builtin web server for local or remote / Internet based access to your media.  
 
 ### Resume Point Sharing
-
+Resume points / bookmarks are also globally sharable.  By default they are local to each client. <br> 
 To make your resume points / bookmarks global you need to edit the mezzmomediaserver.ini file. <br> 
 It is typically located in:  /users/{user}/appdata/local/conceiva/mezzmo <br>
 
