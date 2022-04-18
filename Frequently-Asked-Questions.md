@@ -42,8 +42,8 @@ Last updated April 18, 2022
 **Q.** What databases in Kodi does the Kodi Mezzmo Addon sync to  ? <br>
 **A.** Currently just the Video database.  Most of the content seen when browsing a Mezzmo server playlist comes from the Mezzmo server and not Kodi itself, this includes artwork.  The video database sync is to support things like actor look-ups and similar functionality in Kodi. Syncing the music database has been tested a few times but due to Kodi's limited music support and the significant support for music in Mezzmo, there was no perceived value in syncing Mezzmo the Kodi music database.  This can be reexamined if there is enough demand.  Kodi doesn't have a picture database to sync.    
 
-**Q.** Does the Mezzmo Kodi interface create its own interfaces in Kodi ?  <br>
-**A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library.
+**Q.** Does the Mezzmo Kodi addon create its own interfaces in Kodi ?  <br>
+**A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library in Kodi.
 
 **Q.** Will the Mezzmo Kodi addon work with my current skin ? <br>
 **A.** Yes, the Mezzmo Kodi addon has no skin requirements and is designed to play nicely with all skins.  It has the ability to manage views centrally by content type which can greatly improve your viewing experience and simplify managing Kodi views.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for more details.  
