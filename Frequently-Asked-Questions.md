@@ -72,7 +72,7 @@ Last updated April 18, 2022
 **Q.** What kind of media content is supported by Mezzmo and the Mezzmo Kodi addon  <br>
 **A.** Almost all kinds of video, audio and picture content is supported.  For a complete list see the Mezzmo website for [containers](http://www.mezzmo.com/wiki/doku.php?id=supported_container_formats) and media type support or contact Mezzmo [support](http://www.conceiva.com/support/default.asp) if you have questions.
 
-**Q.** What about H265 and bitstream audio ? <br>
+**Q.** What about h265 and bitstream audio ? <br>
 **A.** Both are fully supported, including at 4K at full UHD bitrates with no stuttering or often seen similar issues.  
 
 **Q.** What about gapless audio ? <br>
