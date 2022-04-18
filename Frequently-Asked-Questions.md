@@ -1,7 +1,8 @@
 Mezzmo and Kodi together offer a powerful combination of capabilities to maximize your media viewing experience.  This FAQ page is focused on answering questions related to the Mezzmo Kodi Addon and Kodi integration with Mezzmo.  For Mezzmo specific questions or questions related to non-Kodi clients, please see the [Mezzmo FAQ](http://www.conceiva.com/products/mezzmo/faqs.asp) page. 
 
 
-**This page is still under development with additional questions being added daily.  Please check back often.**
+**This page is still under development with additional questions being added daily.  Please check back often.**  <br>
+Last updated April 18, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
