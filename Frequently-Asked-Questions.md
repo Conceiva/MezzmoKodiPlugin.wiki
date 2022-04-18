@@ -61,7 +61,7 @@ Last updated April 18, 2022
 **A.** Not at this time but this could change in the future if it became very difficult to maintain feature parity between the various versions of Kodi.
 
 **Q.** A number of Kodi addons have seen development wane or stop.  Is the Mezzmo Kodi addon being actively developed ? <br>
-**A.** Yes, the development activity has been continuous and was one of the primary reasons for adding the automatic update capability.  For a complete history of development activities please see the [readne,txt](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) file
+**A.** Yes, the development activity has been continuous and was one of the primary reasons for adding the automatic update capability.  For a complete history of development activities please see the [readme.txt](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) file
 
 **Q.** How do I get help ? <br>
 **A.** The Mezzmo Kodi addon has two support forums, one of Kodi and another on Mezzmo.  Please see [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) for more details.
