@@ -1,6 +1,7 @@
 Mezzmo and Kodi together offer a powerful combination of capabilities to maximize your media viewing experience.  This FAQ page is focused on answering questions related to the Mezzmo Kodi Addon and Kodi integration with Mezzmo.  For Mezzmo specific questions or questions related to non-Kodi clients, please see the [Mezzmo FAQ](http://www.conceiva.com/products/mezzmo/faqs.asp) page. 
 
-<br>
+
+**This page is still under development with additional questions being added daily.  Please check back often.**
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -25,10 +26,10 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 **Q.** Does the Mezzmo Kodi interface create its own interfaces in Kodi ?  <br>
 **A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library.
 
-Q. Will the Mezzmo Kodi addon work with my current skin ? <br>
-A. Yes, the Mezzmo Kodi addon has no skin requirements and is designed to play nice with all skins.  It has the ability to manage views centrally by content type.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for more details.  
+**Q.** Will the Mezzmo Kodi addon work with my current skin ? <br>
+**A.** Yes, the Mezzmo Kodi addon has no skin requirements and is designed to play nice with all skins.  It has the ability to manage views centrally by content type which can greatly improve your viewing experience and simplify managing Kodi views.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for more details.  
 
-
+<br> <br> <br>
 
  
    
