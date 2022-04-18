@@ -68,6 +68,19 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 **Q.** How do I share resume points across Kodi clients ? <br>
 **A.** This is handled via a one time simple setting in your Mezzmo configuration.  Please see [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) for more details.
 
+**Q.** Does the resume point feature have a look-back / rewind feature ? <br>
+**A.** Yes, this is a setting in the Mezzmo Kodi addon where you can rewind back up to 30 seconds prior to where you paused watching.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) for more details on the addon settings.
+
+**Q.** Can I stop paused playback after a certain amount of time ? And activate the Kodi screen saver ? <br>
+**A.** You can stop paused playback of video and music with the Mezzmo Kodi addon.  The Pause Autostop addon [setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) allows adjustment from 0-60 minutes in 5 minute intervals.  Activation of the screensaver isn't currently supported but could be added upon request.  You can also use the more full featured Kodi [Autostop addon](https://github.com/xbmc/repo-scripts/tree/matrix/service.autostop) which is written from the  same code but has more features, including screensaver activation.  Note that the Autostop addon is only available for Kodi 19.  
+
+**Q.** What about streaming radio station addons ? <br>
+**A.** Like PVR addons, streaming radio addons should work fine with Mezzmo and the Mezzmo Kodi addon.  However, you might want to look at the radio station [plugins](http://www.mezzmo.com/wiki/doku.php?id=channels) available in Mezzmo.   Here's an [example](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/radio1.jpg) of the iHeart radio channel being added to a Mezzmo library.  This channel provides access to all iHeart streaming radio stations with [categories](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/radio2.jpg) for genre, geography etc.
+
+
+
+
+
 
 
 <br> <br> <br>
