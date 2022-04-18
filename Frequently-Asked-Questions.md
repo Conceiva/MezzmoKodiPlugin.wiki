@@ -18,6 +18,9 @@ Last updated April 18, 2022
 **Q.** Does the Mezzmo Kodi Addon interfere or interact with any other Kodi addons ? <br>
 **A.** By design the addon should not interfere with any other Kodi addons.  Some of its functionality can be used to replace a number of your current addons thereby reducing your Kodi complexity and overall maintenance.  As with any software installation, it is suggested that you backup your Kodi databases prior to installation.  The addon cannot account for every Kodi addon possibility, especially ones which write to the Kodi database.
 
+**Q.** Can I test Mezzmo and the Mezzmo Kodi Addon with my existing MySQl or MariaDB installation ? <br>
+**A.** Yes, and this is recommended in you are wanting to migrate so that you can see the side-by-side improvements.  All you need to do is install the Mezzmo server software, point it at your existing library files, let it import them into its library and then install the Mezzmo Kodi client.  You can [look here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-overview) to see a better overview of how it works and can run in parallel.  There will be a little time up front to build your library and likely play with its organization, now that you'll have a set of powerful tools to customize your layout but you'll free up a lot of time previously spent managing Kodi clients, metadata importing and many other issues often encountered with these other solutions.
+
 **Q.** Why does the Mezzmo Kodi Addon write to the Kodi database ?  <br>
 **A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.
 
