@@ -9,7 +9,7 @@ The performance statistics maintain a history of your Mezzmo browsing measuring 
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/logs2.jpg" width="90%" height="90%"> <br> <br>
 
-The Mezzmo Kodi Addon Sync logs record all sync activities.  THis aloows quick viewing of the health and status of the background Mezzmo sync process.
+The Mezzmo Kodi Addon sync logs record all sync activities.  This allows quick viewing of the health and status of the background Mezzmo sync process.
 
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/logs3.jpg" width="90%" height="90%"> <br> <br>
