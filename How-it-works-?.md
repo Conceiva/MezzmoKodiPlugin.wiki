@@ -7,7 +7,13 @@ Mezzmo Windows is a powerful and flexible media server that lets you stream all 
 
 <br>  
 
-It provides a centralized way to manage all of your media and serve to Kodi and non-Kodi clients.  Mezzmo supports many different [types of media](http://www.conceiva.com/products/mezzmo/formatsupport.asp) and provides full control of what each client sees. <br>
+It provides a centralized easier and more secure way to manage all of your media.  Mezzmo can serve media content to Kodi and non-Kodi clients, including web clients via its internal web server.  Mezzmo supports many different [types of media](http://www.conceiva.com/products/mezzmo/formatsupport.asp) and provides full control of what each client sees. With Mezzmo you no longer have to manage complex SMB shares to all of your clients.  This is more simple and secure, since only Mezzmo will be accessing remote content on NAS or other SMB devices.  If all of your content is already on a server / PC / laptop with internal or USB attached storage then SMB mounts go away.  <br>
+
+Media scraping, resume point management, trailers and many other common Kodi features that often require a list of addons, all can go away and be centrally managed by Mezzmo features.  The Mezzmo Kodi addon was designed to play nice with other Kodi addons and since Mezzmo doesn't leverage existing SMB mounts and similar you can test Mezzmo with the Mezzmo Kodi Addon in parallel with existing SMB mount or MySQL solutions to see the difference.  While the Mezzmo Kodi addon tracks its own data inside of the Kodi database, it cannot account for all other possible Kodi addons which may not play as nicely.  It is recommended that you backup your Kodi clients before deploying the Mezzmo Kodi Addon.  However, there have not been any recently reported issues with this. <br>
+
+### Managing Sharing
+
+Mezzmo provides a rich set of tools via its Device Manager function to control what clients see and can access within Mezzmo, including parental controls.  For a complete description of device sharing, please see the [Mezzmo website](http://www.mezzmo.com/wiki/doku.php?id=device_settings).  
 
 In this example Mezzmo has been configured just to serve 3 playlists to the specified Kodi client. 
 
