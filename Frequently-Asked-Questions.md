@@ -48,6 +48,28 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 **A.** The Mezzmo Kodi addon has two support forums, one of Kodi and another on Mezzmo.  Please see [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) for more details.
 
 
+### Features and Functionality
+
+**Q.** What kind of media content is support by Mezzmo and the Mezzmo Kodi addon  <br>
+**A.** Almost all kinds of video, audio and picture content is support.  For a complete list see the Mezzmo website for [containers](http://www.mezzmo.com/wiki/doku.php?id=supported_container_formats) and media type support or contact Mezzmo [support](http://www.conceiva.com/support/default.asp) if you have questions.
+
+**Q.** What about H265 and bitstream audio ? <br>
+**A.** Both are fully supported, including at 4K at full UHD bitrates with no stuttering or often seen similar issues.  
+
+**Q.** What about gapless audio ? <br>
+**A.** Mezzmo lets you create music tracks and stream them with gapless playback to your devices. Simply select a set of music files and create a Gapless Multi-File. Mezzmo will stream them to your device without any gaps for seamless playback. MP3, FLAC, OGG and WAV audio formats supported.
+
+**Q.** Can I still use my Kodi PVR ? <br>
+**A.** Yes, you should be able to.  Please see the Mezzmo Kodi Addon with PVR Wiki [page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-with-PVRs) for more specific details.
+
+**Q.** How do I manage resume points ? <br>
+**A.** With Mezzmo and the Mezzmo Kodi addon, it is all automatic.  No more extra resume point addons should be required. While a file is playing the Mezzmo Kodi addon stores the resume point on the Mezzmo server every 30 seconds, just in case a Kodi client hangs, is rebooted etc.  In addition any time a file is paused or stopped, the resume point is stored immediately.  
+
+**Q.** How do I share resume points across Kodi clients ? <br>
+**A.** This is handled via a one time simple setting in your Mezzmo configuration.  Please see [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) for more details.
+
+
+
 <br> <br> <br>
 
  
