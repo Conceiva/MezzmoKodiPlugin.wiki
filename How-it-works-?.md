@@ -13,18 +13,20 @@ Media scraping, resume point management, trailers and many other common Kodi fea
 
 ### Managing Sharing
 
-Mezzmo provides a rich set of tools via its Device Manager function to control what clients see and can access within Mezzmo, including parental controls.  For a complete description of device sharing, please see the [Mezzmo website](http://www.mezzmo.com/wiki/doku.php?id=device_settings).  
+Mezzmo provides a rich set of tools via its Device Manager function to control what clients see and can access within Mezzmo, including parental controls.  For a complete description of device sharing, please see the [Mezzmo website](http://www.mezzmo.com/wiki/doku.php?id=device_settings). 
+
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing3.jpg" width="60%" height="60%"> <br> 
 
 In this example Mezzmo has been configured just to serve 3 playlists to the specified Kodi client. 
 
 <br>
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing1.jpg" width="60%" height="60%"> <br>
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing1.jpg" width="60%" height="70%"> <br>
 
 And here you see Kodi with the 3 playlists in the order specified.  This is just an example of the power of Mezzmo.  
 <br>
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing2.jpg" width="60%" height="60%"> <br>
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing2.jpg" width="60%" height="70%"> <br>
 
 All metadata, artwork and media is sharable across all Kodi clients.  Mezzmo includes a builtin web server for local or remote / Internet based access to your media.  
 
