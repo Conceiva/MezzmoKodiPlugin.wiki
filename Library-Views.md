@@ -1,5 +1,5 @@
 Here are some various views of a library in Mezzmo and in Kodi.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.   There are also a rich set of playlist builders including Smart playlists and Active playlists.  These allow you to build your own specific playlists based upon a powerful set of database query tools.  In addition you can customize 
-the sorting order of titles, add keywords for creating your own centralized favorites, customize how your titles appear in Kodi and much more.  See the [official Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
+the sorting order of titles, add keywords for creating your own centralized favorites, customize how your titles appear in Kodi and much more.  See the [Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
 
 ### Mezzmo Main GUI
 
