@@ -29,7 +29,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 **Q.** Will the Mezzmo Kodi addon work with my current skin ? <br>
 **A.** Yes, the Mezzmo Kodi addon has no skin requirements and is designed to play nice with all skins.  It has the ability to manage views centrally by content type which can greatly improve your viewing experience and simplify managing Kodi views.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for more details.  
 
-**Q.** Why isn't the Mezzmo Kodi Addon available via the Kodi repository ?
+**Q.** Why isn't the Mezzmo Kodi Addon available via the Kodi repository ? <br>
 **A.** The current Kodi Repository [standards](https://kodi.wiki/view/Add-on_rules) do not allow for submitting Python addons which leverage direct database access and suggests using JSON RPC calls.  This method of accessing the Kodi database is too slow, not extensive enough and would cause issues with the Mezzmo Kodi addon.  This issue has been acknowledged by Team Kodi.
 
 **Q.** Where can I get the latest versions of the Mezzmo Kodi addon ? <br>
