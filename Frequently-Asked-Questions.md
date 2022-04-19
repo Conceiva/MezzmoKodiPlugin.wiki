@@ -146,7 +146,10 @@ Last updated April 19, 2022
 **Q.** What naming formats will Mezzmo support for TV series episodes ? <br>
 **A.** Mezzmo has support for a broad set of episode naming formats.  Please see [here](http://www.mezzmo.com/wiki/doku.php?id=supported_filenames#tv_shows) for more details. The Mezzmo Kodi addon doesn't care about the naming format since it receives metadata from Mezzmo telling it that a file is associated with a particular series, season and episode.
 
+**Q.** Can I export my Mezzmo database ? <br>
+**A.** Not directly.  Mezzmo currently doesn't have a full database export utility.  However, you can use one of many SQLite tools to browse the Mezzmo database and export tables.  I typically use [DB Browser for SQLite](https://sqlitebrowser.org/).  Mezzmo does allow metadata exporting for individual items by right clicking on any item in the Mezzmo library and clicking on Export Metadata. The output files will appear in the folder in which the file is located.  You can also use the Mezzmo Kodi addon data [export utility](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) to export Mezzmo data which has been received and stored into the Kodi database.
 
+  
 
 
 
