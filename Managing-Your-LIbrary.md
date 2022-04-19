@@ -42,6 +42,14 @@ Playlists are what really set Mezzmo apart from the crowd and gives you total co
 [Active Playlists](http://www.mezzmo.com/wiki/doku.php?id=using_active_playlists) <br>
 [Linked Playlists](http://www.mezzmo.com/wiki/doku.php?id=using_linked_playlists) <br>
 
+### Deleting Content
+
+There will be times you will want to delete content in your library.  With Mezzmo and the Mezzmo Kodi addon you only need to manage deletions in Mezzmo and since Mezzmo automatically detects when content is deleted from folders, the timing of removing the data from the Mezzmo database is less important.  If you delete a file from a library folder on your hard drive, Mezzmo will detect it as the Mezzmo Kodi client (or any client) browses the folder and will not display the missing file.  However, playlists in Mezzmo will still continue to show the file.
+
+There are two main methods I use to remove data from the Mezzmo database.  The first is by running Mezzmo [maintenance](http://www.mezzmo.com/wiki/doku.php?id=keeping_your_mezzmo_library_up-to-date) against the playlist or Mezzmo database.  It is highly suggested that you [backup](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) your database first and don't check the Update All Attributes option unless you want Mezzmo to rescrape all of your metadata..    
+
+
+
 
 <br>
 <br>
