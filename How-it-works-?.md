@@ -3,7 +3,8 @@
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and outside your home. Install it onto your PC or laptops and start streaming all your files in minutes! 
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmosrv.jpg" width="70%" height="70%"> <br>
+![mezzmosrv](https://user-images.githubusercontent.com/63779136/164051007-ef8bb97b-4c1d-45a9-a5e5-406c122b2168.jpg)
+
 
 <br>  
 
@@ -15,16 +16,19 @@ Media scraping, resume point management, trailers and many other common Kodi fea
 
 Mezzmo provides a rich set of tools via its Media Devices function to control what clients see and can access within Mezzmo, including parental controls.  For a complete description of Media Devices sharing and options, please see the [Mezzmo website](http://www.mezzmo.com/wiki/doku.php?id=device_settings). 
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing3.jpg" width="70%" height="70%"> <br> 
+![sharing3](https://user-images.githubusercontent.com/63779136/164051249-7945432f-0dec-4b71-af89-087cf2a985cd.jpg)
+
 
 In this example Mezzmo has been configured just to serve 3 playlists to the specified Kodi client. 
 <br>
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing1.jpg" width="70%" height="70%"> <br>
+![sharing1](https://user-images.githubusercontent.com/63779136/164051632-0b7cb07f-78af-4cba-af85-908915a4ed4b.jpg)
+
 
 And here you see Kodi with the 3 playlists in the order specified.  This is just an example of the power of Mezzmo.  
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/sharing2.jpg" width="70%" height="70%"> <br>
+![sharing2](https://user-images.githubusercontent.com/63779136/164051305-b9ccdfab-d638-43c0-8532-0359ba27fb06.jpg)
+
 
 All metadata, artwork and media is sharable across all Kodi clients.  Mezzmo includes a builtin web server for local or remote / Internet based access to your media.  
 
