@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated April 18, 2022
+Last updated April 19, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -42,6 +42,9 @@ Last updated April 18, 2022
 **Q.** What databases in Kodi does the Kodi Mezzmo Addon sync to  ? <br>
 **A.** Currently just the Video database.  Most of the content seen when browsing a Mezzmo server playlist comes from the Mezzmo server and not Kodi itself, this includes artwork.  The video database sync is to support things like actor look-ups and similar functionality in Kodi. Syncing the music database has been tested a few times but due to Kodi's limited music support and the significant support for music in Mezzmo, there was no perceived value in syncing Mezzmo the Kodi music database.  This can be reexamined if there is enough demand.  Kodi doesn't have a picture database to sync.    
 
+**Q.** My Kodi client is messed up how do I recover my Mezzmo views ? <br>
+**A.** No problem.  This is another real powerful feature of the Mezzmo and Mezzmo Kodi Addon solution.  Simply rebuild or restore Kodi and then install the Mezzmo Kodi addon.  After that everything is automatic.  No need to do anything else.  Use this same process for new Kodi clients.  Simply install Kodi and then install the Kodi Mezzmo addon then sit back and enjoy your free time.
+
 **Q.** Does the Mezzmo Kodi addon create its own interfaces in Kodi ?  <br>
 **A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library in Kodi.
 
@@ -76,7 +79,7 @@ Last updated April 18, 2022
 **A.** Both are fully supported, including at 4K at full UHD bitrates with no stuttering or often seen similar issues.  
 
 **Q.** What about gapless audio ? <br>
-**A.** Mezzmo lets you create music tracks and stream them with gapless playback to your devices. Simply select a set of music files and create a Gapless Multi-File. Mezzmo will stream them to your device without any gaps for seamless playback. MP3, FLAC, OGG and WAV audio formats supported.
+**A.** Mezzmo lets you create music tracks and stream them with [gapless playback](http://www.mezzmo.com/wiki/doku.php?id=managing_music#gapless_music) to your devices. Simply select a set of music files and create a Gapless Multi-File. Mezzmo will stream them to your device without any gaps for seamless playback. MP3, FLAC, OGG and WAV audio formats supported.
 
 **Q.** Can I still use my Kodi PVR ? <br>
 **A.** Yes, you should be able to.  Please see the Mezzmo Kodi Addon with PVR Wiki [page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-with-PVRs) for more specific details.
