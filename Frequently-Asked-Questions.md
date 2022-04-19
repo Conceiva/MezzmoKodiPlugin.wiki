@@ -123,6 +123,28 @@ Last updated April 19, 2022
 **Q.** What about streaming radio station addons ? <br>
 **A.** Like PVR addons, streaming radio addons should work fine with Mezzmo and the Mezzmo Kodi addon.  However, you might want to look at the radio station [plugins](http://www.mezzmo.com/wiki/doku.php?id=channels) available in Mezzmo.   Here's an [example](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/radio1.jpg) of the iHeart radio channel being added to a Mezzmo library.  This channel provides access to all iHeart streaming radio stations with [categories](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/radio2.jpg) for genre, geography etc.
 
+### Library Management
+
+**Q.**  How do I add content to my Mezzmo library and the Mezzmo Kodi addon ? <br>
+**A.**  With a Mezzmo and Mezzmo Kodi addon solution you only need to add content to your Mezzmo library.  The Mezzmo Kodi addon will see content from Mezmo and display it on Kodi.  it will also pickup any new Mezzmo content during the hourly sync process and update Kodi automatically in the background.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#adding-content) for how to import content into Mezzmo.
+
+**Q.** Deleting content from my Kodi library has always been a bit problematic.  Is it easier with Mezzmo ? <br>
+**A.** It should be.  The Mezzmo interface and underlying database is very fast and tuned for integrity and high performance.   See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#deleting-content) for complete details on how to manage deleting old content from your library.  
+
+**Q.** Can I have multiple entries in my library with the same name ? <br>
+**A.** You can but it is not recommended.  This will cause the Mezzmo Kodi addon to see duplicates and thus see metadata changes against the same name.  It is preferred that you distinguish the names and make them unique (i.e. add the year etc..).  
+
+**Q.** How can I find duplicates in my library ? <br>
+**A.** The easiest way is to enable [duplicate reporting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) in the Mezzmo Kodi addon.  Each way during the daily sync process duplicates will be logged and can be seen in the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) duplicate logs. You can also [export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) the duplicate logs to a CSV file.  
+
+**Q.** Can I still play all of my media even though there are duplicates ? <br>
+**A.** Yes, everything will play normally but you will see metadata change errors in the Mezmo Kodi addon logs.  This is just indicating that the Mezzmo Kodi addon saw two titles with the same name but different metadata. Also, you may run into issues with Mezzmo playlists that filter on titles.  You will end up with both entries in your playlist and have to make the choice yourself on which to play. 
+
+**Q.** Can I import external playlists and iTunes into my Mezzmo library ? <br>
+**A.** Yes, both are supported.  See [here](http://www.mezzmo.com/wiki/doku.php?id=add_files_from_external_playlist) and [here](http://www.mezzmo.com/wiki/doku.php?id=importing_itunes) for more details.  Once they are in your Mezzmo library the Mezzmo Kodi addon will present them to Kodi for diaplay.
+
+**Q.** What naming formats will Mezzmo support for TV series episodes ? <br>
+**A.** Mezzmo has support for a broad set of episode naming formats.  Please see [here](http://www.mezzmo.com/wiki/doku.php?id=supported_filenames#tv_shows) for more details. The Mezzmo Kodi addon doesn't care about the naming format since it receives metadata from Mezzmo telling it that a file is associated with a particular series, season and episode.
 
 
 
