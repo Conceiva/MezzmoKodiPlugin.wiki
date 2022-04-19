@@ -66,7 +66,7 @@ And Mezzmo asks for confirmation.
 
 <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library4.jpg" width="80%" height="80%"> <br>
 
-How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library. You can also multi-select many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
+How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also multi-select many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
 
 <br>
 <br>
