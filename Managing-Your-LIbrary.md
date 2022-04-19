@@ -1,3 +1,5 @@
+**Note this page is still being developed.  Please check back regularly for updates.**
+
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
 ### Adding Content
@@ -16,7 +18,7 @@ All metadata is hosted on Mezzmo and displayed by the Mezzmo Kodi addon or any o
 
 [Managing metadata in Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#updating_metadata_artwork_subtitles_for_files_and_folders)
 
-A couple of other handy features are metadata locking and userposter.  
+A couple of other handy features are metadata locking and UserPoster.  
 
 
 ### Metadata locking
@@ -29,24 +31,26 @@ Have you ever had actor / actress images which have been scraped from the Intern
 
 I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecker) which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.
 
- 
+
+### Playlists and Keywords
+
+Playlists are what really set Mezzmo apart from the crowd and gives you total control of your library.  Smart playlists allow you define a set of criteria from your library and metadata to create your own custom views.  active playlists take this a step further and create playlists based upon dynamic content with a hierarchy of your choosing.  Playlists are great for creating favorites, special views, last played, recently added and much much more.  Mezzmo also has a keyword feature in the metadata which allows you to add multiple keywords to any content to leverage with playlists.
+
+[Organizing your content](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#using_playlists_to_organize_your_mezzmo_library) <br>
+[Smart Playlists](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) <br>
+[Active Playlists](http://www.mezzmo.com/wiki/doku.php?id=using_active_playlists) <br>
+[Linked Playlists](http://www.mezzmo.com/wiki/doku.php?id=using_linked_playlists) <br>
+
+
+<br>
+<br>
+<br>
 
 
 
 
 
- 
-
-  
-
-
-  
 
 
 
 
-
-
-
-
-Playlists
