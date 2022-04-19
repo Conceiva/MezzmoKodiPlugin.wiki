@@ -3,6 +3,7 @@ The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ea
 ### Timers & Servers
 
 <br>
+
 ![addon_settings1](https://user-images.githubusercontent.com/63779136/164063754-289ff86c-ad45-44cb-bfd3-415f6e2247ed.jpg)
 <br><br>
 
