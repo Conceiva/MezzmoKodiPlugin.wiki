@@ -1,0 +1,52 @@
+The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
+
+### Adding Content
+
+If you already have your video, audio or image content laid out on your drives, stored on a NAS or similar then adding content is as simple as pointing Mezzmo to the files and letting it import them.  The Mezzmo Kodi addon will then see them in the Mezzmo library and display them in Kodi.
+
+[Importing video content](http://www.mezzmo.com/wiki/doku.php?id=managing_movies#movie_metadata_and_artwork) <br>
+[Importing TV Shows](http://www.mezzmo.com/wiki/doku.php?id=managing_tv_shows)<br>
+[Importing Home Movies](http://www.mezzmo.com/wiki/doku.php?id=managing_homemovies) <br>
+[Importing Music](http://www.mezzmo.com/wiki/doku.php?id=managing_music) <br>
+[Importing Pictures](http://www.mezzmo.com/wiki/doku.php?id=managing_photos) <br>
+
+### Managing metadata
+
+All metadata is hosted on Mezzmo and displayed by the Mezzmo Kodi addon or any other non-Kodi client.  Mezzmo can import your metadata from [external sources](http://www.mezzmo.com/wiki/doku.php?id=supported_external_metadata_files) like NFO files, scrape it from Internet content sites, read from your source files, import local poster type files and more.  You have total control on how this operates.  
+
+[Managing metadata in Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#updating_metadata_artwork_subtitles_for_files_and_folders)
+
+A couple of other handy features are metadata locking and userposter.  
+
+
+### Metadata locking
+
+Have you ever gotten your library to a point whre you want it and then a change is made on one of the Internet sites like TMDB, IMDB etc. and the next thing you know your metadata isn't how you wanted it ?  If so, Mezzmo offers a couple of solutions.  First, you can use NFO files but that may not always help with artwork changes and requires a lot more maintenance.  Another way to do this in Mezzmo is top lock the metadata so that Mezzmo will not scrape it again one you have it how you want. This can be accomplished as simply as clicking the [lock icon](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties.jpg) on your content.  This can be done on an item by item basis or you can select a group of items or an entire playlist.  If you are good with SQL you can also use an SQL query tool or editor to do bulk updates in the Mezzmo database.  
+
+### UserPoster
+
+Have you ever had actor / actress images which have been scraped from the Internet database sites where you just don't like the image which was retrieved ?  Or have you struggled to determine which actors / actresses in your library have images and which ones don't ?  If so, Mezzmo has a feature called UserPoster.  Essentially it give you the ability to override actor / actress images which have been scraped.  In the Mezzmo database Artwork folder structure there are two folders called Poster and UserPoster.  Poster is managed by Mezzmo and UserPoster is where you can place images which will override Poster images.  So, for instance, if an actor image is found in UserPoster and an image for the same actor is found in Poster, Mezzmo will serve the UserPoster image to the clients. In this way you will always be certain which image the clients see even if it changes on the Internet or similar.  
+
+I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecker) which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.
+
+ 
+
+
+
+
+
+ 
+
+  
+
+
+  
+
+
+
+
+
+
+
+
+Playlists
