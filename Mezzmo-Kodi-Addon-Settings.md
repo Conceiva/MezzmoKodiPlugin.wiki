@@ -3,7 +3,7 @@ The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ea
 ### Timers & Servers
 
 <br>
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/addon_settings1.jpg" width="90%" height="90%"> 
+![addon_settings1](https://user-images.githubusercontent.com/63779136/164063754-289ff86c-ad45-44cb-bfd3-415f6e2247ed.jpg)
 <br><br>
 
 **Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. Default is 0 seconds. <br>
@@ -16,7 +16,7 @@ The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ea
 <br>
 ### Content Control
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/addon_settings2.jpg" width="90%" height="90%"> 
+![addon_settings2](https://user-images.githubusercontent.com/63779136/164063793-29fa5caf-3d44-4ce0-95fe-4fa43787a7ad.jpg)
 <br> <br>
 
 **PIN to unlock all content** - Entering Mezzmo assigned PIN will override parental controls for this Kodi client <br>
@@ -39,9 +39,9 @@ The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ea
 
 ### View
 
-The Mezzmo Kogi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
+The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/addon_settings3.jpg" width="90%" height="90%"> 
+![addon_settings3](https://user-images.githubusercontent.com/63779136/164063857-088930c1-2f70-4984-ae97-842e96b73c78.jpg)
 <br> <br>
 
 **Only Show Mezzmo Servers** - The Mezzmo addon works with many other uPNP servers.  Disabling this will display all uPNP servers found.  Default is enabled. <br>
@@ -54,9 +54,9 @@ The Mezzmo Kogi addon provides an easy way to manage your Kodi viewing experienc
 
 Mezzmo offers a wide range of search capabilities from the Kodi addon.  These settings help you customize your searches.  
 
-<br>
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/addon_settings4.jpg" width="90%" height="90%"> 
-<br> <br>
+
+![addon_settings4](https://user-images.githubusercontent.com/63779136/164063909-3ce48105-90bd-450e-81f0-3cce24ab2ddf.jpg)
+
 
 **Search History 0-30 (searches)** - Number of prior search histories to retain for quick searching.  Default is 10. <br> <br>
 The remaining settings allow selecting which media types and metadata elements will be included in searches.  <br>
