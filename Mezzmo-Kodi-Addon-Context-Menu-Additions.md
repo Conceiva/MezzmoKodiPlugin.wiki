@@ -4,7 +4,7 @@ The Mezzmo Kodi Addon creates additional context menu items for playlists, folde
 
 ### Folder and Playlist Context Menu Additions
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/folder_context1.jpg" width="90%" height="90%"> <br> 
+![folder_context1](https://user-images.githubusercontent.com/63779136/164062631-1feefbca-ef50-4ed5-84f0-2932d101f75e.jpg)
 
 **Refresh** - Refreshes the contents of the currently displayed playlist of folder. <br>
 **Go Up** - Goes back / up one level in your Mezzmo library <br>
@@ -17,13 +17,12 @@ The Mezzmo Kodi Addon has the built-in capability to automatically start the add
 **Mezzmo Clear Autostart** - Will be displayed when the autostart feature has been enabled on a playlist or folder. <br>
 **Mezzmo Set autostart** - Will be displayed when the autostart feature hasn't been enabled.  Enabling autostart on a playlist or folder tells the Mezzmo Kodi Addon to immediately go to the selected folder / playlist upon starting.When you enable autostart, it will bring up a confirmation box like this.   **Note** - If you have a problem selecting the proper playlist / folder for autostart, try doing a refresh first of your current folder / playlist and then try Mezzmo Set Autostart again.<br> 
 
-
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/folder_context2.jpg" width="90%" height="90%"> <br> <br>
+![folder_context2](https://user-images.githubusercontent.com/63779136/164062681-e8431555-e843-4c45-82ea-be12490b855e.jpg)
 
 
 ### Individual Item Context Menu Additions
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/item_context1.jpg" width="90%" height="90%"> <br>
+![item_context1](https://user-images.githubusercontent.com/63779136/164062746-64ea9250-0769-4f73-b8a6-e03cfe649566.jpg)
 
 **Refresh** - Refreshes the contents of the currently displayed playlist of folder. <br>
 **Go Up** - Goes back / up one level in your Mezzmo library <br>
@@ -36,7 +35,7 @@ All other Kodi context menu items remain and operate normally except for Mark as
 
 For music files there is an extra resume playback capability not currently available in native Kodi.  The addon with Mezzmo brings you this additional feature.  Great when listening to long tracks like audiobooks and similar.
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/item_context2.jpg" width="90%" height="90%"> <br>
+![item_context2](https://user-images.githubusercontent.com/63779136/164062789-ee431507-c6d6-48e7-a0b8-8f199f1d442a.jpg)
 
  
 
