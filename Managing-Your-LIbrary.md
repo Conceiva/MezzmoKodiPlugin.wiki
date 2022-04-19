@@ -52,21 +52,23 @@ The second method, my preferred approach, is to leverage the Mezzmo [Smart Playl
 
 In this example I create a Smart Playlist where the filepath contains the words in the file I wish to delete.        
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library1.jpg" width="80%" height="80%"> <br>
+![library1](https://user-images.githubusercontent.com/63779136/164062096-3919dbe3-c9cb-4e89-b451-9e194361486e.jpg)
 
 I see two entries for what I am looking for.  In this case I was converting a file from m2ts to mkv format and both had been discovered by Mezzmo.
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library2.jpg" width="80%" height="80%"> <br>
+![library2](https://user-images.githubusercontent.com/63779136/164062148-4d7683d5-750d-45d9-8f3b-94f821bcffca.jpg)
 
 I right click on the one I want to delete.
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library3.jpg" width="80%" height="80%"> <br>
+![library3](https://user-images.githubusercontent.com/63779136/164062207-c92c6159-5e68-4fd5-8283-6963e2886fd3.jpg)
 
 And Mezzmo asks for confirmation.
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library4.jpg" width="80%" height="80%"> <br>
+![library4](https://user-images.githubusercontent.com/63779136/164062234-d753a679-07e2-42b9-a864-6c2304e9cc96.jpg)
 
 How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also multi-select many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
+
+![library5](https://user-images.githubusercontent.com/63779136/164062305-34319545-375f-4f3c-9543-0afa3d9d352e.jpg)
 
 <br>
 <br>
