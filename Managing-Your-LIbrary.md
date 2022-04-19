@@ -44,12 +44,29 @@ Playlists are what really set Mezzmo apart from the crowd and gives you total co
 
 ### Deleting Content
 
-There will be times you will want to delete content in your library.  With Mezzmo and the Mezzmo Kodi addon you only need to manage deletions in Mezzmo and since Mezzmo automatically detects when content is deleted from folders, the timing of removing the data from the Mezzmo database is less important.  If you delete a file from a library folder on your hard drive, Mezzmo will detect it as the Mezzmo Kodi client (or any client) browses the folder and will not display the missing file.  However, playlists in Mezzmo will still continue to show the file.
+There will be times you will want to delete content in your library.  With Mezzmo and the Mezzmo Kodi addon you only need to manage deletions in Mezzmo and since Mezzmo automatically detects when content is deleted from folders, the timing of removing the data from the Mezzmo database is less important.  If you delete a file from a library folder on your hard drive, Mezzmo will detect it as the Mezzmo Kodi client (or any client) browses the folder and will not display the missing file.  However, playlists in Mezzmo will still continue to show the file.  The Mezzmo Kodi addon will catch deletions in the Mezzmo database as part of the daily sync process which totally rebuilds Mezzmo data in the Kodi DB each day.
 
-There are two main methods I use to remove data from the Mezzmo database.  The first is by running Mezzmo [maintenance](http://www.mezzmo.com/wiki/doku.php?id=keeping_your_mezzmo_library_up-to-date) against the playlist or Mezzmo database.  It is highly suggested that you [backup](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) your database first and don't check the Update All Attributes option unless you want Mezzmo to rescrape all of your metadata..    
+There are two main methods I use to remove data from the Mezzmo database.  The first is by running Mezzmo [maintenance](http://www.mezzmo.com/wiki/doku.php?id=keeping_your_mezzmo_library_up-to-date) against the playlist or Mezzmo database.  It is highly suggested that you [backup](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) your database first and don't check the Update All Attributes option unless you want Mezzmo to rescrape all of your metadata.
 
+The second method, my preferred approach, is to leverage the Mezzmo [Smart Playlist](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) capability. 
 
+In this example I create a Smart Playlist where the filepath contains the words in the file I wish to delete.        
 
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library1.jpg" width="80%" height="80%"> <br>
+
+I see two entries for what I am looking for.  In this case I was converting a file from m2ts to mkv format and both had been discovered by Mezzmo.
+
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library2.jpg" width="80%" height="80%"> <br>
+
+I right click on the one I want to delete.
+
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library3.jpg" width="80%" height="80%"> <br>
+
+And Mezzmo asks for confirmation.
+
+<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/library4.jpg" width="80%" height="80%"> <br>
+
+How long did it take Mezzmo to delete this ?  Literally a split second. You can also multi-select many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
 
 <br>
 <br>
