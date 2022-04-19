@@ -10,8 +10,9 @@ the sorting order of titles, add keywords for creating your own centralized favo
 
 The Mezzmo metadata editor allows for quick and easy viewing and updating data.  Multiple selection is available if you want to edit something like the play count across a group of titles.   
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_properties.jpg" width="40%" height="40%">  <img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_properties4.jpg" width="40%" height="40%"> 
-<br>
+![mezzmo_properties_combined](https://user-images.githubusercontent.com/63779136/164066248-c48f89c3-665e-4991-b881-2ca6b22fb435.jpg)
+
+
 
 ### Kodi views
 
