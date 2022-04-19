@@ -4,18 +4,19 @@ The Mezzmo Kodi Addon maintains a database on Kodi for [Performance Logs & stati
 
 The Mezzmo Kodi Addon provides the ability to export data from both its database and the Kodi Video database in a CSV format.  The export facility is accessible in the addon [settings Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) tab.
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/export1.jpg" width="60%" height="60%"> <br>
+![export1](https://user-images.githubusercontent.com/63779136/164063219-c4350eb6-d053-4afe-bd59-53db9309d615.jpg)
+
 
 Selecting the Export Data from Database settings option will bring up a multi-selection list box.  You can select one, many or all database tables to export.
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/export2.jpg" width="60%" height="60%"> <br>
+![export2](https://user-images.githubusercontent.com/63779136/164063296-4a5325a6-f052-4626-b822-d553915ecc55.jpg)
 
 When complete you should receive a dialog box with a completion message and letting you know where the CSV files were stored.
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/export3.jpg" width="60%" height="60%"> <br>
+![export3](https://user-images.githubusercontent.com/63779136/164063325-8a060c65-c610-4256-9eeb-f00f3e3abc88.jpg)
 
 The files will be named:  Mezzmo + the table name + a time stamp equating to the current day time the CSV export was requested.  
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/export4.jpg" width="60%" height="60%"> <br>
+![export4](https://user-images.githubusercontent.com/63779136/164063349-8f16dc7b-c087-4d58-b41a-064a056e4504.jpg)
 
 <br> <br>
