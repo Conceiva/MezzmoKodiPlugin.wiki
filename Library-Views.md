@@ -3,7 +3,8 @@ the sorting order of titles, add keywords for creating your own centralized favo
 
 ### Mezzmo Main GUI
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_main.jpg" width="90%" height="90%"> 
+![mezzmo_main](https://user-images.githubusercontent.com/63779136/164051875-3c6c48b9-89dc-4cec-87ec-26ecb7293c57.jpg)
+
 
 ### Mezzmo Metadata Editor
 
@@ -16,12 +17,13 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 
 <br> 
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_main.jpg" width="90%" height="90%"> <br>
+![kodi_main](https://user-images.githubusercontent.com/63779136/164051986-58941738-0e64-48cd-9ffc-2faff94db488.jpg)
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_video.jpg" width="90%" height="90%"> <br>
+![kodi_video](https://user-images.githubusercontent.com/63779136/164052020-94bbdc90-1851-4779-bb8a-169add154d4f.jpg)
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties.jpg" width="90%" height="90%"> <br>
+![kodi_properties](https://user-images.githubusercontent.com/63779136/164052067-a0a3c72e-22b1-414a-a81b-00f35ecac9de.jpg)
 
-<img src="https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/kodi_properties3.jpg" width="90%" height="90%"> 
+![kodi_properties3](https://user-images.githubusercontent.com/63779136/164052112-80eed27b-b0b1-4990-8753-8c8ff754d8f2.jpg)
+
 
 <br> <br> <br>
