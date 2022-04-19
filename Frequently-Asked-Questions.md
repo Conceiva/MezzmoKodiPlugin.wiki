@@ -9,6 +9,12 @@ Last updated April 19, 2022
 **Q.** Are there any Kodi dependencies for the Mezzmo Kodi Addon ?  <br>
 **A.** The only requirement is Kodi itself.  The addon is written in Python and adheres to the Kodi development standards.  No other addons, libraries or similar are required to run the addon.
 
+**Q.** Will the Mezmo Kodi addon run on both Kodi 18 and Kodi 19 ? <br>
+**A.** Yes.  There is two versions of the addon, supporting [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin) and [Kodi 19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+).  They have feature parity.
+
+**Q.** What about Kodi v20 (Nexus) ? <br>
+**A.** The addon has not yet been tested with  Kodi 20 but I am unaware of any changes in Kodi 20 which would keep the [Kodi 19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) version of the addon from working properly.  I will be testing the addon with Kodi 20 as development on Kodi 20 progresses further.
+
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  it's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
 
