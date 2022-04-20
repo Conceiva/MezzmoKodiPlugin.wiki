@@ -42,6 +42,12 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 
 ![pictures1](https://user-images.githubusercontent.com/63779136/164233179-bddd0a79-50a2-4f33-8a53-511f0b69a366.jpg)
 
+
+### Mezzmo Web views
+
+![web1](https://user-images.githubusercontent.com/63779136/164242722-dac84a36-9d73-47c7-84b7-5c207528b5f1.jpg)
  
+![web2](https://user-images.githubusercontent.com/63779136/164242750-a7ff4687-234f-407b-a6f7-a6188217ad99.jpg)
+
 
 <br> <br> <br>
