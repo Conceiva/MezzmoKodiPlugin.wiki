@@ -149,8 +149,8 @@ Last updated April 19, 2022
 **Q.** Can I export my Mezzmo database ? <br>
 **A.** Not directly.  Mezzmo currently doesn't have a full database export utility.  However, you can use one of many SQLite tools to browse the Mezzmo database and export tables.  I typically use [DB Browser for SQLite](https://sqlitebrowser.org/).  Mezzmo does allow metadata exporting for individual items by right clicking on any item in the Mezzmo library and clicking on Export Metadata. The output files will appear in the folder in which the file is located.  You can also use the Mezzmo Kodi addon data [export utility](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) to export Mezzmo data which has been received and stored into the Kodi database.
 
-  
-
+**Q.** Can I use NFO or external metadata sources with Mezzmo and the Mezzmo Kodi addon ?   <br>
+**A.** Yes, Mezzmo supports a wide range of external metadata sources.  See [here](http://www.mezzmo.com/wiki/doku.php?id=supported_external_metadata_files) for the complete list. The Mezzmo Kodi addon will accept metadata from the Mezzmo server and write it to the Kodi database.  You no longer need to worry about getting metadata into the Kodi database.  That is automatic.  Mezzmo has a wide range of options for metadata retrieval including specific file naming for artwork and metadata.  See [here](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings&s[]=poster) for complete details. You can use the Mezzmo Kodi addon [CSV export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) utility to do metadata reporting.
 
 
 
