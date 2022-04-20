@@ -152,7 +152,8 @@ Last updated April 20, 2022
 **Q.** Can I use NFO or external metadata sources with Mezzmo and the Mezzmo Kodi addon ?   <br>
 **A.** Yes, Mezzmo supports a wide range of external metadata sources.  See [here](http://www.mezzmo.com/wiki/doku.php?id=supported_external_metadata_files) for the complete list. The Mezzmo Kodi addon will accept metadata from the Mezzmo server and write it to the Kodi database.  You no longer need to worry about getting metadata into the Kodi database.  That is automatic.  Mezzmo has a wide range of options for metadata retrieval including specific file naming for artwork and metadata.  See [here](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings&s[]=poster) for complete details. You can use the Mezzmo Kodi addon [CSV export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) utility to do metadata reporting.
 
-
+**Q.** How can I clear the resume pointer and play count indicators on a partially watched file ? <br>
+**A.** The Mezzmo Kodi addon adds [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) items including a Mezzmo mark watched and Mezzmo mark unwatched option.  Just access the item context menu and click on Mezmo Mark Unwatched.  This will clear the play counter and resume pointer.  
 
 <br> <br> <br>
 
