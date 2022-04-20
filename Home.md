@@ -2,7 +2,7 @@
 
 ## The easy and best way to experience Kodi and share your libraries. 
 
-**Overview**
+### Overview
 
 Mezzmo Windows is a powerful and flexible media server that lets you stream all your media to your devices and web browsers inside your home and outside your home. Install it onto your PC or laptops and start streaming all your files in minutes!  
 
@@ -32,7 +32,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and its skins, da
 
 <br>
 
-**Sample screenshots**
+### Sample screenshots
 
 ![kodi_video](https://user-images.githubusercontent.com/63779136/164052020-94bbdc90-1851-4779-bb8a-169add154d4f.jpg)
 
