@@ -155,6 +155,12 @@ Last updated April 20, 2022
 **Q.** How can I clear the resume pointer and play count indicators on a partially watched file ? <br>
 **A.** The Mezzmo Kodi addon adds [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) items including a Mezzmo mark watched and Mezzmo mark unwatched option.  Just access the item context menu and click on Mezmo Mark Unwatched.  This will clear the play counter and resume pointer.  
 
+**Q.** How can I create a playlist which has the last 100 items I have viewed ? <br>
+**A.** Mezzmo has what are called [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#smart-playlists) which provide a powerful set of query capabilities allowing you to select content from your library by the criteria you set.  You can adjust how many items, how they are sorted, how they appear in your Kodi listings and more. You will create the Smart Playlist once in Mezzmo and never need to touch your Kodi and non-Kodi clients.  Once created in Mezzmo it is available to all clients immediately. 
+
+**Q.** How can I get a view of my library content by the year it was released or by name ? <br>
+**A.** Mezzmo has what are called [Active Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#active-playlists) which make this extremely easy and quick.  With a couple of steps you can create your own active playists whicha re great for managing collections of content in your library.  You no longer need to try and do this in Kodi across each client.  Once created in Mezmo all clients can view the active playlists with the Mezzmo Kodi addon.
+
 <br> <br> <br>
 
  
