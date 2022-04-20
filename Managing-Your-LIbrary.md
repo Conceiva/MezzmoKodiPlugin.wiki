@@ -1,5 +1,5 @@
 **Note this page is still being developed.  Please check back regularly for updates.** 
-<br>Last updated April 19, 2022
+<br>Last updated April 20, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -69,6 +69,34 @@ And Mezzmo asks for confirmation.
 How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also multi-select many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
 
 ![library5](https://user-images.githubusercontent.com/63779136/164062305-34319545-375f-4f3c-9543-0afa3d9d352e.jpg)
+
+
+### Smart Playlists 
+
+Smart Playlists are extremely powerful ways to create managed lists of your library.  In this example I created a Smart Playlist in Mezzmo for the Last 100 TV shows watched sorted in descending order of the time they were watched.  The query criteria is the play count and espsiode number both greater than 0 indicating the file has been played and is a TV show.  Mezzmo has a complete set of query tools for creating smart Playlists.  See [here](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) for complete details.
+
+![smart1](https://user-images.githubusercontent.com/63779136/164156365-7eb8791f-86ec-420c-a452-d0c654b7c88e.jpg)
+
+
+### Display Titles
+
+Have you every wanted to change how your media appears in Kodi when you browse a folder ?  Mezzmo has a capability called Display Titles which allows inserting key words and making other similar changes based upon media type.  In this example I added a counter since I wanted a numbered list of 100 items and I wanted the season, episode and series names to be displayed.  I clicked on Display Titles for the Smart Playlist and to make the changes. Click [here](http://www.mezzmo.com/wiki/doku.php?id=using_display_titles) to see all of the Display Title capabilities.
+
+![smart2](https://user-images.githubusercontent.com/63779136/164156740-c187ce19-b6e9-4d00-8d50-e05784c68320.jpg)
+
+
+Here's the resulting Smart Playlist in the Mezzmo Kodi addon.
+
+![smart3](https://user-images.githubusercontent.com/63779136/164156167-57a5b00d-0ad2-425a-bc91-d961350a69e1.jpg)
+
+
+
+
+
+
+
+
+
 
 <br>
 <br>
