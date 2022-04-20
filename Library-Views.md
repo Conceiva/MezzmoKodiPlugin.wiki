@@ -1,5 +1,6 @@
-Here are some various views of a library in Mezzmo and in Kodi.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.   There are also a rich set of playlist builders including Smart playlists and Active playlists.  These allow you to build your own specific playlists based upon a powerful set of database query tools.  In addition you can customize 
-the sorting order of titles, add keywords for creating your own centralized favorites, customize how your titles appear in Kodi and much more.  See the [Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
+Last updated April 20, 2022
+
+Here are some various views of a library in Mezzmo and in Kodi.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.   There are also a rich set of playlist builders including [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#smart-playlists) and [Active Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#active-playlists).  These allow you to build your own specific playlists based upon a powerful set of database query tools.  In addition you can customize the sorting order of titles, add keywords for creating your own centralized favorites, customize how your [titles appear](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#display-titles) in Kodi and much more.  See the [Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
 
 ### Mezzmo Main GUI
 
@@ -14,7 +15,7 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 
 
 
-### Kodi views
+### Kodi Video views 
 
 <br> 
 
@@ -24,7 +25,23 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 
 ![kodi_properties](https://user-images.githubusercontent.com/63779136/164052067-a0a3c72e-22b1-414a-a81b-00f35ecac9de.jpg)
 
+
 ![kodi_properties3](https://user-images.githubusercontent.com/63779136/164052112-80eed27b-b0b1-4990-8753-8c8ff754d8f2.jpg)
 
+
+### Kodi Music views
+
+![music1](https://user-images.githubusercontent.com/63779136/164234027-0818c467-4fa1-4bff-a6ed-52707215ae0e.jpg)
+
+![music2](https://user-images.githubusercontent.com/63779136/164235649-f8e1ce79-0b66-4ae6-b936-ad4aa1ce0435.jpg)
+
+![music3](https://user-images.githubusercontent.com/63779136/164235668-9d633a9c-d7d1-4e6a-a2de-95e3c436f734.jpg)
+
+
+### Kodi Picture view
+
+![pictures1](https://user-images.githubusercontent.com/63779136/164233179-bddd0a79-50a2-4f33-8a53-511f0b69a366.jpg)
+
+ 
 
 <br> <br> <br>
