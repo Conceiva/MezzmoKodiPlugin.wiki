@@ -13,7 +13,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and its skins, da
 
 **Mezzmo addon features**
 
-- Kodi 18 and 19 versions with 100% feature parity
+- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin)and [19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity
 - Play and resume videos
 - Share resume points between other devices through the Mezzmo server
 - Shows media in the sort order from the server
@@ -29,6 +29,18 @@ With the Mezzmo Kodi addon there is full integration into Kodi and its skins, da
 - Play music with a resume playback capability
 - View Photos manually or with the built-in slideshow viewer
 - Automatic software updates
+
+<br>
+
+**Sample screenshots**
+
+![kodi_video](https://user-images.githubusercontent.com/63779136/164052020-94bbdc90-1851-4779-bb8a-169add154d4f.jpg)
+
+![kodi_properties3](https://user-images.githubusercontent.com/63779136/164052112-80eed27b-b0b1-4990-8753-8c8ff754d8f2.jpg)
+
+<br>
+<br>
+<br>
 
 
 
