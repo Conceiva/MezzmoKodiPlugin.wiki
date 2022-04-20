@@ -90,11 +90,20 @@ Here's the resulting Smart Playlist in the Mezzmo Kodi addon.
 ![smart3](https://user-images.githubusercontent.com/63779136/164156167-57a5b00d-0ad2-425a-bc91-d961350a69e1.jpg)
 
 
+### Active Playlists 
+Active playlists are even more powerful than Smart Playlists and are great for collections of dynamic content.  In the examples I've created 2 active playlists.  One for collating my content by year and the second by name.  You can have nested active playlist criteria.  For more details on the power of active playlists see [here](http://www.mezzmo.com/wiki/doku.php?id=using_active_playlists).
 
+![active1](https://user-images.githubusercontent.com/63779136/164196431-bb675b9b-d2b2-4e07-a43a-77d20a94e356.jpg)
 
+![active3](https://user-images.githubusercontent.com/63779136/164196483-200a9270-011c-4366-9a51-01f9db5789c2.jpg)
 
+Active playlists also allow combining Smart Playlist capabilities and Display Titles.  In this example, for my By Year active playlist, I have set criteria to exclude some content like cartoons and limit content by specifying the year must be greater than 1979.
 
+![active2](https://user-images.githubusercontent.com/63779136/164196773-ebde60be-9b75-4739-9018-1a88f976b47d.jpg)
 
+Here is what the By Year active playlist looks like in the Mezzmo Kodi addon.  Clicking on any year will provide a listing of library content that was released that year sorted by Title (ascending) specified in the active playlist properties.  I created these active playlists in seconds.  These are just a couple of simple examples.  Try doing this with other solutions.  
+
+![active4](https://user-images.githubusercontent.com/63779136/164196883-c4d4583a-4690-4ab5-a5a0-e9543e18da05.jpg)
 
 
 
