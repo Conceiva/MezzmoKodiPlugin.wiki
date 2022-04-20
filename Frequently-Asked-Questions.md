@@ -126,7 +126,7 @@ Last updated April 20, 2022
 ### Library Management
 
 **Q.**  How do I add content to my Mezzmo library and the Mezzmo Kodi addon ? <br>
-**A.**  With a Mezzmo and Mezzmo Kodi addon solution you only need to add content to your Mezzmo library.  The Mezzmo Kodi addon will see content from Mezmo and display it on Kodi.  it will also pickup any new Mezzmo content during the hourly sync process and update Kodi automatically in the background.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#adding-content) for how to import content into Mezzmo.
+**A.**  With a Mezzmo and Mezzmo Kodi addon solution you only need to add content to your Mezzmo library.  The Mezzmo Kodi addon will see content from Mezmo and display it using Kodi.  it will also pickup any new Mezzmo content during the hourly sync process and update Kodi automatically in the background.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#adding-content) for how to import content into Mezzmo.
 
 **Q.** Deleting content from my Kodi library has always been a bit problematic.  Is it easier with Mezzmo ? <br>
 **A.** It should be.  The Mezzmo interface and underlying database is very fast and tuned for integrity and high performance.   See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#deleting-content) for complete details on how to manage deleting old content from your library.  
