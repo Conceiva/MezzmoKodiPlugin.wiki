@@ -105,6 +105,9 @@ Last updated April 20, 2022
 **Q.** Do I still need my Kodi trailer addon ? <br>
 **A.** Trailer support is automatic with Mezzmo.  [Trailers](https://user-images.githubusercontent.com/63779136/164109733-8d0429d2-07a7-4079-9fda-17ed60fdb888.jpg) will be scraped with the other metadata by Mezzmo.  There is one limitation if videos have multiple trailers then only the first one will be presented in Kodi.  If there is enough demand to revisit this limitation, it could be added into Mezzmo and the Mezzmo Kodi addon.
 
+**Q.** With Kodi I have a problem with artwork caching and not being updated when I make changes.  Does the Mezzmo Kodi addon solve this ? <br>
+**A.** Yes, this is a key feature of the Mezzmo Kodi addon.  You can [select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) the Mezzmo Kodi addon to not cache any artwork and download it on every browse function from your Mezzmo server or allow the Mezzmo Kodi addon's background cache refresh timer to expire out cached artwork every 30 minutes.  I recommend leaving it set enabled and allow the cache timer to operate. This reduces overhead on the Mezzmo server and improves browsing speed.  You can see the cache timer operating in the Logs & Statistics [general logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics).  
+
 **Q.** How do I manage resume points ? <br>
 **A.** With Mezzmo and the Mezzmo Kodi addon, it is all automatic.  No more extra resume point addons should be required. While a file is playing the Mezzmo Kodi addon stores the resume point on the Mezzmo server every 30 seconds, just in case a Kodi client hangs, is rebooted etc.  In addition anytime a file is paused or stopped, the resume point is stored immediately.  When a file plays to the end the resume point is cleared.
 
