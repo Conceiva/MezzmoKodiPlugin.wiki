@@ -39,7 +39,7 @@ Last updated April 19, 2022
 **Q.** Why does the Mezzmo Kodi Addon write to the Kodi database ?  <br>
 **A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.
 
-**Q.** How does the Mezzmo Kodi Addon keep is data separate in the Kodi database ? <br>
+**Q.** How does the Mezzmo Kodi Addon keep its data separate in the Kodi database ? <br>
 **A.** The Kodi database has a table called path.  In this table are specific unique entries created by for Mezzmo servers and content by the addon.  All other Mezzmo data in the Kodi database are linked back to these unique entries.  All other Kodi DB data is ignored by the addon.
 
 **Q.** Will the background sync process impact the performance of my Kodi client ? <br>
