@@ -54,6 +54,9 @@ Last updated April 20, 2022
 **Q.** My Kodi client is messed up how do I recover my Mezzmo views ? <br>
 **A.** No problem.  This is another real powerful feature of the Mezzmo and Mezzmo Kodi Addon solution.  Simply rebuild or restore Kodi and then install the Mezzmo Kodi addon.  After that everything is automatic.  No need to do anything else.  Use this same process for new Kodi clients.  Simply install Kodi and install the Kodi Mezzmo addon then sit back and enjoy your free time.
 
+Q. With other solutions if my client blows up or is rebuilt I could lose my Kodi database.  Is that the same with the Mezzmo Kodi addon ? <br>
+A. No.  The most you could lose, if you rebuild a Kodi client and don't have a backup which can be restored, are the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) data.  These are stored locally in a separate database on each Kodi client but have no effect on your Kodi database and library viewing.  That is all controlled by the Mezzmo server.  New Logs & Statistics will begin being created as soon as the Mezzmo Kodi addon is restarted on the rebuilt Kodi client.
+
 **Q.** Does the Mezzmo Kodi addon create its own interfaces in Kodi ?  <br>
 **A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library in Kodi.
 
