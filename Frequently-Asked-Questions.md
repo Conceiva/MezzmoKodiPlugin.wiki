@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated April 19, 2022
+Last updated April 20, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -40,7 +40,7 @@ Last updated April 19, 2022
 **A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.
 
 **Q.** How does the Mezzmo Kodi Addon keep its data separate in the Kodi database ? <br>
-**A.** The Kodi database has a table called path.  In this table are specific unique entries created by for Mezzmo servers and content by the addon.  All other Mezzmo data in the Kodi database are linked back to these unique entries.  All other Kodi DB data is ignored by the addon.
+**A.** The Kodi database has a table called path.  In this table are specific unique entries created by the Mezzmo Kodi addon for Mezzmo servers and content.  All other Mezzmo data in the Kodi database is linked back to these unique entries.  All other Kodi DB data is ignored by the addon.
 
 **Q.** Will the background sync process impact the performance of my Kodi client ? <br>
 **A.** No.  The Mezzmo Kodi addon monitors the Kodi client.  Even though the background sync process has been tested while playing hit bitrate videos, if a file is playing it will skip the sync process for that interval.  You will be able to see this and the status of all background sync processing in the sync [log viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics). 
