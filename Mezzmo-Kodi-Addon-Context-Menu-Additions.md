@@ -1,3 +1,5 @@
+Last updated April 21, 2022
+
 ### Mezzmo Kodi Addon Context Menu Additions
 
 The Mezzmo Kodi Addon creates additional context menu items for playlists, folders and individual items to add functionality and improve the user experience. <br> <br>
@@ -36,6 +38,16 @@ All other Kodi context menu items remain and operate normally except for Mark as
 For music files there is an extra resume playback capability not currently available in native Kodi.  The addon with Mezzmo brings you this additional feature.  Great when listening to long tracks like audiobooks and similar.
 
 ![item_context2](https://user-images.githubusercontent.com/63779136/164062789-ee431507-c6d6-48e7-a0b8-8f199f1d442a.jpg)
+
+### Photo Item Context Menu Additions
+
+The Mezzmo Kodi addon has a slideshow capability that can be invoked automatically or manually, depending upon the [setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).  Additionally a context menu item named Mezzmo Slideshow Viewer is added to allow manually starting the slideshow for the pictures.
+
+![item_context3](https://user-images.githubusercontent.com/63779136/164415900-8b60a3f0-d111-47c9-85d6-560a51324989.jpg)
+
+
+
+ 
 
  
 
