@@ -60,6 +60,10 @@ Last updated April 21, 2022
 **Q.** With other solutions if my client blows up or is rebuilt I could lose my Kodi database.  Is that the same with the Mezzmo Kodi addon ? <br>
 **A.** No.  The most you could lose, if you rebuild a Kodi client and don't have a backup which can be restored, are the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) data.  These are stored locally in a separate database on each Kodi client but have no effect on your Kodi database and library viewing.  That is all controlled by the Mezzmo server.  New Logs & Statistics will begin being created as soon as the Mezzmo Kodi addon is restarted on the rebuilt Kodi client.
 
+**Q.** Will my Kodi backup software backup the MEzzmo Kodi addon Logs & Statistics data ? <br>
+**A.** Maybe.  Kodi doesn't have a standard backup solution.  As long as the backup solution you are using backs up the Databases folder in Kodi then the Mezzmo Kodi addon Logs & statistics data will be backed up.  Backups have been sucessfully tested with LibreElec and OSMC.
+
+
 **Q.** Does the Mezzmo Kodi addon create its own interfaces in Kodi ?  <br>
 **A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library in Kodi.
 
@@ -131,6 +135,9 @@ Last updated April 21, 2022
 
 **Q.** Why don't I see all of my non-Mezzmo uPNP server metadata when using the Mezzmo Kodi addon ? <br>
 **A.** There are two possible reasons.  The first is that while the DLNA/uPNP standards exist, not all authors and manufacturers have implemented them the same. I've done my best to present as much information as available from the tested uPNP servers.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) for the tested list.  If you have questions on any of these please use the addon [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) .  The second, more likely option, is that the uPNP server isn't making the metadata available.  Most uPNP servers offer a minimal amount of metadata and functionality.  This has given uPNP solutions a bad name.  This is where Mezzmo shines because it makes all metadata available across all media types across many different uPNP clients.  
+
+**Q.** Why don't I see a context menu option for LOgs & Statistics when browsing my uPNP server ? <br>
+**A.** Logs & Statistics currently are only available with connected to Mezzmo servers.  It could be added to the Mezzmo Kodi addon for non-Mezzmo uPNP servers if there is enough demand.
 
 **Q.** What about streaming radio station addons ? <br>
 **A.** Like PVR addons, streaming radio addons should work fine with Mezzmo and the Mezzmo Kodi addon.  However, you might want to look at the radio station [plugins](http://www.mezzmo.com/wiki/doku.php?id=channels) available in Mezzmo.   Here's an [example](https://user-images.githubusercontent.com/63779136/164109342-fdc89e17-4149-4c83-9c65-402797031268.jpg) of the iHeart radio channel being added to a Mezzmo library.  This channel provides access to all iHeart streaming radio stations with [categories](https://user-images.githubusercontent.com/63779136/164109047-bcf3b900-9a73-4268-a4ab-549756afa5fc.jpg) for genre, geography etc.
