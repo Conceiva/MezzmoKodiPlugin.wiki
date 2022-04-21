@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated April 20, 2022
+Last updated April 21, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
