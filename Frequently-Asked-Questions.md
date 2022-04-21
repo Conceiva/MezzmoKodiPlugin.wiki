@@ -21,6 +21,9 @@ Last updated April 20, 2022
 **Q.** Does the Mezzmo Kodi addon require Internet connectivity > <br>
 **A.** It isn't required but is desired mainly for Mezzmo Kodi addon automatic updates (although these can done locally) and for playing trailers on the Internet.  Mezzmo needs Internet for metadata scraping but nothing else.  Artwork and such is served from the Mezzmo server and cached by Kodi. Artwork cache expiration with the Mezzmo Kodi addon can be immediate or every 30 minutes, depending upon the addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).
 
+**Q.** The [Kodi website](https://kodi.wiki/view/UPnP) says uPNP is insecure.  Is this really true ? <br>
+**A.** Technically yes.  uPNP and HTTP, as network protocols, have no inherent security controls.  However, the Mezmo Kodi addon running with Mezzmo provides security to alleviate this concern.  Mezzmo provides options to control who can access your library with its [Media Devices](http://www.mezzmo.com/wiki/doku.php?id=media_devices) capability where you can set it up so you must grant access before a device can access your library.  
+
 **Q.** Will Mezzmo and the Mezzmo Kodi addon support my large library ? <br>
 **A.**  Mezzmo has been tested with up to 500,000 items in its database and over 500TB in media content.  The Mezzmo Kodi Addon has been tested up to 17,000 videos and over 70,000 actors / actresses being written to the Kodi DB.  The Mezzmo Kodi addon should be able to support any library up to the ability of Kodi to render the number of items via Python.  If you have specific questions, please reach out in the [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support).
 
@@ -131,6 +134,9 @@ Last updated April 20, 2022
 
 **Q.** What about streaming radio station addons ? <br>
 **A.** Like PVR addons, streaming radio addons should work fine with Mezzmo and the Mezzmo Kodi addon.  However, you might want to look at the radio station [plugins](http://www.mezzmo.com/wiki/doku.php?id=channels) available in Mezzmo.   Here's an [example](https://user-images.githubusercontent.com/63779136/164109342-fdc89e17-4149-4c83-9c65-402797031268.jpg) of the iHeart radio channel being added to a Mezzmo library.  This channel provides access to all iHeart streaming radio stations with [categories](https://user-images.githubusercontent.com/63779136/164109047-bcf3b900-9a73-4268-a4ab-549756afa5fc.jpg) for genre, geography etc.
+
+**Q.** Can I access my Mezzmo library with a browser ?  Outside of my home network ? <br>
+**A.** Yes, to both questions.  Mezzmo has a built-in web server for local and remote [access](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#streaming_to_web_browsers) to your library using a browser.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views) for a screenshot of the web interface.  
 
 ### Library Management
 
