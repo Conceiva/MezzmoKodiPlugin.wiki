@@ -37,7 +37,7 @@ Resume points / bookmarks are also globally sharable.  By default they are local
 To make your resume points / bookmarks global you need to edit the mezzmomediaserver.ini file. <br> 
 It is typically located in:  /users/{user}/appdata/local/conceiva/mezzmo <br>
 
-You will need to add the line "UseGlobalBookmarks=1"  in the DB section like the example below.  Then restart the Mezzmo server and your resume points / bookmarks will be shared across all of your clients, including web users. <br> 
+You will need to add the line "UseGlobalBookmarks=1"  in the DB section like the example below.  Then restart the Mezzmo server and your resume points / bookmarks will be shared across all of your clients, including [web users](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views). <br> 
 
 [DB] <br> 
 LoggingFolder=C:\Users\Video\AppData\Local\Conceiva\Logs <br> 
