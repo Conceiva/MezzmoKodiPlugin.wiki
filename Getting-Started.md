@@ -6,6 +6,9 @@ The Mezzmo Kodi addon was designed to minimize the time spent supporting your Ko
 
 
 ### How to begin 
+
+**Before starting:**  While the Mezzmo Kodi addon does its utmost not to interfere with any of your current Kodi database data, it is highly suggested to do a backup before starting.
+
 Using the Mezzmo and the Mezzmo Kodi addon is a fairly simple 3 step process:
 
 1. Install Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting) .
