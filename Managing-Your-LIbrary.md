@@ -1,5 +1,5 @@
 **Note this page is still being developed.  Please check back regularly for updates.** 
-<br>Last updated April 20, 2022
+<br>Last updated April 21, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -88,6 +88,14 @@ Have you every wanted to change how your media appears in Kodi when you browse a
 Here's the resulting Smart Playlist in the Mezzmo Kodi addon.
 
 ![smart3](https://user-images.githubusercontent.com/63779136/164156167-57a5b00d-0ad2-425a-bc91-d961350a69e1.jpg)
+
+Here's another Smart Playlist showing the most recent new TV episodes which have been added but not yet watched to make it easy to see shows you haven't watched yet.
+
+![library6](https://user-images.githubusercontent.com/63779136/164446271-36227dad-2812-428f-9ffb-c07c6576d87e.jpg)
+
+And the results in Kodi.  Once an episode id watched it is removed from the playlist.
+
+![library7](https://user-images.githubusercontent.com/63779136/164446354-93b183ff-ad65-4e5a-baab-49ad1cf45b9d.jpg)
 
 
 ### Active Playlists 
