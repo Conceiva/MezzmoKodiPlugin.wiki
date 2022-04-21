@@ -1,0 +1,32 @@
+Last updated April 22, 2022
+
+There is a lot of information in this Wiki and it may feel a bit daunting to get started.  My experience is that running Mezzmo with Kodi, leveraging the Mezzmo Kodi addon, is actually much simpler than trying to manage Kodi itself with a multitude of addons all trying to manage your library and viewing experience.  This is especially true if you have a large library, different types of content and multiple Kodi clients.  If you also have non-Kodi clients then the other solutions support overhead is even greater, often with far more pieces to cobble together.
+
+The Mezzmo Kodi addon was designed to minimize the time spent supporting your Kodi clients and automate as much as possible so you can spend more time enjoying your media library. Suggestions for improvement are always welcomed.  
+
+
+### How to begin 
+Using the Mezzmo and the Mezzmo Kodi addon is a fairly simple 3 step process:
+
+1. Install Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting) .
+2. Import your video, music and pictures into Mezzmo.  Click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary) to see how to manage your library and add content
+3. Installation of the Mezzmo Kodi addon is as simple as downloading from [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin) and installing from the zipfile in Kodi.  Detailed instructions can be [found here](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_for_kodi_user_guide#installing_the_mezzmo_for_kodi_add-on_into_your_kodi_setup) .
+
+If you want to understand how the pieces fit together click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F). <br>
+If you want to see what it might look like running for you click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views).
+
+### Getting help
+I am here to help.  I volunteered to take over maintaining the Mezzmo Kodi addon as a labor of love and a passion to improve uPNP server integration with Kodi.  I have tried some of the other solutions and decided to tackle the problem myself to improve my own Kodi experience.  Team Kodi has done a great job adding uPNP capabilities to Kodi and there are a number of other solutions available to share your media with Kodi. However, I found them lacking in features or overly complex and have watched too many people struggle and get frustrated with these solutions.  
+
+There are two main [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) you can use for help. I monitor both of them.
+
+Good luck and happy viewing. 
+
+Jeff
+
+
+
+
+
+
+<br> <br>
