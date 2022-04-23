@@ -1,6 +1,8 @@
 
 ## Mezzmo Overview
 
+Updated April 23, 2022
+
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and outside your home. Install it onto your PC or laptops and start streaming all your files in minutes! 
 
 ![mezzmosrv](https://user-images.githubusercontent.com/63779136/164159662-66ea2072-f152-4866-8d2d-ab9e027786d1.jpg)
@@ -45,8 +47,19 @@ FileName=M:\Mezzmo\Mezzmo.db <br>
 UseGlobalBookmarks=1 <br> 
 PluginsFolder=C:\ProgramData\Conceiva\Mezzmo\plugins <br> 
 
+
+
+### Parental Controls
+
+In addition to deciding what folder and playlists can be shared with any Mezzmo client, including Kodi, Mezzmo has a comprehensive set of parental controls.  These include by content rating, time of day, by device, system-wide and managing unrated material.  See [here](http://www.mezzmo.com/wiki/doku.php?id=parental_control) for a complete description.  Here is a screenshot of the parental controls in the Media Devices tab for managing parental controls on a specific device.
+
+![parental1](https://user-images.githubusercontent.com/63779136/164915810-676da372-d7f8-4e4a-abb7-f83b1bef8c0f.jpg)
+
+
+
 <br>
 <br>
+
 
 
 
