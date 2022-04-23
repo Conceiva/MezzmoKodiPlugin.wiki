@@ -15,19 +15,20 @@ With the Mezzmo Kodi addon there is full integration into Kodi and its skins, da
 
 - [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin)and [19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity
 - Play and resume videos
-- Share resume points between other devices through the Mezzmo server
+- Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) between other devices through the Mezzmo server
 - Shows media in the sort order from the server
-- More metadata than standard UPnP view with support for most uPNP servers
-- Full Mezzmo and Kodi database synchronization using a background process
+- More metadata than standard UPnP view with support for most [uPNP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support)
+- Automatic Mezzmo and Kodi database synchronization using a background process
 - Automatically stop paused playback user selectable timer
-- Performance statistics and log viewing
-- Option for managing Kodi artwork caching for Mezzmo
-- Modify video watched status in Mezzmo from the Kodi GUI
-- Automatically start on your favorite playlist  
+- Performance [stastistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) and log viewing
+- [Option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) for managing Kodi artwork caching for Mezzmo
+- Modify video [watched status](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) in Mezzmo from the Kodi GUI
+- [Automatically start](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#mezzmo-autostart) on your favorite playlist  
 - Search for media in the server with prior search history
-- Default view modes for Movies, TV Shows and others
+- Default [view modes](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for Movies, TV Shows and others
 - Play music with a resume playback capability
 - View Photos manually or with the built-in slideshow viewer
+- Comprehensive [parental controls](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#parental-controls)
 - Automatic software updates
 
 <br>
