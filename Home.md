@@ -27,7 +27,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and its skins, da
 - Search for media on the server with prior search history
 - Default [view modes](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for Movies, TV Shows and others
 - Play music with a resume playback capability
-- View Photos manually or with the built-in slideshow viewer
+- View Photos manually or with the built-in [slideshow](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) viewer
 - Comprehensive [parental controls](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#parental-controls)
 - Automatic software updates
 
