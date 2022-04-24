@@ -1,4 +1,4 @@
-Last updated April 21, 2022
+Last updated April 24, 2022
 
 ### Mezzmo Kodi Addon Context Menu Additions
 
@@ -10,7 +10,7 @@ The Mezzmo Kodi Addon creates additional context menu items for playlists, folde
 
 **Refresh** - Refreshes the contents of the currently displayed playlist of folder. <br>
 **Go Up** - Goes back / up one level in your Mezzmo library <br>
-**Search** - Opens search dialog or search history (f enabled in settings) to allow searching of any content in your Mezzmo library. <br>
+**Search** - Opens search dialog or search history (if enabled in [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#search)) to allow [searching](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Searching-Your-Library) of any content in your Mezzmo library. <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 
 ### Mezzmo Autostart 
