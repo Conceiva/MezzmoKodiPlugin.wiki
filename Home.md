@@ -24,7 +24,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and its skins, da
 - [Option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) for managing Kodi artwork caching for Mezzmo
 - Modify video [watched status](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) in Mezzmo from the Kodi GUI
 - [Automatically start](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#mezzmo-autostart) on your favorite playlist  
-- Full metadata library [Search](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Searching-Your-Library) capability with adjustable prior history
+- Full metadata library [Search](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Searching-Your-Library) capability with adjustable prior search history
 - Default [view modes](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for Movies, TV Shows and others
 - Play music with a resume playback capability
 - View Photos manually or with the built-in [slideshow](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) viewer
