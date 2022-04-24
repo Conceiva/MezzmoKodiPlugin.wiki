@@ -183,8 +183,8 @@ Last updated April 23, 2022
 **Q.** How can I get a view of my library content by the year it was released or by name ? <br>
 **A.** Mezzmo has what are called [Active Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#active-playlists) which make this extremely easy and quick.  With a couple of steps you can create your own active playists whicha re great for managing collections of content in your library.  You no longer need to try and do this in Kodi across each client.  Once created in Mezmo all clients can view the active playlists with the Mezzmo Kodi addon.
 
-**Q.** Does Mezzmo and the Mezzmo Kodi addon support movies set ? <br>
-**A.** Absolutely anf the process is typically automatic.  No more managing complicated NFO files and other complex solutions.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets) for more details on the easy way to do movie sets.
+**Q.** Does Mezzmo and the Mezzmo Kodi addon support movies sets ? <br>
+**A.** Absolutely and the process is typically automatic.  No more managing complicated NFO files and other complex solutions.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets) for more details on the easy way to do movie sets.
 
 <br> <br> <br>
 
