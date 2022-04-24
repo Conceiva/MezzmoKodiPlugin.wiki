@@ -114,6 +114,25 @@ Here is what the By Year active playlist looks like in the Mezzmo Kodi addon.  C
 ![active4](https://user-images.githubusercontent.com/63779136/164196883-c4d4583a-4690-4ab5-a5a0-e9543e18da05.jpg)
 
 
+### Movie Sets
+
+Movie sets are extremely easy and generally automatic with Mezzmo.  When Mezzmo scrapes metadata for a movie it will attempt to identify if it is part of a movie set and will populate the series information.  If it doesn't populate it properly, you can easily do it manually.  Here's an example of a star Wars movie which Mezzmo populated.
+
+![moviesets](https://user-images.githubusercontent.com/63779136/164950774-f7a7cf5b-1598-41bf-9523-2ee8548e5308.jpg)
+
+Then to display the movie set I prefer to use a Smart Playlist.  For this example I specific the series name would contain Star Wars and the movies would be sorter in ascending order by release date so if you wanted to start viewing them from oldest to newest.  
+
+![moviesets2](https://user-images.githubusercontent.com/63779136/164950809-71df13b0-8a64-4a92-8437-a62f4b4d0958.jpg)
+
+Like all other Mezzmo library additions, the Star Wars playlist was instantly available to all Kodi clients.  The creation of this took just a few seconds.  Try doing this with other solutions.
+
+![moviesets3](https://user-images.githubusercontent.com/63779136/164950847-b08a1842-c724-4d81-98e6-22c980846d85.jpg)
+
+
+   
+
+
+ 
 
 <br>
 <br>
