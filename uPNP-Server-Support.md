@@ -1,6 +1,6 @@
 ### Mezzmo Kodi Addon Generic uPNP Server Support
 
-In addition to tight integration with Mezzmo media servers the Mezzmo Kodi addon has generic uPNP support for any other uPNP servers.  If you have multiple uPNP sources on your network you can now leverage one Kodi addon for accessing them, which is superior to the Generic uPNP support in Kodi.  The Kodi Mezzmo Addon will attempt to leverage HTTP vs. uPNP connectivity for superior performance when streaming content.  When enabled in [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) the addon will first discover all uPNP servers on your network.
+In addition to tight integration with Mezzmo media servers the Mezzmo Kodi addon has generic uPNP support for any other uPNP servers.  If you have multiple uPNP sources on your network you can now leverage one Kodi addon for accessing them, which is superior to the Generic uPNP support in Kodi.  The Kodi Mezzmo Addon will attempt to leverage HTTP vs. uPNP connectivity for superior performance when streaming content.  When enabled in [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) the addon will first discover all uPNP servers on your network.  You can use the Mezzmo Kodi addon with your current uPNP server even if you don't have a Mezzmo server.
 
 ![upnp1](https://user-images.githubusercontent.com/63779136/164065047-f8abd3ac-f565-4b88-8d6b-b449b0f534a5.jpg)
 
