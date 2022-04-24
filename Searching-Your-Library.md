@@ -2,11 +2,11 @@ Last updated April 24, 2022
 
 ### Mezzmo Kodi Addon Search
 
-Mezzmo and the mezzmo Kodi Addon have a powerful set of search tools allowing you to customize what to search for, allowing searching of all metadata and a quick recall search feature. The setting s Search tab has settings for controlling the search features of the Mezzmo Kodi addon.
+Mezzmo and the Mezzmo Kodi Addon have a powerful set of search tools allowing you to customize what to search for, allowing searching of all metadata and a quick recall search feature. The settings Search tab has options for controlling the search features of the Mezzmo Kodi addon.
 
 ![addon_settings4](https://user-images.githubusercontent.com/63779136/164063909-3ce48105-90bd-450e-81f0-3cce24ab2ddf.jpg)
 
-Starting with the Video option you can select what types of media and metadata will be included in a Mezzmo library search.  The search history option selects how many prior searches you want toe Mezzmo Kodi addon to retain for quick repeat searches.  If enabled you will see the search history when you click on the search [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) option.  
+Starting with the Video option you can select what types of media and metadata will be included in a Mezzmo library searches.  The search history option selects how many prior searches you want the Mezzmo Kodi addon to retain for quick repeat searches.  If enabled you will see the search history when you click on the search [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) option.  
 
 
 ![search1](https://user-images.githubusercontent.com/63779136/164974156-dd8594bf-31fd-44a6-88f7-157971091ea2.jpg)
