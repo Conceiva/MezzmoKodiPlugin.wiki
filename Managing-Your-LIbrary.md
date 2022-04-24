@@ -93,7 +93,7 @@ Here's another Smart Playlist showing the most recent new TV episodes which have
 
 ![library6](https://user-images.githubusercontent.com/63779136/164446271-36227dad-2812-428f-9ffb-c07c6576d87e.jpg)
 
-And the results in Kodi.  Once an episode id watched it is removed from the playlist.
+And the results in Kodi.  Once an episode is watched it is removed from the playlist.
 
 ![library7](https://user-images.githubusercontent.com/63779136/164447051-99d7c20b-334e-46d8-b73d-784f343696a5.jpg)
 
