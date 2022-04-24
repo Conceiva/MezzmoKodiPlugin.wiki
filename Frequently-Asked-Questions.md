@@ -136,7 +136,7 @@ Last updated April 23, 2022
 **Q.** Why don't I see all of my non-Mezzmo uPNP server metadata when using the Mezzmo Kodi addon ? <br>
 **A.** There are two possible reasons.  The first is that while the DLNA/uPNP standards exist, not all authors and manufacturers have implemented them the same. I've done my best to present as much information as available from the tested uPNP servers.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) for the tested list.  If you have questions on any of these please use the addon [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) .  The second, more likely option, is that the uPNP server isn't making the metadata available.  Most uPNP servers offer a minimal amount of metadata and functionality.  This has given uPNP solutions a bad name.  This is where Mezzmo shines because it makes all metadata available across all media types across many different uPNP clients.  
 
-**Q.** Why don't I see a context menu option for LOgs & Statistics when browsing my uPNP server ? <br>
+**Q.** Why don't I see a context menu option for Logs & Statistics when browsing my uPNP server ? <br>
 **A.** Logs & Statistics currently are only available with connected to Mezzmo servers.  It could be added to the Mezzmo Kodi addon for non-Mezzmo uPNP servers if there is enough demand.
 
 **Q.** What about streaming radio station addons ? <br>
