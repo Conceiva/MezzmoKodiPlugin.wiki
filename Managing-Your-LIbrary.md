@@ -120,7 +120,7 @@ Movie sets are extremely easy and generally automatic with Mezzmo.  When Mezzmo 
 
 ![moviesets](https://user-images.githubusercontent.com/63779136/164950774-f7a7cf5b-1598-41bf-9523-2ee8548e5308.jpg)
 
-Then to display the movie set I prefer to use a Smart Playlist.  For this example I specific the series name would contain Star Wars and the movies would be sorter in ascending order by release date so if you wanted to start viewing them from oldest to newest.  
+Then to display the movie set I prefer to use a Smart Playlist.  For this example I specify the series name contains Star Wars and the movies would be sorted in ascending order by release date so I start viewing / browsing them from oldest to newest.  
 
 ![moviesets2](https://user-images.githubusercontent.com/63779136/164950809-71df13b0-8a64-4a92-8437-a62f4b4d0958.jpg)
 
