@@ -1,5 +1,5 @@
 
-<br>Last updated April 23, 2022
+<br>Last updated April 26, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -128,11 +128,53 @@ Like all other Mezzmo library additions, the Star Wars playlist was instantly av
 
 ![moviesets3](https://user-images.githubusercontent.com/63779136/164950847-b08a1842-c724-4d81-98e6-22c980846d85.jpg)
 
+### My View
 
-   
+This is where we pull it all together.  Have you ever wanted to organize your Kodi view with just the content you want and have it look the way you want across all your Kodi clients ?  well now you can.  In this example I try to use the tools above to create what I call My View.  My View is a blank playlist I create under Video that I will use as my default Kodi view.  I will populate My View with a few playlists of my choosing.  I don't suggest removing the default Video, Music, Photos playlists although you can in Mezzmo.  The beauty of Mezzmo is that you pretty much have full control of what the clients see.
 
+I'll start by creating the blank playlist called My View.  
 
+![custom1](https://user-images.githubusercontent.com/63779136/165316493-b4a8b016-d7d2-4572-b7b1-f0b14b3ae581.jpg)
  
+![custom2](https://user-images.githubusercontent.com/63779136/165316499-496b2013-36df-48e6-9d92-c30e2579f6b7.jpg)
+
+![custom3](https://user-images.githubusercontent.com/63779136/165316651-d7c33311-63ee-4552-b822-fb65098f3811.jpg)
+
+The I will added 3 playlists:
+
+**Recently Added Movies** - A smart playlist with episode = 0 sorted by created date (date added to Mezzmo library) in descending order (newest to oldest) and limited to 250 items. <br>
+**Unwatched Movies** - A smart playlist with episode = 0 and playcount = 0 sorted by random (so we get a new listing each time we access this playlist) and limited to 250 items. <br>
+**Movies A-Z** - An active playlist of all movies in our library with an episode = 0 smart playlist.  <br>
+
+**Recently Added Movies** 
+
+![custom4](https://user-images.githubusercontent.com/63779136/165316819-78c7c2cd-900c-4f27-b7a6-d38507036ef0.jpg)
+
+ **Unwatched Movies**
+
+![custom5](https://user-images.githubusercontent.com/63779136/165316842-4f144084-722f-4c7a-acb3-bab737bcbeec.jpg)
+
+**Movies A-Z**
+
+![custom6](https://user-images.githubusercontent.com/63779136/165318855-c62f3cd3-8d26-420e-9ab0-98db086709b2.jpg)
+
+![custom7](https://user-images.githubusercontent.com/63779136/165319064-0fb6d9e3-27d0-41d7-b629-e6b2ce3cbb38.jpg)
+
+**Here's the results in Mezzmo:**
+
+![custom8](https://user-images.githubusercontent.com/63779136/165319167-ac0b5004-ca81-429f-8089-608f11e02fc8.jpg)
+
+**In the addon settings I adjusted the view how I wanted**
+
+![custom9](https://user-images.githubusercontent.com/63779136/165324011-36a2a870-4d81-421a-88dc-fe2097be765c.jpg)
+
+
+**Here's the result in Kodi**
+
+![custom10](https://user-images.githubusercontent.com/63779136/165324051-2ebd6d13-6329-4212-9190-7a44c0ef8424.jpg)
+
+
+
 
 <br>
 <br>
