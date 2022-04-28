@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated April 24, 2022
+Last updated April 27, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -148,6 +148,9 @@ Last updated April 24, 2022
 
 **Q.** Can I access my Mezzmo library with a browser ?  Outside of my home network ? <br>
 **A.** Yes, to both questions.  Mezzmo has a built-in web server for local and remote [access](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#streaming_to_web_browsers) to your library using a browser.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views) for a screenshot of the web interface.  
+
+**Q.** Can I use Kodi favourites with the Mezzmo Kodi addon ? <br>
+**A.** Yes.  The addon can be started on any playlist via a Kodi [favourites](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Using-Kodi-Favorites) or you can use the [autostart](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#mezzmo-autostart) feature to start the addon on your favourite playlist when Kodi starts.
 
 ### Library Management
 
