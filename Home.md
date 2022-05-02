@@ -4,7 +4,7 @@
 
 ### Overview
 
-Mezzmo Windows is a powerful and flexible media server that lets you stream all your media to your devices and web browsers inside your home and outside your home. Install it onto your PC or laptops and start streaming all your files in minutes!  
+Mezzmo Windows is a powerful and flexible media server that lets you stream all your media (videos, music and photos) to your devices and web browsers inside your home and outside your home. Install it onto your PC or laptops and start streaming all your files in minutes!  
 
 With Mezzmo and Kodi together, Mezzmo is a centralized uPNP server which maintains your media libraries in one location but provides a powerful set of tools for metadata scraping, full customization of what each client sees, custom playlists with advanced query tools, full sharing of play counters, bookmarks (resume pointers) and similar with a full set of GUI based tools for easily maintaining your libraries.  Unlike many other uPNP solutions Mezzmo has full metadata support with Kodi.  This is one of many features which sets it apart from the others.  Additional features include full subtitle support, preferred audio stream settings, trailers, web based access, support for live streaming, integrated radio station addons, H.265/HEVC 4K support and more.  These features are all part of Mezzmo.  For additional information, [click here](http://www.conceiva.com/products/mezzmo/features.asp).
 
