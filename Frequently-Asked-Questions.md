@@ -64,7 +64,7 @@ Last updated May 4, 2022
 **Q.** With other solutions if my client blows up or is rebuilt I could lose my Kodi database.  Is that the same with the Mezzmo Kodi addon ? <br>
 **A.** No.  The most you could lose, if you rebuild a Kodi client and don't have a backup which can be restored, are the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) data.  These are stored locally in a separate database on each Kodi client but have no effect on your Kodi database and library viewing.  That is all controlled by the Mezzmo server.  New Logs & Statistics will begin being created as soon as the Mezzmo Kodi addon is restarted on the rebuilt Kodi client.
 
-**Q.** Will my Kodi backup software backup the MEzzmo Kodi addon Logs & Statistics data ? <br>
+**Q.** Will my Kodi backup software backup the Mezzmo Kodi addon Logs & Statistics data ? <br>
 **A.** Maybe.  Kodi doesn't have a standard backup solution.  As long as the backup solution you are using backs up the Databases folder in Kodi then the Mezzmo Kodi addon Logs & statistics data will be backed up.  Backups have been sucessfully tested with LibreElec and OSMC.
 
 
@@ -120,7 +120,7 @@ Last updated May 4, 2022
 **A.** Yes, this is a key feature of the Mezzmo Kodi addon.  You can [select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) the Mezzmo Kodi addon to not cache any artwork and download it on every browse function from your Mezzmo server or allow the Mezzmo Kodi addon's background cache refresh timer to expire out cached artwork every 30 minutes.  I recommend leaving it set enabled and allow the cache timer to operate. This reduces overhead on the Mezzmo server and improves browsing speed.  You can see the cache timer operating in the Logs & Statistics [general logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics).  
 
 **Q.** How do I manage resume points ? <br>
-**A.** With Mezzmo and the Mezzmo Kodi addon, it is all automatic.  No more extra resume point addons should be required. While a file is playing the Mezzmo Kodi addon stores the resume point on the Mezzmo server every 30 seconds, just in case a Kodi client hangs, is rebooted etc.  In addition anytime a file is paused or stopped, the resume point is stored immediately.  When a file plays to the end the resume point is cleared.
+**A.** With Mezzmo and the Mezzmo Kodi addon, it is all automatic.  No more extra resume point addons should be required. While a file is playing the Mezzmo Kodi addon stores the resume point on the Mezzmo server every 30 seconds, just in case a Kodi client hangs, is rebooted etc.  In addition anytime playback is paused or stopped, the resume point is stored immediately.  When a file plays to the end the resume point is cleared.
 
 **Q.** How do I share resume points across Kodi clients ? <br>
 **A.** This is handled via a one time simple setting in your Mezzmo configuration.  Please see [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) for more details.
