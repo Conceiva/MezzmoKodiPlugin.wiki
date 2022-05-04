@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated April 27, 2022
+Last updated May 4, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -114,7 +114,7 @@ Last updated April 27, 2022
 **A.** Yes, you should be able to.  Please see the Mezzmo Kodi Addon with PVR Wiki [page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-with-PVRs) for more specific details.
 
 **Q.** Do I still need my Kodi trailer addon ? <br>
-**A.** Trailer support is automatic with Mezzmo.  [Trailers](https://user-images.githubusercontent.com/63779136/164109733-8d0429d2-07a7-4079-9fda-17ed60fdb888.jpg) will be scraped with the other metadata by Mezzmo.  There is one limitation if videos have multiple trailers then only the first one will be presented in Kodi.  If there is enough demand to revisit this limitation, it could be added into Mezzmo and the Mezzmo Kodi addon.
+**A.** Trailer support is automatic with Mezzmo.  [Trailers](https://user-images.githubusercontent.com/63779136/164109733-8d0429d2-07a7-4079-9fda-17ed60fdb888.jpg) will be scraped with the other metadata by Mezzmo.  While Kodi itself is limited to viewing only one trailer via the video information view, the Mezzmo Kodi add provides for displaying up [multiple trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) per movie (up to 20).
 
 **Q.** With Kodi I have a problem with artwork caching and not being updated when I make changes.  Does the Mezzmo Kodi addon solve this ? <br>
 **A.** Yes, this is a key feature of the Mezzmo Kodi addon.  You can [select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) the Mezzmo Kodi addon to not cache any artwork and download it on every browse function from your Mezzmo server or allow the Mezzmo Kodi addon's background cache refresh timer to expire out cached artwork every 30 minutes.  I recommend leaving it set enabled and allow the cache timer to operate. This reduces overhead on the Mezzmo server and improves browsing speed.  You can see the cache timer operating in the Logs & Statistics [general logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics).  
