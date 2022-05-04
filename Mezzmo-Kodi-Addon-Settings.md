@@ -1,5 +1,7 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
+Last updated May 4, 2022
+
 ### Timers & Servers
 
 <br>
@@ -17,13 +19,13 @@ The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ea
 <br>
 ### Content Control
 
-![addon_settings2](https://user-images.githubusercontent.com/63779136/164063793-29fa5caf-3d44-4ce0-95fe-4fa43787a7ad.jpg)
+![addon_settings5](https://user-images.githubusercontent.com/63779136/166742881-b68aa5bf-7186-4a41-9f0f-0a6943e74ceb.jpg)
 <br> <br>
 
 **PIN to unlock all content** - Entering Mezzmo assigned PIN will override parental controls for this Kodi client <br>
 **Cache Mezzmo images** - Disable Kodi thumbnail caching always during Mezzmo browsing otherwise Kodi cache timers are updated every 30 minutes.  Disabling can slow down performance.  Default is enabled.<br>
 **Kodi DB actor information copy** - Add Mezzmo actor information to Kodi database during playlist browsing.  Automatically disabled by background sync option when enabled and sync is achieved. <br>
-**Add TV Episodes to Kodi DB** - Add Mezzmo TV episodes to the Kodi database.  Default is enabled. <br>
+**Add TV Episodes to Kodi DB** - Adds Mezzmo TV episodes to the Kodi database.  By Season checks for a valid season and episode number.  By category checks for the category being TV Show.  Video items which don't match the setting will be added to the Kodi movies folder.  Default is Season. <br>
 **Kodi DB Change detection** - Detect Mezzmo metadata changes during playlist browsing.  Automatically disabled by background sync option when enabled and sync is achieved. <br>
 **Mezzmo Background Sync** - Background sync process to keep Mezzmo and Kodi databases in sync.  Automatically disables real time updates when sync is achieved.  Default is normal. <br>
 - Off - Disables background sync process
@@ -42,12 +44,13 @@ The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ea
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-![addon_settings3](https://user-images.githubusercontent.com/63779136/164063857-088930c1-2f70-4984-ae97-842e96b73c78.jpg)
+![addon_settings6](https://user-images.githubusercontent.com/63779136/166743087-b78fe1bc-f681-418a-840a-142d14ebbb39.jpg)
 <br> <br>
 
 **Only Show Mezzmo Servers** - The Mezzmo addon works with many other uPNP servers.  Disabling this will display all uPNP servers found.  Default is enabled. <br>
 **Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
 **Automatic Slideshow Viewer** - Enable slideshow viewer when browsing pictures.  When enabled a prompt will be displayed asking if the pictures should be shown using a slideshow viewer.  Default is enabled. <br>
+**Multiple Trailer Count** - Sets the number of trailers to display when accessed via the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers).  0 is disabled and 10 is default. <br>
 **View settings** - You can set your view preferences by skin (Estuary, Confluence, Aeon Nox 5).  If you don't see your skin use Confluence, which is also the default mapping.  The Mezzmo Kodi addon will detect the various media types and present them with the view mapping selected for each type.  If a playlist has mixed media types then the view will be based upon the last item in the list. <br> <br>
 
 
