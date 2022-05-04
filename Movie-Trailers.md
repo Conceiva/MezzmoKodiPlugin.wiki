@@ -12,12 +12,21 @@ Clicking on the trailer button in the video information view will play the first
 
 When enabled in the Mezzmo [KOdi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) multiple movie trailers can be access via the context menu for any movie.  If the movie has a trailer the context menu will add a menu item called Mezzmo Play Trailers.
 
+
 ![item_context5](https://user-images.githubusercontent.com/63779136/166741264-018b3879-abfc-46ff-babb-2a370631717a.jpg)
 
 When clicked, a listing of available trailers will be provided for playback.
 
 ![item_context6](https://user-images.githubusercontent.com/63779136/166741487-5bcc97aa-8a12-4790-84d6-7dcf52c032c5.jpg)
 
+Note that population of the trailer database is part of the background sync process.  When you first install the Mezzmo Kodi addon the trailer database will be empty but will populate as the sync process goes through your Mezzmo server database.  You can see the status in the Sync logs and playback of trailers is logged in the general logs.
+
+![logs6](https://user-images.githubusercontent.com/63779136/166744990-32d4e087-4925-4b23-836c-c4b6cb1c79a9.jpg)
 
 
+![logs7](https://user-images.githubusercontent.com/63779136/166745574-5071a23e-e16f-48ec-95bc-50f49582011d.jpg)
+
+
+<br>
+<br>
 
