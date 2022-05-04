@@ -4,13 +4,13 @@ Mezzmo locates movie trailers as part of its metadata scraping process.  The Mez
 
 ### Single Movie Trailer
 
-Clicking on the trailer button in the video information view will play the first trailer in the list in the Mezzmo properties window for the file.
+Clicking on the trailer button in the video information view will play the first trailer in the list in the [Mezzmo properties](https://user-images.githubusercontent.com/63779136/164109733-8d0429d2-07a7-4079-9fda-17ed60fdb888.jpg) window for the file.
 
 ![trailers2](https://user-images.githubusercontent.com/63779136/166738351-7f99aff3-a939-47cb-b0cf-41f188d3a272.jpg)
 
 ### Multiple Movie Trailers
 
-When enabled in the Mezzmo [KOdi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) multiple movie trailers can be access via the context menu for any movie.  If the movie has a trailer the context menu will add a menu item called Mezzmo Play Trailers.
+When enabled in the Mezzmo [Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) multiple movie trailers can be access via the context menu for any movie.  If the movie has a trailer the context menu will add a menu item called Mezzmo Play Trailers.
 
 
 ![item_context5](https://user-images.githubusercontent.com/63779136/166741264-018b3879-abfc-46ff-babb-2a370631717a.jpg)
