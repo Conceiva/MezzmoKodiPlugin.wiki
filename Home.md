@@ -29,7 +29,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and its skins, da
 - Play music with a [resume playback](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#music-item-context-menu-additions) capability
 - View Photos manually or with the built-in [slideshow](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) viewer
 - Comprehensive [parental controls](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#parental-controls)
-- Movie trailer previews
+- Movie [trailer previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) with up to 20 trailers
 - Automatic software updates
 
 <br>
