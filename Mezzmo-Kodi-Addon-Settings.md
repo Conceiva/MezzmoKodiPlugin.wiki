@@ -1,10 +1,9 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated May 4, 2022
+Last updated May 16, 2022
 
 ### Timers & Servers
 
-<br>
 
 ![addon_settings1](https://user-images.githubusercontent.com/63779136/164063754-289ff86c-ad45-44cb-bfd3-415f6e2247ed.jpg)
 <br><br>
@@ -19,7 +18,7 @@ Last updated May 4, 2022
 <br>
 ### Content Control
 
-![addon_settings5](https://user-images.githubusercontent.com/63779136/166742881-b68aa5bf-7186-4a41-9f0f-0a6943e74ceb.jpg)
+![addon_settings7](https://user-images.githubusercontent.com/63779136/168544898-d49affd9-9ef6-4bd1-a46d-03d8e23a1043.jpg)
 <br> <br>
 
 **PIN to unlock all content** - Entering Mezzmo assigned PIN will override parental controls for this Kodi client <br>
@@ -34,6 +33,8 @@ Last updated May 4, 2022
 - Newest - Checks newest 400 Mezzmo records every hour and performs daily sync. 
 
 **Automatic background Sync** - Kodi automatically manages the Mezzmo Background Sync setting based upon the sync state with Mezzmo.  Default is disabled but recommend enabling once you are comfortable with the background sync process. <br>
+**Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.   <br>
+**Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.   <br>
 **Mezzmo Duplicate Logging** -  Logs duplicate entries in the Mezzmo database to the Kodi logfile during daily sync process (Midnight to 6AM). A handy feature to keep your Mezzmo database clean.  A duplicate entry is two or more video titles with the exact same name.  <br>
 **Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Enable to see performance stats. <br>
 **Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br>
