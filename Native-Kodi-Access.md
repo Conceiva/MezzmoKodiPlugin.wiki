@@ -30,7 +30,7 @@ All other Kodi context menu items remain and operate normally except for Mark as
 
 ### Limitations
 
-I've attempted to make as much Mezzmo functionality as possible available via the native Kodiskin but there are some limitations due to what Kodi supports and how some skins operate vs. browsing the Mezzmo library via the GUI mode.  This is why the Mezzmo Addon GUI quick launch feature exists.
+I've attempted to make as much Mezzmo functionality as possible available via the native Kodi interface but there are some limitations due to what Kodi supports and how some skins operate vs. browsing the Mezzmo library via the GUI mode.  This is why the Mezzmo Addon GUI quick launch feature exists.
 
 **Here's a list of the current Kodi native mode limitations which are available via the Mezzmo GUI mode:**
 
