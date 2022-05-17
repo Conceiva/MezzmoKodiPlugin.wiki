@@ -40,7 +40,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 * Default view modes for Movies, TV Shows and others (Managed by the Kodi skin)
 * Managing Kodi artwork caching (limited to time based)
 
-Other features of the Mezzmo Kodi Addon, not listed above are available in native mode.  
+[Other features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki#mezzmo-addon-features) of the Mezzmo Kodi Addon, not listed above are available in native mode.  
 
 
 <br>
