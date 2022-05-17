@@ -32,13 +32,16 @@ All other Kodi context menu items remain and operate normally except for Mark as
 
 I've attempted to make as much Mezzmo functionality as possible available via the native Kodi interface but there are some limitations due to what Kodi supports and how some skins operate vs. browsing the Mezzmo library via the GUI mode.  This is why the Mezzmo Addon GUI quick launch feature exists.
 
-**Here's a list of the current Kodi native mode limitations which are available via the Mezzmo GUI mode:**
+**Here's a list of the current Kodi native mode limitations which are only available via the Mezzmo GUI mode:**
 
 * Audio / music and picture playback (including slideshow viewing)
 * Performance statistics
 * Delayed bookmark sharing between 2 clients running Kodi native mode. Kodi native to Mezzmo GUI and Mezmo GUI to Kodi native are real time.
 * Default view modes for Movies, TV Shows and others (Managed by the Kodi skin)
 * Managing Kodi artwork caching (limited to time based)
+
+Other features of the Mezzmo Kodi Addon, not listed above are available in native mode.  
+
 
 <br>
 <br>
