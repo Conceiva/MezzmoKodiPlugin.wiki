@@ -1,6 +1,6 @@
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. 
 
-Last updated May 16, 2022
+Last updated May 17, 2022
 
 ### Native View
 
@@ -26,6 +26,19 @@ You can right click on your video items to see an additional set of Mezzmo funct
 
 
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (handled by Mezzmo Clear Bookmark). 
+
+
+### Limitations
+
+I've attempted to make as much Mezzmo functionality as possible available via the native Kodiskin but there are some limitations due to what Kodi supports and how some skins operate vs. browsing the Mezzmo library via the GUI mode.  This is why the Mezzmo Addon GUI quick launch feature exists.
+
+**Here's a list of the current Kodi native mode limitations which are available via the Mezzmo GUI mode:**
+
+* Audio / music and picture playback (including slideshow viewing)
+* Performance statistics
+* Delayed bookmark sharing between 2 clients running Kodi native mode. Kodi native to Mezzmo GUI and Mezmo GUI to Kodi native are real time.
+  
+
 
 <br>
 <br>
