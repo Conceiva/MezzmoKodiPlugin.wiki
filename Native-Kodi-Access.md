@@ -37,8 +37,8 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 * Audio / music and picture playback (including slideshow viewing)
 * Performance statistics
 * Delayed bookmark sharing between 2 clients running Kodi native mode. Kodi native to Mezzmo GUI and Mezmo GUI to Kodi native are real time.
-  
-
+* Default view modes for Movies, TV Shows and others (Managed by the Kodi skin)
+* Managing Kodi artwork caching (limited to time based)
 
 <br>
 <br>
