@@ -42,11 +42,13 @@ Last updated May 22, 2022
 ![addon_settings8](https://user-images.githubusercontent.com/63779136/169712280-9b0da969-7526-481c-8ee7-3a722952505f.jpg)
 
 
-**Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata and similar in native mode operation.  Default is disabled.   <br>
-**Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.   <br>
+**Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata and similar in native mode operation.  Default is disabled.   (See note 1) <br>
+**Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.  (See note 1)  <br>
 **Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.   <br>
-<BR>
 
+**Note 1** - When enabling these settings a full sync cycle is needed for the Kodi database to update the Kodi database for additional native mode capabilities.
+<BR>
+<br>
 ### View
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
