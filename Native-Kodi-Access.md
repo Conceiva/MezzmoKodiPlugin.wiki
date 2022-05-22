@@ -4,7 +4,7 @@ Last updated May 22, 2022
 
 ### Native View
 
-From the normal Kodi skins you can play your favorite video content and will see the normal bookmark and playcount indicators, if enabled in the Mezmo Kodi [addon setings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings/_edit#native--mode). 
+From the normal Kodi skins you can play your favorite video content and will see the normal bookmark and playcount indicators, if enabled in the Mezmo Kodi [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode). 
 
 ![native_kodi1](https://user-images.githubusercontent.com/63779136/168547595-22af87b9-9054-4d66-93ad-36a020c1d491.jpg)
 
