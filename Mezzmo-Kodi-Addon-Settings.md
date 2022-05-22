@@ -1,11 +1,10 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated May 16, 2022
+Last updated May 22, 2022
 
 ### Timers & Servers
 
-
-![addon_settings1](https://user-images.githubusercontent.com/63779136/164063754-289ff86c-ad45-44cb-bfd3-415f6e2247ed.jpg)
+![addon_settings11](https://user-images.githubusercontent.com/63779136/169712153-d35379dc-1a75-454e-882f-9dc1d1c4ac98.jpg)
 <br><br>
 
 **Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. Default is 0 seconds. <br>
@@ -18,7 +17,7 @@ Last updated May 16, 2022
 <br>
 ### Content Control
 
-![addon_settings7](https://user-images.githubusercontent.com/63779136/168544898-d49affd9-9ef6-4bd1-a46d-03d8e23a1043.jpg)
+![addon_settings7](https://user-images.githubusercontent.com/63779136/169711699-477161fc-5ad4-4888-b5e7-3207dcc37bcb.jpg)
 <br> <br>
 
 **PIN to unlock all content** - Entering Mezzmo assigned PIN will override parental controls for this Kodi client <br>
@@ -33,20 +32,27 @@ Last updated May 16, 2022
 - Newest - Checks newest 400 Mezzmo records every hour and performs daily sync. 
 
 **Automatic background Sync** - Kodi automatically manages the Mezzmo Background Sync setting based upon the sync state with Mezzmo.  Default is disabled but recommend enabling once you are comfortable with the background sync process. <br>
-**Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.   <br>
-**Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.   <br>
 **Mezzmo Duplicate Logging** -  Logs duplicate entries in the Mezzmo database to the Kodi logfile during daily sync process (Midnight to 6AM). A handy feature to keep your Mezzmo database clean.  A duplicate entry is two or more video titles with the exact same name.  <br>
 **Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Enable to see performance stats. <br>
 **Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br>
 **Kodi DB clear Mezzmo data on startup** - The daily sync process clears all Mezzmo data in the Kodi database and rebuilds it each day.  This option will clear it immediately.  The sync process will rebuild it, if enabled. 
 <br> <br>
 
+### Native  Mode
+![addon_settings8](https://user-images.githubusercontent.com/63779136/169712280-9b0da969-7526-481c-8ee7-3a722952505f.jpg)
+
+
+**Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata and similar in native mode operation.  Default is disabled.   <br>
+**Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.   <br>
+**Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.   <br>
+<BR>
+
 ### View
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-![addon_settings6](https://user-images.githubusercontent.com/63779136/166743087-b78fe1bc-f681-418a-840a-142d14ebbb39.jpg)
-<br> <br>
+![addon_settings9](https://user-images.githubusercontent.com/63779136/169712220-7ffeb3d3-b7f7-400d-ba48-9afc21b8c8aa.jpg)
+<br>
 
 **Only Show Mezzmo Servers** - The Mezzmo addon works with many other uPNP servers.  Disabling this will display all uPNP servers found.  Default is enabled. <br>
 **Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
@@ -59,8 +65,7 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 Mezzmo offers a wide range of search capabilities from the Kodi addon.  These settings help you customize your searches.  
 
-
-![addon_settings4](https://user-images.githubusercontent.com/63779136/164063909-3ce48105-90bd-450e-81f0-3cce24ab2ddf.jpg)
+![addon_settings10](https://user-images.githubusercontent.com/63779136/169712060-f8d9f96e-e1ab-4934-8427-3ca7595874ce.jpg)
 
 
 **Search History 0-30 (searches)** - Number of prior search histories to retain for quick searching.  Default is 10. <br> <br>
