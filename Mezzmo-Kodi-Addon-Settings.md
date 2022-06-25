@@ -45,10 +45,11 @@ Last updated June 25, 2022
 **Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata and similar in native mode operation.  Default is disabled.   (See note 1) <br>
 **Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.  (See note 1)  <br>
 **Native Mode TV Show Actors** - Enables listing of all TV Show actors in native skin mode.   Default is disabled. (See note 1) <br>
-**Sync Kodi Tags From Mezzmo** - Enable for native Kodi mode to sync Mezmo keywords to Kodi tags.  Default is disabled. (See note 1) <br>
+**Sync Kodi Tags From Mezzmo** - Enable for native Kodi mode to sync Mezmo keywords to Kodi tags.  Default is disabled. (See note 1 and note 2) <br>
 **Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.   <br>
 
-**Note 1** - When enabling these settings a full sync cycle is needed for the Kodi database to update for additional native mode capabilities.
+**Note 1** - When enabling these settings a full sync cycle is needed for the Kodi database to update for additional native mode capabilities. <br>
+**Note 2** - When synching TV show Keywords to Kodi Tags all episodes in Mezzmo must have the keyword which is mapped to the tag.  This is due to Mezzmo not having an exact equivalent to a TV Show in Kodi.  You can use the [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#multi-selecting--bulk-changes) feature to bulk update the keyword all episodes in a TV series.
 <BR>
 <br>
 ### View
