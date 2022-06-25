@@ -26,6 +26,22 @@ A couple of other handy features are metadata locking and UserPoster.
 
 Have you ever gotten your library to a point whre you want it and then a change is made on one of the Internet sites like TMDB, IMDB etc. and the next thing you know your metadata isn't how you wanted it ?  If so, Mezzmo offers a couple of solutions.  First, you can use NFO files or other external metadata but that may not always help with artwork changes and requires a lot more maintenance.  Another way to do this in Mezzmo is top lock the metadata so that Mezzmo will not scrape it again one you have it how you want. This can be accomplished as simply as clicking the [lock icon](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_properties.jpg) on your content.  This can be done on an item by item basis or you can select a group of items or an entire playlist.  If you are good with SQL you can also use an SQL query tool or editor to do bulk updates in the Mezzmo database.  
 
+### No sync
+
+One of the main features of the Mezzmo Kodi addon is the background synchronization of your Mezzmo metadata to all Kodi clients.  However, at times you may not want to sync things like home movies and such, which may not have any metadta of interest, to Kodi.  This is especially true when running in the preferred GUI mode of operation for the addon.  In native mode you will either need to provide your own metadata via manual entry or NFO file or you can create a playlist favorite from the Mezmo GUI move and the favourite will be available in the native Kodi skin view mode.  
+
+Mezzmo offers two easy ways to not sync private content to the Kodi clients, both via the nosync function.  The first way, for existing content in your library is by adding the nosync category to your content. 
+
+![nosync1](https://user-images.githubusercontent.com/63779136/175783092-7cf976e1-9cb0-4d1d-a080-ed2f331f8acd.jpg)
+
+The second way, to automate marking content as nosync you can add a file called _nosync_mezzmo (no file extension) to the root folder location where all new content that you add will automatically have the nosync category added by Mezzmo when it discovers new content.  In this example I do a lot of railfanning (train watching) where I record videos.  I place them in the Trains folder and don't want any of them to sync to any Kodi client.  Mezzmo automatically adds the nosync category whenever I post a new video.  
+
+![nosync2](https://user-images.githubusercontent.com/63779136/175783407-749d57df-ce58-489f-a43a-6d2cd9d8f6be.jpg)
+
+
+You can see the count of nosync videos in the [sync statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics#mezzmo-kodi-addon-logs--statistics).  If you want a complete list of all items mark for nosync use the [CSV export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export#csv-data-export) function in the addon and select ADDON DB - No Sync Videos.   
+
+
 ### UserPoster
 
 Have you ever had actor / actress images which have been scraped from the Internet database sites where you just don't like the image which was retrieved ?  Or have you struggled to determine which actors / actresses in your library have images and which ones don't ?  If so, Mezzmo has a feature called UserPoster.  Essentially it give you the ability to override actor / actress images which have been scraped.  In the Mezzmo database Artwork folder structure there are two folders called Poster and UserPoster.  Poster is managed by Mezzmo and UserPoster is where you can place images which will override Poster images.  So, for instance, if an actor image is found in UserPoster and an image for the same actor is found in Poster, Mezzmo will serve the UserPoster image to the clients. In this way you will always be certain which image the clients see even if it changes on the Internet or similar.  
