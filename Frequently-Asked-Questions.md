@@ -199,6 +199,8 @@ Last updated June 25, 2022
 **Q.**  How does Mezzmo Kodi addon handle music videos ?  <br>
 **A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  The Mezzmo addon currently focuses on movies and TV episodes mapping them to the Kodi equivalaent catrgories.  Everything else, including music videos, home movies and more are mapped to the movie category.  If there is enough interest support for the Kodi music video category can be added to the Mezzmo Kodi addon.
 
+**Q.**  Can I stop the Mezzmo Kodi addon from syncing my home movies or similar content to Kodi ?  <br>
+**A.**  Yes.  The Mezzmo Kodi addon will not sync any video that has nosync in the category.  Mezzmo offers two easy ways to mark your videos.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#no-sync) for more details. 
 
 
 <br> <br> <br>
