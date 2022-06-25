@@ -194,7 +194,12 @@ Last updated June 25, 2022
 **A.** Absolutely and the process is typically automatic.  No more managing complicated NFO files and other complex solutions.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets) for more details on the easy way to do movie sets.
 
 **Q.**  Can Mezzmo update my Kodi Tags ? <br>
-**A.**  Yes.  Beginning with versions 1.1.5.7 and 2.1.5.7 of the Mezzmo Kodi addon you can enable [a setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) that will sync Merzzmo keywords to Kodi Tags giving you an easy and centralized way of managing Kodi Tags across all clients.  The primary use here is with Kodi Native Mode.  Keywords with [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#smart-playlists) are an easy way to manage content in the Mezzmo GUI mode of operation.
+**A.**  Yes.  Beginning with versions 1.1.5.7 and 2.1.5.7 of the Mezzmo Kodi addon you can enable [a setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) that will sync [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#playlists-and-keywords) to Kodi Tags giving you an easy and centralized way of managing Kodi Tags across all clients.  The primary use here is with Kodi Native Mode.  Keywords with [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#smart-playlists) are an easy way to manage content in the Mezzmo GUI mode of operation.
+
+**Q.**  How does Mezzmo Kodi addon handle music videos ?  <br>
+**A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  The Mezzmo addon currently focuses on movies and TV episodes mapping them to the Kodi equivalaent catrgories.  Everything else, including music videos, home movies and more are mapped to the movie category.  If there is enough interest support for the Kodi music video category can be added to the Mezzmo Kodi addon.
+
+
 
 <br> <br> <br>
 
