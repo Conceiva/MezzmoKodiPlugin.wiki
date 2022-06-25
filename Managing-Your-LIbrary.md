@@ -1,5 +1,5 @@
 
-<br>Last updated April 26, 2022
+<br>Last updated June 25, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -32,6 +32,19 @@ Have you ever had actor / actress images which have been scraped from the Intern
 
 I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecker) which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.
 
+
+### Multi-selecting / Bulk Changes
+
+The Mezzmo GUI, like most Microsoft Windows applications, offers the ability to select a group of items to make changes.  To multi-select a group of items you left click on th4e first item to change, hold down the shift key and then click on the last item you want to change.
+
+![bulk_update1](https://user-images.githubusercontent.com/63779136/175782086-e510c612-f1cf-463f-a996-b9d4b4b2ecfa.jpg)
+
+This will select all items you want to change.  Then, while they are all selected, you right click and choose the menu option for the action you want to perform.  In this example selected properties and then scrolled down to keyword to add a keyword to all selected items.  Clicking OK will add the keyword to all selected items.  Multi-selecting is a great way to update or standardize large groups of items in your library.
+
+ 
+![bulk_update2](https://user-images.githubusercontent.com/63779136/175782198-d03a8ca9-4478-43b3-842e-15de3e42dd31.jpg)
+
+ 
 
 ### Playlists and Keywords
 
@@ -66,7 +79,7 @@ And Mezzmo asks for confirmation.
 
 ![library4](https://user-images.githubusercontent.com/63779136/164062234-d753a679-07e2-42b9-a864-6c2304e9cc96.jpg)
 
-How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also multi-select many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
+How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary/_edit#multi-selecting--bulk-changes)many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
 
 ![library5](https://user-images.githubusercontent.com/63779136/164062305-34319545-375f-4f3c-9543-0afa3d9d352e.jpg)
 
