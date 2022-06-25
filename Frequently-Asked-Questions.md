@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated May 4, 2022
+Last updated June 25, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -192,6 +192,9 @@ Last updated May 4, 2022
 
 **Q.** Does Mezzmo and the Mezzmo Kodi addon support movies sets ? <br>
 **A.** Absolutely and the process is typically automatic.  No more managing complicated NFO files and other complex solutions.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets) for more details on the easy way to do movie sets.
+
+**Q.**  Can Mezzmo update my Kodi Tags ? <br>
+**A.**  Yes.  Beginning with versions 1.1.5.7 and 2.1.5.7 of the Mezzmo Kodi addon you can enable [a setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) that will sync Merzzmo keywords to Kodi Tags giving you an easy and centralized way of managing Kodi Tags across all clients.  The primary use here is with Kodi Native Mode.  Keywords with [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#smart-playlists) are an easy way to manage content in the Mezzmo GUI mode of operation.
 
 <br> <br> <br>
 
