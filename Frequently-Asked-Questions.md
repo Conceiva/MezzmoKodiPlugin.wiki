@@ -18,7 +18,7 @@ Last updated June 26, 2022
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  it's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
 
-**Q.** Does the Mezzmo Kodi addon require Internet connectivity > <br>
+**Q.** Does the Mezzmo Kodi addon require Internet connectivity ? <br>
 **A.** No.  You can play media from Mezzmo with the Mezzmo Kodi addon without any Internet connectivity.  Although, it isn't required it is desired mainly for Mezzmo Kodi addon automatic updates (although these can done locally) and for playing trailers on the Internet.  Mezzmo needs Internet for metadata scraping but nothing else.  Artwork and such is served from the Mezzmo server and cached by Kodi. Artwork cache expiration with the Mezzmo Kodi addon can be immediate or every 30 minutes, depending upon the addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).
 
 **Q.** The [Kodi website](https://kodi.wiki/view/UPnP) says uPNP is insecure.  Is this really true ? <br>
@@ -88,6 +88,9 @@ Last updated June 26, 2022
 
 **Q.** A number of Kodi addons have seen development wane or stop.  Is the Mezzmo Kodi addon being actively developed ? <br>
 **A.** Yes, the development activity has been continuous and was one of the primary reasons for adding the automatic update capability.  For a complete history of development activities please see the [readme.txt](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) file
+
+**Q.**  Some addons have a lot of depencencies whicha re hard to manage and often break.  Does the Mezzmo Kodi addon have dependencies ? <br>
+**A.**  Currently the Mezzmo Kodi addon does not leverage any other dependencies other than Python which is provided native to Kodi.  Like you I do not want to manage a lot of other things which could impact stability of the addon.  My goal is to make everything native to the addon itself.  
 
 **Q.** How do I get help ? <br>
 **A.** The Mezzmo Kodi addon has two support forums, one of Kodi and another on Mezzmo.  Please see [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) for more details.
