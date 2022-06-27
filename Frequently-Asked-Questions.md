@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated June 25, 2022
+Last updated June 26, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -197,10 +197,10 @@ Last updated June 25, 2022
 **A.**  Yes.  Beginning with versions 1.1.5.7 and 2.1.5.7 of the Mezzmo Kodi addon you can enable [a setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) that will sync [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#playlists-and-keywords) to Kodi Tags giving you an easy and centralized way of managing Kodi Tags across all clients.  The primary use here is with Kodi Native Mode.  Keywords with [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#smart-playlists) are an easy way to manage content in the Mezzmo GUI mode of operation.
 
 **Q.**  How does Mezzmo Kodi addon handle music videos ?  <br>
-**A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  The Mezzmo addon currently focuses on movies and TV episodes mapping them to the Kodi equivalaent catrgories.  Everything else, including music videos, home movies and more are mapped to the movie category.  If there is enough interest support for the Kodi music video category can be added to the Mezzmo Kodi addon.
+**A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  The Mezzmo Kodi addon currently focuses on movies and TV episodes mapping them to the Kodi equivalaent categories.  Everything else, including music videos, home movies and more are mapped to the movie category.  If there is enough interest support for the Kodi music video category it can be added to the Mezzmo Kodi addon.
 
 **Q.**  Can I stop the Mezzmo Kodi addon from syncing my home movies or similar content to Kodi ?  <br>
-**A.**  Yes.  The Mezzmo Kodi addon will not sync any video that has nosync in the category.  Mezzmo offers two easy ways to mark your videos.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#no-sync) for more details. 
+**A.**  Yes.  The Mezzmo Kodi addon will not sync any video that has nosync in the category.  Mezzmo offers two easy ways to mark your videos for nosync.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#no-sync) for more details. 
 
 
 <br> <br> <br>
