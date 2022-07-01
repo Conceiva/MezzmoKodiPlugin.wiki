@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated June 25, 2022
+Last updated July 1, 2022
 
 ### Timers & Servers
 
@@ -42,7 +42,7 @@ Last updated June 25, 2022
 ![addon_settings13](https://user-images.githubusercontent.com/63779136/175776799-7d1d1ea5-4497-440b-bf19-72ee1115066c.jpg)
 
 
-**Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata and similar in native mode operation.  Default is disabled.   (See note 1) <br>
+**Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata, movie sets and similar in native mode operation.  Default is disabled.   (See note 1) <br>
 **Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.  (See note 1)  <br>
 **Native Mode TV Show Actors** - Enables listing of all TV Show actors in native skin mode.   Default is disabled. (See note 1) <br>
 **Sync Kodi Tags From Mezzmo** - Enable for native Kodi mode to sync Mezmo keywords to Kodi tags.  Default is disabled. (See note 1 and note 2) <br>
