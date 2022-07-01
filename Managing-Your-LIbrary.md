@@ -1,5 +1,5 @@
 
-<br>Last updated June 25, 2022
+<br>Last updated July 1, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -156,6 +156,12 @@ Then to display the movie set I prefer to use a Smart Playlist.  For this exampl
 Like all other Mezzmo library additions, the Star Wars playlist was instantly available to all Kodi clients.  The creation of this took just a few seconds.  Try doing this with other solutions.
 
 ![moviesets3](https://user-images.githubusercontent.com/63779136/164950847-b08a1842-c724-4d81-98e6-22c980846d85.jpg)
+
+Movie sets are also supported in native mode.  When Kodi Native Mode Sync is enabled in the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) the Mezzmo series information will sync to the Kodi movie sets information resulting in the sets being created for native mode operation.  
+
+![moviesets4](https://user-images.githubusercontent.com/63779136/176846954-d8fe1237-d8d6-4caa-9b2f-e2a7dc082bfb.jpg)
+
+
 
 ### My View
 
