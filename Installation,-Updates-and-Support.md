@@ -39,7 +39,7 @@ Once you install the Mezzmo Kodi addon and launch it into GUI mode the first thi
 
 ![connections1](https://user-images.githubusercontent.com/63779136/177034112-d06566fb-2182-4f85-9655-34725c16025f.jpg)
 
-If your server is not listed you can try hitting Refresh and letting it try again to automatically discover your server.  Make sure your server is started in the Mezzmo GUI.  If your Mezzmo server still isn't automatically discovered you can enter the server IP address manually by clicking on Add Mezzmo Server.  Once you enter the IP address and server port number (Kodi 19 only) you should see your server listed.
+If your server is not listed you can try hitting Refresh and letting it try again to automatically discover your server.  Make sure your server is started in the Mezzmo GUI.  If your Mezzmo server still isn't automatically discovered you can enter the server IP address manually by clicking on Add Mezzmo Server.  Once you enter the IP address you should see your server listed.
 
 ![connections2](https://user-images.githubusercontent.com/63779136/177034245-c51fbc39-dced-4f03-8e36-ac1c295d3b13.jpg)
 
@@ -47,7 +47,10 @@ If your server is not listed you can try hitting Refresh and letting it try agai
 
 * Manually entered IP addresses will be remembered through restarts of the Mezzmo Kodi addon.
 * They will only be deleted if you do a Refresh and will need to be manually added again.
-* Manually entered IP addresses are for Mezzmo servers and will not work with other uPNP servers.  
+* Manually entered IP addresses are for Mezzmo servers and will not work with other uPNP servers.
+* Your Mezzmo server must be running on the standard port 53168.  
+
+Support for manually adding non-Mezzmo uPNP servers and Mezzmo running on nonstandard ports will be considered if there is enough demand.  
 
 
 <br> <br> <br>
