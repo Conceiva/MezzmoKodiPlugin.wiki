@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated July 1, 2022
+Last updated July 3, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -20,6 +20,9 @@ Last updated July 1, 2022
 
 **Q.** Does the Mezzmo Kodi addon require Internet connectivity ? <br>
 **A.** No.  You can play media from Mezzmo with the Mezzmo Kodi addon without any Internet connectivity.  Although, it isn't required it is desired mainly for Mezzmo Kodi addon automatic updates (although these can done locally) and for playing trailers on the Internet.  Mezzmo needs Internet for metadata scraping but nothing else.  Artwork and such is served from the Mezzmo server and cached by Kodi. Artwork cache expiration with the Mezzmo Kodi addon can be immediate or every 30 minutes, depending upon the addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).
+
+**Q.**  How does the Mezzmo Kodi addon connect to my Mezzmo server ? <br>
+**A.**  The addon uses an autodiscovery mechanism via a network broadcast.  Normally this discovery process is automatic.  If your server can't be found you can enter the IP address for your Mezzmo server manually.  Make sure your Mezmo server has been started in the Mezzmo GUI and [see here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation%2C-Updates-and-Support/_edit#managing-your-mezzmo-servers) for more information.
 
 **Q.** The [Kodi website](https://kodi.wiki/view/UPnP) says uPNP is insecure.  Is this really true ? <br>
 **A.** Technically yes.  uPNP and HTTP, as network protocols, have no inherent security controls.  However, the Mezmo Kodi addon running with Mezzmo provides security to alleviate this concern.  Mezzmo provides options to control who can access your library with its [Media Devices](http://www.mezzmo.com/wiki/doku.php?id=media_devices) capability where you can set it up so you must grant access before a device can access your library.  All sharing solutions have some form of risk.  If you have specific concerns, see the [support page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) for help. 
