@@ -46,7 +46,7 @@ If your server is not listed you can try hitting Refresh and letting it try agai
 **Notes on manually entered server IP addresses:**
 
 * Manually entered IP addresses will be remembered through restarts of the Mezzmo Kodi addon.
-* They will only be deleted if you do a Refresh and will need to be manually added again.
+* They will only be deleted if you perform a Refresh and they will need to be manually added again.
 * Manually entered IP addresses are for Mezzmo servers and will not work with other uPNP servers.
 * Your Mezzmo server must be running on the standard port 53168.  
 
