@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated July 3, 2022
+Last updated July 4, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -16,7 +16,7 @@ Last updated July 3, 2022
 **A.** The addon has not yet been tested with  Kodi 20 but I am unaware of any changes in Kodi 20 which would keep the [Kodi 19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) version of the addon from working properly.  I will be testing the addon with Kodi 20 as development on Kodi 20 progresses further.
 
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
-**A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  it's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
+**A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
 
 **Q.** Does the Mezzmo Kodi addon require Internet connectivity ? <br>
 **A.** No.  You can play media from Mezzmo with the Mezzmo Kodi addon without any Internet connectivity.  Although, it isn't required it is desired mainly for Mezzmo Kodi addon automatic updates (although these can done locally) and for playing trailers on the Internet.  Mezzmo needs Internet for metadata scraping but nothing else.  Artwork and such is served from the Mezzmo server and cached by Kodi. Artwork cache expiration with the Mezzmo Kodi addon can be immediate or every 30 minutes, depending upon the addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).
@@ -24,12 +24,14 @@ Last updated July 3, 2022
 **Q.**  How does the Mezzmo Kodi addon connect to my Mezzmo server ? <br>
 **A.**  The addon uses an autodiscovery mechanism via a network broadcast.  Normally this discovery process is automatic.  If your server can't be found you can enter the IP address for your Mezzmo server manually.  Make sure your Mezmo server has been started in the Mezzmo GUI and [see here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation%2C-Updates-and-Support/_edit#managing-your-mezzmo-servers) for more information.
 
+**Q.**  I changed the IP address on my Mezzmo server and now I keep getting a server not responding error when the Mezzmo Kodi addon starts.  How do I fix this ? <br>
+**A.**  After you OK the server not responding error message click the [refresh option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers).  This will eliminate all current server entries and refresh your server list based upon a new autodiscovery, including the new IP address of your server.
+
 **Q.** The [Kodi website](https://kodi.wiki/view/UPnP) says uPNP is insecure.  Is this really true ? <br>
 **A.** Technically yes.  uPNP and HTTP, as network protocols, have no inherent security controls.  However, the Mezmo Kodi addon running with Mezzmo provides security to alleviate this concern.  Mezzmo provides options to control who can access your library with its [Media Devices](http://www.mezzmo.com/wiki/doku.php?id=media_devices) capability where you can set it up so you must grant access before a device can access your library.  All sharing solutions have some form of risk.  If you have specific concerns, see the [support page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) for help. 
 
 **Q.** Can I use the Mezzmo Kodi addon with my current uPNP server even if I am not running Mezzmo ? <br>
 **A.** Absolutely.  While the Mezzmo Kodi addon really shines with a Mezzmo server, it has full [uPNP support](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) for non-Mezzmo servers.  [If enabled](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) it will try to discover all uPNP servers on your network and when you access them it will pull all available metadata  from them. It will also attempt to stream using HTTP vs. uPNP for improved reliability.  But the ultimate experience is the Mezzmo Kodi addon working with a Mezzmo server. [Click here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support#mezzmo-kodi-addon-generic-upnp-server-support) to see which uPNP servers the Mezzmo Kodi addon has been tested with.  If your uPNP server isn't on this list, it will still likely work.  
-
 
 **Q.** Will Mezzmo and the Mezzmo Kodi addon support my large library ? <br>
 **A.**  Mezzmo has been tested with up to 500,000 items in its database and over 500TB in media content.  The Mezzmo Kodi Addon has been tested up to 17,000 videos and over 70,000 actors / actresses being written to the Kodi DB.  The Mezzmo Kodi addon should be able to support any library up to the ability of Kodi to render the number of items via Python.  If you have specific questions, please reach out in the [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support).
@@ -38,7 +40,7 @@ Last updated July 3, 2022
 **A.** There are no built-in limits but Mezzmo has been tested streaming 8 concurrent Blu-Ray quality full bitrate streams (over 350mbps) with no issues.  The only known limitation is the speed of the LAN interface on the Mezzmo server.
 
 **Q.** Does the Mezzmo Kodi Addon interfere or interact with any other Kodi addons ? <br>
-**A.** By design the addon should not interfere with any other Kodi addons.  Some of its functionality can be used to replace a number of your current addons thereby reducing your Kodi complexity and overall maintenance.  As with any software installation, it is suggested that you backup your Kodi databases prior to installation.  The addon cannot account for every Kodi addon possibility, especially ones which write to the Kodi database.
+**A.** By design the addon should not interfere with any other Kodi addons.  Some of its functionality can be used to replace a number of your current addons thereby reducing your Kodi complexity and overall maintenance.  As with any software installation, **it is suggested that you backup your Kodi databases prior to installation**.  The addon cannot account for every Kodi addon possibility, especially ones which write to the Kodi database.
 
 **Q.** Can I test Mezzmo and the Mezzmo Kodi Addon with my existing MySQL, MariaDB or similar installation ? <br>
 **A.** Yes, and this is recommended if you are wanting to migrate so that you can see the side-by-side improvements.  All you need to do is install the Mezzmo server software, point it at your existing library files, let it import them into its library and then install the Mezzmo Kodi client.  You can [look here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-overview) to see a better overview of how it works and can run in parallel.  There will be a little time up front to build your library and likely play with its organization, now that you'll have a set of powerful tools to customize your layout but you'll free up a lot of time previously spent managing Kodi clients, metadata importing and many other issues often encountered with these other solutions.
@@ -47,7 +49,7 @@ Last updated July 3, 2022
 **A.** There are no inherent limits to the number of [uPNP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) the Mezzmo Kodi addon will discover and can browse, including multiple Mezzmo servers.  However, it will only sync to one right now.  The sync server can be selected in the [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers).  If you only have one Mezzmo server it is selected as the sync server automatically. 
 
 **Q.** Why does the Mezzmo Kodi Addon write to the Kodi database ?  <br>
-**A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.
+**A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.  When running the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access), you can select with the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) what Mezzmo data is synchronized to your Kodi client.
 
 **Q.** How does the Mezzmo Kodi Addon keep its data separate in the Kodi database ? <br>
 **A.** The Kodi database has a table called path.  In this table are specific unique entries created by the Mezzmo Kodi addon for Mezzmo servers and content.  All other Mezzmo data in the Kodi database is linked back to these unique entries.  All other Kodi DB data is ignored by the addon.
@@ -203,7 +205,7 @@ Last updated July 3, 2022
 **A.**  Yes.  Beginning with versions 1.1.5.7 and 2.1.5.7 of the Mezzmo Kodi addon you can enable [a setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) that will sync [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#playlists-and-keywords) to Kodi Tags giving you an easy and centralized way of managing Kodi Tags across all clients.  The primary use here is with Kodi Native Mode.  Keywords with [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#smart-playlists) are an easy way to manage content in the Mezzmo GUI mode of operation.
 
 **Q.**  How does Mezzmo Kodi addon handle music videos ?  <br>
-**A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  The Mezzmo Kodi addon currently focuses on movies and TV episodes mapping them to the Kodi equivalaent categories.  Everything else, including music videos, home movies and more are mapped to the movie category.  If there is enough interest support for the Kodi music video category it can be added to the Mezzmo Kodi addon.
+**A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  The Mezzmo Kodi addon currently focuses on movies and TV episodes mapping them to the Kodi equivalaent categories.  Everything else, including music videos, home movies and more are mapped to the movie category.  If there is enough interest, support for the Kodi music video category can be added to the Mezzmo Kodi addon.
 
 **Q.**  Can I stop the Mezzmo Kodi addon from syncing my home movies or similar content to Kodi ?  <br>
 **A.**  Yes.  The Mezzmo Kodi addon will not sync any video that has nosync in the category.  Mezzmo offers two easy ways to mark your videos for nosync.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#no-sync) for more details. 
