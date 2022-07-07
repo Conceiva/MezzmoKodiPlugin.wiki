@@ -62,7 +62,7 @@ You should get a notification message indicating your server was added and once 
 * The server name displayed in the listing is obtained from the server.  It cannot be changed in the Mezzmo Kodi addon. 
  
 
-Support for manually adding non-Mezzmo uPNP servers and Mezzmo running on nonstandard ports is available on versions 1.1.6.1 / 2.1.6.1  and higher of the Mezzmo Kodi addonr.  
+Support for manually adding non-Mezzmo uPNP servers and Mezzmo running on nonstandard ports is available on versions 1.1.6.1 / 2.1.6.1  and higher of the Mezzmo Kodi addon.  
 
 
 <br> <br> <br>
