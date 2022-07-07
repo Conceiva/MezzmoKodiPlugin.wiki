@@ -21,6 +21,7 @@ Here are the latest results (April 2022):
 | Mezzmo                | Video, Music, Pictures and full Mezzmo integration (database sync,     |
 |                       | bookmark sharing, full metadata, rapid search and much more)           |
 | Windows 10            | Video, Music, Pictures                                                 |
+| Jellyfin              | Video, Music                                                           |
 | Kodi 18/19            | Video, Music                                                           |
 | SiliconDust           | Video                                                                  |
 | PlayOn                | Video                                                                  |
