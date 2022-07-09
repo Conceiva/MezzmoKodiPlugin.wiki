@@ -14,7 +14,7 @@ Once all have been discovered the Mezzmo Kodi addon will display all uPNP server
 If your uPNP server is not automatically discovered in the server list you can add it manually.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) for more details. <br><br>
 
 A number of common uPNP servers have been tested for video, music and picture support.  
-Here are the latest results (April 2022):  
+Here are the latest results (July 2022):  
 
 | uPNP Server           |                         Media types and features                       |
 |-----------------------|------------------------------------------------------------------------|
