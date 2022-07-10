@@ -94,7 +94,7 @@ Last updated July 10, 2022
 **Q.** A number of Kodi addons have seen development wane or stop.  Is the Mezzmo Kodi addon being actively developed ? <br>
 **A.** Yes, the development activity has been continuous and was one of the primary reasons for adding the automatic update capability.  For a complete history of development activities please see the [readme.txt](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) file
 
-**Q.**  Some addons have a lot of depencencies whicha re hard to manage and often break.  Does the Mezzmo Kodi addon have dependencies ? <br>
+**Q.**  Some addons have a lot of depencencies which are hard to manage and often break.  Does the Mezzmo Kodi addon have dependencies ? <br>
 **A.**  Currently the Mezzmo Kodi addon does not leverage any other dependencies other than Python which is provided native to Kodi.  Like you I do not want to manage a lot of other things which could impact stability of the addon.  My goal is to make everything native to the addon itself.  
 
 **Q.** How do I get help ? <br>
