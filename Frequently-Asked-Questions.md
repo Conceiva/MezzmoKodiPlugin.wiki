@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated July 4, 2022
+Last updated July 10, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -210,6 +210,8 @@ Last updated July 4, 2022
 **Q.**  Can I stop the Mezzmo Kodi addon from syncing my home movies or similar content to Kodi ?  <br>
 **A.**  Yes.  The Mezzmo Kodi addon will not sync any video that has nosync in the category.  Mezzmo offers two easy ways to mark your videos for nosync.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#no-sync) for more details. 
 
+**Q.**  Can I adjust the size of my poster and backdrop files from Mezzmo either because they are fuzzy or take up too much space on my Kodi device ? <br>
+**A.**  Yes, the default poster and backdrop sizes can be changed in the Mezzmo [streaming options](http://www.mezzmo.com/wiki/doku.php?id=options_streaming).  Note that you will need to perform maintenace on your Mezzmo library in order to change existing files to the new size.  Also, these are global settings.  If you want a different device setting you will need to update the profile for your device. Contact Mezzmo support if you are unsure how to do this.
 
 <br> <br> <br>
 
