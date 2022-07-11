@@ -1,6 +1,6 @@
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other uPNP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other uPNP](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) server content is accessible via the addon GUI mode. 
 
-Last updated June 25, 2022 
+Last updated July 11, 2022 
      
 **Note that native mode is disabled by default.  When enabling native mode in the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) you will need to initially wait for the daily sync process to update the format of Mezzmo data written to the Kodi database.  You can speed up the process by clearing the Mezzmo data in the Kodi DB from the [addon settings.](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control)**
 
@@ -34,15 +34,38 @@ All other Kodi context menu items remain and operate normally except for Mark as
 
 I've attempted to make as much Mezzmo functionality as possible available via the native Kodi interface but there are some limitations due to what Kodi supports and how some skins operate vs. browsing the Mezzmo library via the GUI mode.  This is why the Mezzmo Addon GUI quick launch feature exists.
 
-**Here's a list of the current Kodi native mode limitations which are only available via the Mezzmo GUI mode:**
 
-* Audio / music and picture playback (including slideshow viewing)
-* Performance statistics
-* Delayed bookmark sharing between 2 clients running Kodi native mode. Kodi native to Mezzmo GUI and Mezmo GUI to Kodi native are real time.
-* Default view modes for Movies, TV Shows and others (Managed by the Kodi skin)
-* Managing Kodi artwork caching (limited to time based)
+**Here's a comparison of features available in GUI and Native mode:**
 
-[Other features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki#mezzmo-addon-features) of the Mezzmo Kodi Addon, not listed above are available in native mode.  
+
+| Mezzmo Feature         |     GUI Mode     |     Native Mode    |
+|------------------------|------------------|--------------------|
+| Browse Mezzmo Library  |       Yes        | See note 1         |
+| Mezzmo Music           |       Yes        |        No          |
+| Mezzmo Pictures        |       Yes        |        No          |
+| Log viewing            |       Yes        |       Yes          |
+| Performance stats      |       Yes        |        No          |
+| Metadata & artwork     |       Yes        |       Yes          |
+| Set / Clear playcount  |       Yes        |       Yes          |
+| Paused autopstop       |       Yes        |       Yes          |
+| Movie Trailers         |       Yes        |       Yes          |
+| Share resume points    |       Yes        | See note 2         |
+| Parental Controls      |       Yes        |       Yes          |
+| Kodi - Mezzmo DB sync  |       Yes        |       Yes          |
+| Autostart playlist     |       Yes        |       N/A          |
+| Smart playlists        |       Yes        | See note 1         |
+| Active playlists       |       Yes        | See note 1         |
+| Slideshow viewer       |       Yes        |        No          |
+| Paused playback rewind |       Yes        |       Yes          |
+| Auto software upgrades |       Yes        |       Yes          |
+| Manage artwork caching |       Yes        | Time based only    |
+| Default view modes     |       Yes        |       N/A          |
+
+
+Note 1 - Mezzmo playlists (including Smart,m Active and others) can be added to Kodi favourites. <br>
+Note 2 - In Kodi native mode bookmark sharing to Kodi clients is via the sync process and an be delayed.  GUI mode bookmark sharing is immediate since it reads directly from the Mezzmo server.
+
+
 
 
 <br>
