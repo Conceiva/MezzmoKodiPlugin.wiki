@@ -60,6 +60,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | Auto software upgrades |       Yes        |       Yes          |
 | Manage artwork caching |       Yes        | Time based only    |
 | Default view modes     |       Yes        |       N/A          |
+| CSV data export        |       Yes        |       Yes          |
 
 
 Note 1 - Mezzmo playlists (including Smart,m Active and others) can be added to Kodi favourites. <br>
