@@ -1,4 +1,4 @@
-Last updated July 7, 2022
+Last updated July 12, 2022
 
 ## Mezzmo Kodi Addon Installation, Updates and Support
 
@@ -10,6 +10,11 @@ Using the Mezzmo and the Kodi addon is a simple process:
 1. Install Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting) .
 2. Import your video, music and pictures into Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#adding_files_into_mezzmo)  [Supported media types.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#supported_formats)
 3. Installation of the Mezzmo Kodi addon is as simple as downloading from [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin) and installing from the zipfile in Kodi.  Detailed instructions can be [found here](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_for_kodi_user_guide#installing_the_mezzmo_for_kodi_add-on_into_your_kodi_setup) .
+<br> <br>
+
+**Mezzmo Kodi Addon only installation.**
+
+If you have an existing Mezzmo or uPNP server and only want to install the Mezzmo Kodi addon then you can skip steps 1 & 2.  If you are accessing a new or existing uPNP server, please see the [uPNP Server page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) and pay close attention to the proper [view setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
 <br> <br>
 
 ### Updates
