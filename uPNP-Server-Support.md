@@ -1,4 +1,4 @@
-Last updated July 12, 2022
+Last updated July 20, 2022
 
 ### Mezzmo Kodi Addon Generic uPNP Server Support
 
@@ -21,7 +21,7 @@ Here are the latest results (July 2022):
 | Mezzmo                | Video, Music, Pictures and full Mezzmo integration (database sync,     |
 |                       | bookmark sharing, full metadata, rapid search and much more)           |
 | Windows 10            | Video, Music, Pictures                                                 |
-| Bubble uPNP           | Video, Music                                                           |
+| Bubble uPNP           | Video, Music  (via proxy mode)                                         |
 | Jellyfin              | Video, Music                                                           |
 | Kodi 18/19            | Video, Music                                                           |
 | SiliconDust           | Video                                                                  |
