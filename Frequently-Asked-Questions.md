@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated July 25, 2022
+Last updated July 26, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -145,7 +145,7 @@ Last updated July 25, 2022
 **Q.** Does Mezzmo and the Mezzmo Kodi addon support external subtitles ? <br>
 **A.** Yes.  Mezzmo has broad support for many different external subtitle [formats](http://www.conceiva.com/products/mezzmo/formatsupport.asp#SubtitleExternalRead).  Embedded and external subtitles are streamed to the Mezzmo Kodi addon and are fully playable by Kodi.  You can specify how subtitles are streamed via Mezzmo [settings](https://user-images.githubusercontent.com/63779136/164109568-2d1b9a24-3176-4442-a079-b053413183b9.jpg) for the media being streamed. 
 
-**Q.** Can I se a preferred audio track for my media with Mezzmo and the Mezzmo Kodi aoon ? <br>
+**Q.** Can I set a preferred audio track for my media with Mezzmo and the Mezzmo Kodi aoon ? <br>
 **A.** Yes, there are three ways to do this.  First, you can set it at the [system level](http://www.mezzmo.com/wiki/doku.php?id=options_streaming) in Mezzmo which will apply to all media and all clients.  Second, you can set it at the media level using the Mezzmo [properties feature](https://user-images.githubusercontent.com/63779136/164247073-c1a543d1-df5a-4ac1-a818-94b054e10ecf.jpg) and lastly you can use your typical Kodi selection on your Kodi client's audio settings.  I recommend option 1 or 2 if you have multiple Kodi clients or non-Kodi clients.  This allows central control. 
 
 **Q.** Why don't I see all of my non-Mezzmo uPNP server metadata when using the Mezzmo Kodi addon ? <br>
@@ -167,6 +167,9 @@ Last updated July 25, 2022
 
 **Q.**  How do I add content to my Mezzmo library and the Mezzmo Kodi addon ? <br>
 **A.**  With a Mezzmo and Mezzmo Kodi addon solution you only need to add content to your Mezzmo library.  The Mezzmo Kodi addon will see content from Mezmo and display it using Kodi.  it will also pickup any new Mezzmo content during the hourly sync process and update Kodi automatically in the background.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#adding-content) for how to import content into Mezzmo.
+
+**Q.**  Can Mezzmo automatically scan for new and changed content in my library vs. doing it manually ?  <br>
+**A.**  Absolutely yes.  Mezzmo allows you to set a timer in a library folder by folder basis.  You can set your PVR folders to a couple of minutes, popular movie folders to a few hours and other folders never.  You have total control.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#automatic-discovery) for more information. 
 
 **Q.** Deleting content from my Kodi library has always been a bit problematic.  Is it easier with Mezzmo ? <br>
 **A.** It should be.  The Mezzmo interface and underlying database is very fast and tuned for integrity and high performance.   See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#deleting-content) for complete details on how to manage deleting old content from your library.  
