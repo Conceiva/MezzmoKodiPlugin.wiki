@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated July 10, 2022
+Last updated July 25, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -11,6 +11,9 @@ Last updated July 10, 2022
 
 **Q.** Will the Mezmo Kodi addon run on both Kodi 18 and Kodi 19 ? <br>
 **A.** Yes.  There is two versions of the addon, supporting [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin) and [Kodi 19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+).  They have feature parity.
+
+**Q.**  Do all of my Kodi clients need to be on the same version of sofwtare like some other Kodi media sharing options ? <br>
+**A.**  No.  You can mix and match Kodi 18 and 19 clients, as well as use nonKodi clients and web clients.  All at the same time.
 
 **Q.** What about Kodi v20 (Nexus) ? <br>
 **A.** The addon has not yet been tested with  Kodi 20 but I am unaware of any changes in Kodi 20 which would keep the [Kodi 19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) version of the addon from working properly.  I will be testing the addon with Kodi 20 as development on Kodi 20 progresses further.
