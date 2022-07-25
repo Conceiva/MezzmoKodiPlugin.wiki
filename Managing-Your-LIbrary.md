@@ -15,7 +15,7 @@ If you already have your video, audio or image content laid out on your drives, 
 
 ### Automatic Discovery
 
-With other solutions, including native Kodi, importing and discovery of new content is a manual process.  This is often inconvenient with things like PVR solutions and similar.  With Mezzmo you have the ability to schedule how often, if ever, that Mezzmo will look at a folder for new or changed content.  In this example the scan time is 3 minutes to look for newly recorded OTA PVR recordings.  If new content is discovered Mezzmo will fetch all artwork and metadata.  If the video properties change then Mezzmo will update the duration and similar data.
+With other solutions, including native Kodi, importing and discovery of new content is often a manual process.  This can be inconvenient with things like PVR solutions and similar where new content is being added regularly.  With Mezzmo you have the ability to schedule how often, if ever, that Mezzmo will look at a folder for new or changed content.  This is a folder by folder setting.  In this example the scan time is 3 minutes to look for newly recorded OTA PVR recordings.  If new content is discovered Mezzmo will fetch all artwork and metadata.  If the video properties have changed then Mezzmo will update the duration, codec and similar data.
 
 ![content1](https://user-images.githubusercontent.com/63779136/180893108-055b2f05-a23f-4f78-9334-fe5b18371038.jpg)
 
