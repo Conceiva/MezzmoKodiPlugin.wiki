@@ -19,6 +19,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 - Shows media in the sort order from the server
 - More metadata than standard UPnP view with support for most [uPNP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support)
 - Automatic Mezzmo and Kodi database synchronization using a background process
+- [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#automatic-discovery) of new library content
 - Automatically stop paused playback [user selectable](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) timer
 - Performance [statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) and log viewing
 - [Option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) for managing Kodi artwork caching for Mezzmo
