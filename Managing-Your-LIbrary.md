@@ -103,7 +103,7 @@ And Mezzmo asks for confirmation.
 
 ![library4](https://user-images.githubusercontent.com/63779136/164062234-d753a679-07e2-42b9-a864-6c2304e9cc96.jpg)
 
-How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary/_edit#multi-selecting--bulk-changes)many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
+How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary/_edit#multi-selecting--bulk-changes) many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
 
 ![library5](https://user-images.githubusercontent.com/63779136/164062305-34319545-375f-4f3c-9543-0afa3d9d352e.jpg)
 
