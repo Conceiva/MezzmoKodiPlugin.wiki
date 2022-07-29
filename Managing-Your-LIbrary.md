@@ -59,7 +59,7 @@ I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecke
 
 ### Multi-selecting / Bulk Changes
 
-The Mezzmo GUI, like most Microsoft Windows applications, offers the ability to select a group of items to make changes.  To multi-select a group of items you left click on th4e first item to change, hold down the shift key and then click on the last item you want to change.
+The Mezzmo GUI, like most Microsoft Windows applications, offers the ability to select a group of items to make changes.  To multi-select a group of items you left click on the first item to change, hold down the shift key and then click on the last item you want to change.
 
 ![bulk_update1](https://user-images.githubusercontent.com/63779136/175782086-e510c612-f1cf-463f-a996-b9d4b4b2ecfa.jpg)
 
