@@ -173,7 +173,7 @@ Movie sets are also supported in native mode.  When Kodi Native Mode Sync is ena
 
 ### My View
 
-This is where we pull it all together.  Have you ever wanted to organize your Kodi view with just the content you want and have it look the way you want across all your Kodi clients ?  well now you can.  In this example I try to use the tools above to create what I call My View.  My View is a blank playlist I create under Video that I will use as my default Kodi view.  I will populate My View with a few playlists of my choosing.  I don't suggest removing the default Video, Music, Photos playlists although you can in Mezzmo.  The beauty of Mezzmo is that you pretty much have full control of what the clients see.
+This is where we pull it all together.  Have you ever wanted to organize your Kodi view with just the content you want and have it look the way you want across all your Kodi clients ?  Well now you can.  In this example I try to use the tools above to create what I call My View.  My View is a blank playlist I create under Video that I will use as my default Kodi view.  I will populate My View with a few playlists of my choosing.  I don't suggest removing the default Video, Music, Photos playlists although you can in Mezzmo.  The beauty of Mezzmo is that you pretty much have full control of what the clients see.
 
 I'll start by creating the blank playlist called My View.  
 
