@@ -2,7 +2,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated July 26, 2022
+Last updated July 31, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -108,6 +108,9 @@ Last updated July 26, 2022
 
 **Q.** What kind of media content is supported by Mezzmo and the Mezzmo Kodi addon  <br>
 **A.** Almost all kinds of video, audio and picture content is supported.  For a complete list see the Mezzmo website for [containers](http://www.mezzmo.com/wiki/doku.php?id=supported_container_formats) and media type support or contact Mezzmo [support](http://www.conceiva.com/support/default.asp) if you have questions.
+
+**Q.**  With other streaming solutions like Plex, there are separate addons for native Kodi support and a Plex GUI.  Does Mezzmo have separate addons ? <br>
+**A.**  No.  With the Mezzmo Kodi addon you can choose GUI mode, native mode or both simultaneously.  The default is GUI mode but [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) can be enabled in the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).  From the native mode Mezzmo [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) item you can launch the GUI for [advanced features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#limitations) provided in GUI mode.
 
 **Q.** What about h265 and bitstream audio ? <br>
 **A.** Both are fully supported, including at 4K at full UHD bitrates with no stuttering or often seen similar issues.  
