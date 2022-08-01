@@ -1,5 +1,5 @@
 
-<br>Last updated July 25, 2022
+<br>Last updated August 1, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -36,7 +36,7 @@ Have you ever gotten your library to a point whre you want it and then a change 
 
 ### No sync
 
-One of the main features of the Mezzmo Kodi addon is the background synchronization of your Mezzmo metadata to all Kodi clients.  However, at times you may not want to sync things like home movies and such, which may not have any metadta of interest, to Kodi.  This is especially true when running in the preferred GUI mode of operation for the addon.  In native mode you will either need to provide your own metadata via manual entry or NFO file or you can create a playlist favorite from the Mezmo GUI move and the favourite will be available in the native Kodi skin view mode.  
+One of the main features of the Mezzmo Kodi addon is the background synchronization of your Mezzmo metadata to all Kodi clients.  However, at times you may not want to sync things like home movies and such, which may not have any metadata of interest, to Kodi.  This is especially true when running in the preferred GUI mode of operation for the addon.  In native mode you will either need to provide your own metadata via manual entry or NFO file or you can create a playlist favorite from the Mezmo GUI move and the favourite will be available in the native Kodi skin view mode.  
 
 Mezzmo offers two easy ways to not sync private content to the Kodi clients, both via the nosync function.  The first way, for existing content in your library is by adding the nosync category to your content. You can use the [multi-select feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#multi-selecting--bulk-changes) to make bulk updates.
 
@@ -126,7 +126,7 @@ Here's the resulting Smart Playlist in the Mezzmo Kodi addon.
 
 ![smart3](https://user-images.githubusercontent.com/63779136/164156167-57a5b00d-0ad2-425a-bc91-d961350a69e1.jpg)
 
-Here's another Smart Playlist showing the most recent new TV episodes which have been added but not yet watched to make it easy to see shows you haven't watched yet.
+Here's another Smart Playlist showing the most recent new TV episodes which have been added whether they have been watched yet or not.  If you wanted new TV episodes which haven't been watched then add a criteria where the playcount equals 0.  
 
 ![library6](https://user-images.githubusercontent.com/63779136/164446271-36227dad-2812-428f-9ffb-c07c6576d87e.jpg)
 
