@@ -11,12 +11,12 @@ When you open the context menu the Mezzmo menu item is there as it is already.
 ![qplay1](https://user-images.githubusercontent.com/63779136/182798627-84034325-4d77-4465-95d6-10dc052656cf.jpg)
 
 
-Next in the context menu you will see a new menu item called Mezzmo Quick Play.
+Next in the context menu you will see a new menu item called Mezzmo Quick Play.  It could be anywhere in the menu.  In this case I just put it at the bottom for this quick mock up.  
 
 ![qplay2](https://user-images.githubusercontent.com/63779136/182799713-535282a5-9d00-41aa-b34a-a2d44457ea99.jpg)
 
 
-Clicking on the Mezzmo quick Play menu item will provide a listing of different Quick Play groups, in this case My Favs 1 and My Favs 2.  The Mezzmo Kodi addon would strip QPLAY from name.  QPLAY or similar is needed to differentiate Quick Play tags from normal movie tags which get added to Kodi's tags.  Otherwise all tags would show up as a Quick Play.
+Clicking on the Mezzmo quick Play menu item will provide a listing of different Quick Play groups, in this case My Favs 1 and My Favs 2.  The Mezzmo Kodi addon would strip QPLAY from name.  QPLAY or similar is needed to differentiate Quick Play tags from normal movie tags which get added to Kodi's tags.  Otherwise all tags would show up as a Quick Play group.  With Quick Play we are only wanting your favorites.
 
 ![qplay3](https://user-images.githubusercontent.com/63779136/182800360-51f4c93a-c938-4ab4-8129-5749fd74c23a.jpg)
 
