@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated July 1, 2022
+Last updated August 8, 2022
 
 ### Timers & Servers
 
@@ -76,5 +76,18 @@ Mezzmo offers a wide range of search capabilities from the Kodi addon.  These se
 **Search History 0-30 (searches)** - Number of prior search histories to retain for quick searching.  Default is 10. <br> <br>
 The remaining settings allow selecting which media types and metadata elements will be included in searches.  <br>
 Searches can be initiated from the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions) in  any folder or playlist. 
-<br> <br> <br>  
+<br> <br> 
+
+### Diagnostics
+
+Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and uPNP servers.  This avoids putting Kodi into debug mode to gather this information.
+
+![addon_settings14](https://user-images.githubusercontent.com/63779136/183397991-8b704c0c-bc72-4fef-85f6-2dac7d58cb82.jpg)
+
+**Mezzmo Server Response Logging** - Enables logging a specific number of Mezzmo server responses before automatically disabling.  Default is disabled. Maximum is 25.<br>
+**uPNP Server Response Logging** - Enables logging a specific number of uPNP server responses before automatically disabling.  Default is disabled. Maximum is 25.
+
+<br>
+<br>
+<br>  
 
