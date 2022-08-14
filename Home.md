@@ -14,6 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 ### Mezzmo addon features
 
 - [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin) and [19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity
+- **Kodi version 20 Nexus Alpha 2 tested and supported**
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) between other devices through the Mezzmo server
 - Shows media in the sort order from the server
