@@ -1,4 +1,4 @@
-Last updated July 20, 2022
+Last updated August 20, 2022
 
 ### Mezzmo Kodi Addon Generic uPNP Server Support
 
@@ -16,20 +16,20 @@ If your uPNP server is not automatically discovered in the server list you can a
 A number of common uPNP servers have been tested for video, music and picture support.  
 Here are the latest results (July 2022):  
 
-| uPNP Server           |                         Media types and features                       |
-|-----------------------|------------------------------------------------------------------------|
-| Mezzmo                | Video, Music, Pictures and full Mezzmo integration (database sync,     |
-|                       | bookmark sharing, full metadata, rapid search and much more)           |
-| Windows 10            | Video, Music, Pictures                                                 |
-| Bubble uPNP           | Video, Music  (via proxy mode)                                         |
-| Jellyfin              | Video, Music                                                           |
-| Kodi 18/19            | Video, Music                                                           |
-| SiliconDust           | Video                                                                  |
-| PlayOn                | Video                                                                  |
-| Tversity              | Video, Music   (via uPNP protocol)                                     |
-| Plex                  | Video, Music, Pictures  (via DLNA mode)                                |
-| Synology NAS          | Video, Music, Pictures                                                 |
-| Twonky                | Video, Music, Pictures                                                 |
+| uPNP Server           |                         Media types and features                            |
+|-----------------------|-----------------------------------------------------------------------------|
+| Mezzmo                | Video, Music, Pictures and full Mezzmo integration (database sync,          |
+|                       | bookmark sharing, full metadata, rapid search and much more)                |
+| Windows 10            | Video, Music, Pictures                                                      |
+| Bubble uPNP           | Video, Music  (via proxy mode)                                              |
+| Jellyfin              | Video, Music                                                                |
+| Kodi 18/19            | Video, Music                                                                |
+| SiliconDust           | Video                                                                       |
+| PlayOn                | Video                                                                       |
+| Tversity              | Video, Music   (via uPNP protocol)                                          |
+| Plex                  | Video, Music, Pictures  (via DLNA mode. Good metadata but no actor artwork) |
+| Synology NAS          | Video, Music, Pictures                                                      |
+| Twonky                | Video, Music, Pictures                                                      | 
 
 <br>
 
