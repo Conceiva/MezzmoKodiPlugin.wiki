@@ -1,4 +1,4 @@
-Last updated July 13, 2022 
+Last updated August 23, 2022 
 
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other uPNP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other uPNP](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) server content is accessible via the addon GUI mode. 
 
@@ -13,7 +13,7 @@ From the normal Kodi skins you can play your favorite video content and will see
 
 ### Context Menu
 
-You can right click on your video items to see an additional set of Mezzmo functions available under the Mezzmo menu.  Use these instead of the normal Kodi context menu items (for watched flags and resume positions) to interact with your Mezzmo server content.
+You can right click on your video items to see an additional set of Mezzmo functions available under the Mezzmo menu.  Use these instead of the normal Kodi context menu items (for watched flags and resume positions) to interact with your Mezzmo server content.  Beginning with Mezzmo Kodi addon version 2.1.6.4 and higher along with Kodi 20 (Nexus) or higher the context menu feature is enabled when the [Native Mode Sync Option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) is enabled.  With Kodi 19 and lower the native mode context menu is always enabled.
 
 ![native_kodi2](https://user-images.githubusercontent.com/63779136/168548935-bc3acdeb-7476-4ac1-b386-057b47a3ab2d.jpg)
 
