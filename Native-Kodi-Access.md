@@ -67,7 +67,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | Server autodiscovery   |       Yes        |       Yes          |
 
 
-Note 1 - Mezzmo playlists (including Smart,m Active and others) can be added to Kodi favourites. <br>
+Note 1 - Mezzmo playlists (including Smart, Active and others) can be added to Kodi favourites. <br>
 Note 2 - In Kodi native mode bookmark sharing to Kodi clients is via the sync process and can be delayed.  GUI mode bookmark sharing is immediate since it reads directly from the Mezzmo server.
 
 
