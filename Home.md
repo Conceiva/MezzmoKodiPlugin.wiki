@@ -23,7 +23,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 - Automatic Mezzmo and Kodi database synchronization using a background process
 - [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#automatic-discovery) of new library content
 - Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#deleting-content) of library content
-- Automatic detection of duplicate library content
+- Automatic detection of [duplicate](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary/_edit#duplicate-library-content) library content
 - Automatic support for [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets)
 - Automatically stop paused playback [user selectable](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) timer
 - Performance [statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) and log viewing
