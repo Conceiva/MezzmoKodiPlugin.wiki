@@ -17,10 +17,14 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 - **Kodi version 20 Nexus Alpha 2 tested and supported**
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) between other devices through the Mezzmo server
+- Automatic backup of resume points every 30 seconds while media is playing
 - Shows media in the sort order from the server
 - More metadata than standard UPnP view with support for most [uPNP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support)
 - Automatic Mezzmo and Kodi database synchronization using a background process
 - [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#automatic-discovery) of new library content
+- Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#deleting-content) of library content
+- Automatic detection of duplicate library content
+- Automatic support for [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets)
 - Automatically stop paused playback [user selectable](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) timer
 - Performance [statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) and log viewing
 - [Option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) for managing Kodi artwork caching for Mezzmo
@@ -34,6 +38,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 - Comprehensive [parental controls](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#parental-controls)
 - Movie [trailer previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) with up to 20 trailers
 - Automatic software updates
+- Automatic Kodi database rebuild / restore
 
 <br>
 
