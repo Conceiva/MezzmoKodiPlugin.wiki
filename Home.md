@@ -18,6 +18,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) between other devices through the Mezzmo server
 - Automatic backup of resume points every 30 seconds while media is playing
+- Full [data exporting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) of Kodi video database tables and Mezzmo addon data
 - Shows media in the sort order from the server
 - More metadata than standard UPnP view with support for most [uPNP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support)
 - Automatic Mezzmo and Kodi database synchronization using a background process
