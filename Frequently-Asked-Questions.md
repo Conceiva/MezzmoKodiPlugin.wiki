@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated August 23, 2022
+Last updated August 24, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -198,6 +198,12 @@ Last updated August 23, 2022
 
 **Q.** Can I use NFO or external metadata sources with Mezzmo and the Mezzmo Kodi addon ?   <br>
 **A.** Yes, Mezzmo supports a wide range of external metadata sources.  See [here](http://www.mezzmo.com/wiki/doku.php?id=supported_external_metadata_files) for the complete list. The Mezzmo Kodi addon will accept metadata from the Mezzmo server and write it to the Kodi database.  You no longer need to worry about getting metadata into the Kodi database.  That is automatic.  Mezzmo has a wide range of options for metadata retrieval including specific file naming for artwork and metadata.  See [here](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings&s[]=poster) for complete details. You can use the Mezzmo Kodi addon [CSV export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) utility to do metadata reporting.
+
+**Q.**  How do I configure my Kodi scrapers with Mezzmo ?  <br>
+**A.**  You don't.  With the Mezzmo Kodi addon and Mezzmo all metada scraping is done by Mezzmo's premiere scraping solution.  You no longer touch or mess with Kodi scrapers. With NFO files you can use whatever metadata tools you'd like and have Mezzmo import the NFO file information.
+
+**Q.**  Which databases do the Mezzmo metadata scrapers use ? <br>
+**A.**  Mezzmo's built-in solution uses the following scrapers:  Movies:  [The Movie Database](https://www.themoviedb.org/) Television:  [The TVDB](https://thetvdb.com/)  Music:   [FreeDB](https://www.freedb.org)
 
 **Q.** How can I clear the resume pointer and play count indicators on a partially watched file ? <br>
 **A.** The Mezzmo Kodi addon adds [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) items including a Mezzmo mark watched and Mezzmo mark unwatched option.  Just access the item context menu and click on Mezmo Mark Unwatched.  This will clear the play counter and resume pointer.  
