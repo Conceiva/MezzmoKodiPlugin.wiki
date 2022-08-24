@@ -1,5 +1,5 @@
 
-<br>Last updated August 1, 2022
+<br>Last updated August 24, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -19,6 +19,17 @@ With other solutions, including native Kodi, importing and discovery of new cont
 
 ![content1](https://user-images.githubusercontent.com/63779136/180893108-055b2f05-a23f-4f78-9334-fe5b18371038.jpg)
 
+
+### Duplicate Library Content
+
+The ability to detect duplicate library content can be enabled in the Mezzmo Kodi addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) under the Content Control tab.  When enabled the Mezzmo Kodi addon will track and record duplicate library entries found during the daily sync process.  You can view duplicate library entries by clicking on the context menu, selecting Logs & Stats and then Mezzmo Duplicate Logs.
+
+![duplicate1](https://user-images.githubusercontent.com/63779136/186425479-c9116e03-5fe9-4126-b384-a0072b7a0f8a.jpg)
+
+
+You will then see a list of duplicate library content records sorted by the most recent sync period.
+
+![logs4](https://user-images.githubusercontent.com/63779136/186425107-627bd3ef-9971-4a34-a932-76570a591ce3.jpg)
 
 
 ### Managing metadata
