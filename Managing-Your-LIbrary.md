@@ -124,7 +124,7 @@ With the Mezzmo Kodi addon and Mezmo, your Kodi database, across all clients, is
 
 If you find a situation where you want to clear the Kodi database of Mezzmo data and allow the sync process to rebuild the Kodi database use the [Kodi DB clear Mezzmo data on startup](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control)  option in the addon settings.  This will clear the Kodi DB when you start the Mezzmo Kodi addon GUI.  You will get a notification that it was successful.  Note that the Kodi database is rebuilt automatically every day between midnight and 6AM as long as the sync process is enabled.  So manually clearing the data is simply speeding up the process.     
 
-For backing up Mezzmo itself, Mezzmo has a full [backup and restore](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) capability which backups up its entire library and all artwork, in their original format.  No more compressed artwork backups like with Kodi.  The Mezzmo backups are date stamped so you can easily keep multiple backups.
+For backing up Mezzmo itself, Mezzmo has a full [backup and restore](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) capability which performs a backup of your entire Mezzmo library and all artwork, in their original formats.  No more compressed artwork backups like with other Kodi solutions.  The Mezzmo backups are date stamped so you can easily keep multiple backup copies.
 
 
 ### Smart Playlists 
