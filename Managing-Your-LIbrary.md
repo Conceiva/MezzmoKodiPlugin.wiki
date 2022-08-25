@@ -1,5 +1,5 @@
 
-<br>Last updated August 24, 2022
+<br>Last updated August 25, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -118,10 +118,18 @@ How long did it take Mezzmo to delete this ?  Literally a split second in a good
 
 ![library5](https://user-images.githubusercontent.com/63779136/164062305-34319545-375f-4f3c-9543-0afa3d9d352e.jpg)
 
+### Backup and Restore
+
+With the Mezzmo Kodi addon and Mezmo, your Kodi database, across all clients, is centrally maintained and always in sync with Mezzmo.  So there is no need to backup your Kodi databases.  The background sync process will ensure your Kodi database is always current.  If something goes wrong where a Kodi client needs to be rebuilt, simply reload / restore Kodi itself, install the proper version of the Mezzmo Kodi addon and let the sync process take care of everything else.  The process is the same for new Kodi clients too.  This is all in the continuing design theme of the addon to make things as easy and simple as possible.
+
+If you find a situation where you want to clear the Kodi database of Mezzmo data and allow the sync process to rebuild the Kodi database use the [Kodi DB clear Mezzmo data on startup](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control)  option in the addon settings.  This will clear the Kodi DB when you start the Mezzmo Kodi addon GUI.  You will get a notification that it was successful.  Note that the Kodi database is rebuilt automatically every day between midnight and 6AM as long as the sync process is enabled.  So manually clearing the data is simply speeding up the process.     
+
+For backing up Mezzmo itself, Mezzmo has a full [backup and restore](http://www.mezzmo.com/wiki/doku.php?id=backup_restore_mezzmo_database) capability which backups up its entire library and all artwork, in their original format.  No more compressed artwork backups like with Kodi.  The Mezzmo backups are date stamped so you can easily keep multiple backups.
+
 
 ### Smart Playlists 
 
-Smart Playlists are extremely powerful ways to create managed lists of your library.  In this example I created a Smart Playlist in Mezzmo for the Last 100 TV shows watched sorted in descending order of the time they were watched.  The query criteria is the play count and espsiode number both greater than 0 indicating the file has been played and is a TV show.  Mezzmo has a complete set of query tools for creating smart Playlists.  See [here](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) for complete details.
+Smart Playlists are extremely powerful ways to create managed lists of your library.  In this example I created a Smart Playlist in Mezzmo for the Last 100 TV shows watched sorted in descending order of the time they were watched.  The query criteria is the play count and espisode number both greater than 0 indicating the file has been played and is a TV show.  Mezzmo has a complete set of query tools for creating smart Playlists.  See [here](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) for complete details.
 
 ![smart1](https://user-images.githubusercontent.com/63779136/164156365-7eb8791f-86ec-420c-a452-d0c654b7c88e.jpg)
 
