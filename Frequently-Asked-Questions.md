@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated August 24, 2022
+Last updated August 25, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -17,7 +17,7 @@ Last updated August 24, 2022
 **A.**  No.  You can mix and match Kodi 18 and 19 clients, as well as use nonKodi clients and web clients.  All at the same time.
 
 **Q.** What about Kodi v20 (Nexus) ? <br>
-**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus Alpha 2. Additional testing of the addon with Kodi 20 as development on Kodi 20 progresses further.
+**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus Alpha 2. Additional testing of the addon with Kodi 20 will continue as development on Kodi 20 progresses further.
 
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
@@ -74,7 +74,7 @@ Last updated August 24, 2022
 **A.** No.  The most you could lose, if you rebuild a Kodi client and don't have a backup which can be restored, are the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) data.  These are stored locally in a separate database on each Kodi client but have no effect on your Kodi database and library viewing.  That is all controlled by the Mezzmo server.  New Logs & Statistics will begin being created as soon as the Mezzmo Kodi addon is restarted on the rebuilt Kodi client.
 
 **Q.** Will my Kodi backup software backup the Mezzmo Kodi addon Logs & Statistics data ? <br>
-**A.** Maybe.  Kodi doesn't have a standard backup solution.  As long as the backup solution you are using backs up the Databases folder in Kodi then the Mezzmo Kodi addon Logs & statistics data will be backed up.  Backups have been sucessfully tested with LibreElec and OSMC.
+**A.** Maybe.  Kodi doesn't have a standard backup solution.  As long as the backup solution you are using backs up the Databases folder in Kodi then the Mezzmo Kodi addon Logs & statistics data will be backed up.  Backups have been successfully tested with LibreElec and OSMC.
 
 
 **Q.** Does the Mezzmo Kodi addon create its own interfaces in Kodi ?  <br>
@@ -176,7 +176,10 @@ Last updated August 24, 2022
 **A.**  Absolutely yes.  Mezzmo allows you to set a timer in a library folder by folder basis.  You can set your PVR folders to a couple of minutes, popular movie folders to a few hours and other folders never.  You have total control.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#automatic-discovery) for more information. 
 
 **Q.** Deleting content from my Kodi library has always been a bit problematic.  Is it easier with Mezzmo ? <br>
-**A.** It should be.  The Mezzmo interface and underlying database is very fast and tuned for integrity and high performance.   See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#deleting-content) for complete details on how to manage deleting old content from your library.  
+**A.** It should be.  The Mezzmo interface and underlying database is very fast and tuned for integrity and high performance.   See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#deleting-content) for complete details on how to manage deleting old content from your library. 
+
+**Q.**  How do I backup my Kodi database and will it compress my artwork ? <br>
+**A.**  With the Mezzmo Kodi addon and Mezmo, your Kodi database, across all clients, is centrally maintained and always in sync with Mezzmo. So there is no need to backup your Kodi databases. The background sync process will ensure your Kodi database is always current.  Artwork is stored in its original format on your Mezzmo server and served to Kodi.  Mezzmo has a date stamped [backup and restore](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#backup-and-restore) capability and all artwork is backed up in its native format. 
 
 **Q.** Can I have multiple entries in my library with the same name ? <br>
 **A.** You can but it is not recommended.  This will cause the Mezzmo Kodi addon to see duplicates and thus see metadata changes against the same name.  It is preferred that you distinguish the names and make them unique (i.e. add the year etc..).  
