@@ -27,7 +27,7 @@ The ability to detect duplicate library content can be enabled in the Mezzmo Kod
 ![duplicate1](https://user-images.githubusercontent.com/63779136/186425479-c9116e03-5fe9-4126-b384-a0072b7a0f8a.jpg)
 
 
-You will then see a list of duplicate library content records sorted by the most recent sync period.
+You will then see a list of duplicate library content records sorted by the most recent sync period.  You can also export duplicate data from the Mezzmo Kodi addon by utilizing the [data export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) function.
 
 ![logs4](https://user-images.githubusercontent.com/63779136/186425107-627bd3ef-9971-4a34-a932-76570a591ce3.jpg)
 
