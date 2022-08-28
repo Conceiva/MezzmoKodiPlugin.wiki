@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated August 26, 2022
+Last updated August 28, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -131,8 +131,14 @@ Last updated August 26, 2022
 **Q.** Do I still need my Kodi trailer addon ? <br>
 **A.** Trailer support is automatic with Mezzmo.  [Trailers](https://user-images.githubusercontent.com/63779136/164109733-8d0429d2-07a7-4079-9fda-17ed60fdb888.jpg) will be scraped with the other metadata by Mezzmo.  While Kodi itself is limited to viewing only one trailer via the video information view, the Mezzmo Kodi add provides for managing [multiple trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) per movie (up to 20).  It will also note which trailers you have already viewed.
 
+**Q.**  Do I need the Kodi You Tube addon to view trailers ? <br>
+**A.**  The Mezzmo Kodi addon has a design theme to minimize the number of dependencies.  This includes the You Tube addon, which is not required to play movie trailers.  Your Mezzmo server will handle pulling You Tube movie trailers and streaming them to Kodi.  
+
+**Q.**  Can I host my movie trailers locally ? <br>
+**A.**  Yes. There may be a number of reasons why you might want to host some or all of your movie trailers locally.  This can be done on a movie by movie or trailer-by-trailer basis.  You have full control of which trailers you host anf their ordering.  You can mix / match Mezzmo scraped trailers with your own.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers) for more details.
+ 
 **Q.** With Kodi I have a problem with artwork caching and not being updated when I make changes.  Does the Mezzmo Kodi addon solve this ? <br>
-**A.** Yes, this is a key feature of the Mezzmo Kodi addon.  You can [select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) the Mezzmo Kodi addon to not cache any artwork and download it on every browse function from your Mezzmo server or allow the Mezzmo Kodi addon's background cache refresh timer to expire out cached artwork every 30 minutes.  I recommend leaving it set enabled and allow the cache timer to operate. This reduces overhead on the Mezzmo server and improves browsing speed.  You can see the cache timer operating in the Logs & Statistics [general logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics).  
+**A.** Yes, this is a key feature of the Mezzmo Kodi addon.  You can [select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) the Mezzmo Kodi addon to not cache any artwork and download it on every browse function from your Mezzmo server or allow the Mezzmo Kodi addon background cache refresh timer to expire out cached artwork every 30 minutes.  I recommend leaving it set enabled and allow the cache timer to operate. This reduces overhead on the Mezzmo server and improves browsing speed.  You can see the cache timer operating in the Logs & Statistics [general logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics).  
 
 **Q.** How do I manage resume points ? <br>
 **A.** With Mezzmo and the Mezzmo Kodi addon, it is all automatic.  No more extra resume point addons should be required. While a file is playing the Mezzmo Kodi addon stores the resume point on the Mezzmo server every 30 seconds, just in case a Kodi client hangs, looses power, is rebooted etc.  In addition any time playback is paused or stopped, the resume point is stored immediately.  When a file plays to the end the resume point is automatically cleared.
