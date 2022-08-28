@@ -76,7 +76,8 @@ Added August 28, 2022
 
 Movie versions are where you want to have multiple versions of the same movie but the versions are unique but grouped.  Examples could be different formats (i.e. 1090P, 4K, etc), different cuts (i.e. theatrical, director's etc..) or different years / versions of the same movie.  Other uPNP solutions often require complicated naming or file layout structures.  The Mezzmo proposed solution would simply need a Mezzmo keyword like ##version or similar added to the movies.  Using keywords would avoid having to rename files, create special file structure layouts or similar.  The Mezzmo keyword would not be synchronized to Kodi tags and would be used only by the Mezzmo Kodi addon to find multiple versions of the same movie.  Like with the movie set proposal there would be an additional context menu item if multiple versions of the selected movie exists.
 
-![proposal2](https://user-images.githubusercontent.com/63779136/187071641-0d254c44-99fd-4b86-ba8d-58bbdd82b567.jpg)
+
+![proposal5](https://user-images.githubusercontent.com/63779136/187082738-20810e95-2ac6-4101-9522-735100e69452.jpg)
 
 
 **Example versions with different format**
