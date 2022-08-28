@@ -1,6 +1,18 @@
-Last updated August 4, 2022
+Last updated August 28, 2022
+
+### Mezzmo Kodi addon proposed new features
+
+This Wiki page is to present new feature proposals for users to comment and provide feedback.  Features that are adopted will be removed.  Please use either the [Mezzmo forum](http://forum.conceiva.com/showthread.php/10087-Mezzmo-Kodi-Addon-Update) or the [Kodi forum](https://forum.kodi.tv/showthread.php?tid=366906) to provide feedback on the proposed features or to recommend others.  Your feedback will guide the development.
+
+Thanks,
+
+Jeff
+
+
 
 ### Quick Play Proposal Overview
+
+Added August 4, 2022
 
 The concept of Quick Play is similar to other addons like Super Favorites and similar where you can play your most favorite videos (movies, TV episodes, home videos etc..) by opening the context menu from anywhere without the need for managing yet another addon.  It would be built into the Mezzmo Kodi addon as another feature.  I am initially thinking it would be driven by Mezzmo keywords (aka tags for Kodi) but with a special naming and via the Mezzmo Kodi Sync process it would sync to all Kodi clients.  The feature could be enabled or disabled via the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).  No manual syncing / copying of data for each Kodi client like with other solutions. A stretch option would be, in addition to the centrally driven Mezzmo keyword lists, to allow clients to also manage their own local Quick Play lists but they would be local to a client.  I am less inclined for this since it breaks the overall simplicity of the feature.
 
@@ -33,6 +45,45 @@ Lastly, when you click on a group you will see all the movies you have tagged as
 
 
 ![qplay5](https://user-images.githubusercontent.com/63779136/182801114-89075d94-bd00-4db7-9038-38b860b3dddd.jpg)
+
+<br>
+
+### Mezzmo Movie Set
+
+Added August 28, 2022
+
+Mezzmo and the Mezzmo Kodi addon fully support [movie sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets) automatically and if enabled in the [addons settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) they are synchronized to the Kodi database.  However accessing movie sets is different between GUI and native modes and can require multiple menu moves.
+
+This movie set proposal ads a content menu item for movie sets (if the current movie you select the context menu is part of a movie set) and then if you click on Mezzmo Movie Set all of the movies in the set will be quickly displayed.
+
+**Current native mode context menu**
+
+![proposal1](https://user-images.githubusercontent.com/63779136/187071010-92188556-78c4-41f9-abb9-3957895cb411.jpg)
+
+**Proposed native mode context menu**
+
+![proposal2](https://user-images.githubusercontent.com/63779136/187071015-819cf63b-c066-4271-bbf6-2e0c38f4360a.jpg)
+
+**Movie set displayed (in this case in order of release date in ascending order)**
+
+![proposal3](https://user-images.githubusercontent.com/63779136/187071017-2dea75c4-8269-4b87-8cfb-6b7f3161deb0.jpg)
+
+<br>
+
+### Mezzmo Movie Versions
+
+Added August 28, 2022
+
+Movie versions are where you want to have multiple versions of the same movie but the versions are unique but grouped.  Examples could be different formats (i.e. 1090P, 4K, etc), different cuts (i.e. theatrical, director's etc..) or different years / versions of the same movie.  Other uPNP solutions often require complicated naming or file layout structures.  The Mezzmo proposed solution would simply need a Mezzmo keyword like ##version or similar added to the movies.  Using keywords would avoid having to rename files, create special file structure layouts or similar.  The Mezzmo keyword would not be synchronized to Kodi tags and would be used only by the Mezzmo Kodi addon to find multiple versions of the same movie.  Like with the movie set proposal there would be an additional context menu item if multiple versions of the selected movie exists.
+
+![proposal2](https://user-images.githubusercontent.com/63779136/187071641-0d254c44-99fd-4b86-ba8d-58bbdd82b567.jpg)
+
+
+**Example versions with different format**
+
+![proposal4](https://user-images.githubusercontent.com/63779136/187071642-3fc25b8f-e416-4501-a508-f33b9a968718.jpg)
+
+    
 
 
 
