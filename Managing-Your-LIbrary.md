@@ -1,5 +1,5 @@
 
-<br>Last updated August 25, 2022
+<br>Last updated August 28, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -63,7 +63,7 @@ You can see the count of nosync videos in the [sync statistics](https://github.c
 
 ### UserPoster
 
-Have you ever had actor / actress images which have been scraped from the Internet database sites where you just don't like the image which was retrieved ?  Or have you struggled to determine which actors / actresses in your library have images and which ones don't ?  If so, Mezzmo has a feature called UserPoster.  Essentially it give you the ability to override actor / actress images which have been scraped.  In the Mezzmo database Artwork folder structure there are two folders called Poster and UserPoster.  Poster is managed by Mezzmo and UserPoster is where you can place images which will override Poster images.  So, for instance, if an actor image is found in UserPoster and an image for the same actor is found in Poster, Mezzmo will serve the UserPoster image to the clients. In this way you will always be certain which image the clients see even if it changes on the Internet or similar.  
+Have you ever had actor / actress images which have been scraped from the Internet database sites where you just don't like the image which was retrieved ?  Or have you struggled to determine which actors / actresses in your library have images and which ones don't ?  If so, Mezzmo has a feature called UserPoster.  Essentially it provides the ability to override actor / actress images which have been scraped by Mezzmo.  In the Mezzmo database Artwork folder structure there are two folders called Poster and UserPoster.  Poster is managed by Mezzmo and UserPoster is where you can place images which will override Poster images.  So, for instance, if an actor image is found in UserPoster and an image for the same actor is found in Poster, Mezzmo will serve the UserPoster image to the clients. In this way you will always be certain which image the clients see even if it changes on the Internet or similar.  
 
 I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecker) which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.
 
@@ -117,6 +117,18 @@ And Mezzmo asks for confirmation.
 How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary/_edit#multi-selecting--bulk-changes) many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
 
 ![library5](https://user-images.githubusercontent.com/63779136/164062305-34319545-375f-4f3c-9543-0afa3d9d352e.jpg)
+
+### Local Movie Trailers
+
+Adding movie trailers is automatic with Mezzmo.  It will add the You Tube URLs to the media properties when a movie is added.  Mezzmo attempts to get a 720P format for the trailer which is a balance of speed and quality.  Mezzmo also provides the ability for you to host your own trailers.  You night want a higher quality trailer or have a favorite you like.  You can also order them how you'd like and the Mezzmo Kodi addon will Kodi will provide the option of playing multiple trailers, if you have the [Movie Trailer Count](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) option enabled in the settings.  This is something Kodi cannot do natively and typically requires another trailer addon.  
+
+To add your own trailers, simply download the trailers and save them where you'd like.  They can be a local file or a URL, if you run a web server.  In this example I have added 3 local trailers and left the You Tube trailers for the Mezzmo [web interface](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views), which trailers You Tube trailers.  Note that the Mezzmo web interface cannot play local trailers. 
+
+
+![library8](https://user-images.githubusercontent.com/63779136/187063970-ae8ef044-92e7-4084-a6e5-f43f7e79bcc8.jpg)
+
+
+
 
 ### Backup and Restore
 
