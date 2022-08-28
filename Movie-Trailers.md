@@ -1,6 +1,6 @@
-Last updated May 6, 2022
+Last updated August 28, 2022
 
-Mezzmo locates movie trailers as part of its metadata scraping process.  The Mezzmo Kodi addon provides single trailers to the Kodi video information screen for playback.  In addition the Mezzmo Kodi addon adds support for displaying and playing up to 20 trailers per movie.  These additional trailers are gathered as part of the Mezzmo Kodi addon sync process.  Support for multiple trailers is enabled via the Mezzmo [Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) options.  There are 3 options, 0, 10 and 20.  0 is disabled and the default is 10.  If the setting is 0 single movie trailers will still be available via the video information view.
+Mezzmo locates movie trailers as part of its metadata scraping process.  The Mezzmo Kodi addon provides single trailers to the Kodi video information screen for playback.  In addition the Mezzmo Kodi addon adds support for displaying and playing up to 20 trailers per movie.  These additional trailers are gathered as part of the Mezzmo Kodi addon sync process.  Support for multiple trailers is enabled via the Mezzmo [Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) options.  There are 3 options, 0, 10 and 20.  0 is disabled and the default is 10.  If the setting is 0 single movie trailers will still be available via the video information view.  Note that no other You Tube addons or similar are required for Mezzmo movie trailers.  This continues with the theme of no other dependencies.
 
 ### Single Movie Trailer
 
@@ -25,6 +25,14 @@ Note that population of the trailer database is part of the background sync proc
 
 
 ![logs7](https://user-images.githubusercontent.com/63779136/166745574-5071a23e-e16f-48ec-95bc-50f49582011d.jpg)
+
+### Local Movie Trailers
+
+Adding movie trailers is automatic with Mezzmo.  It will add the You Tube URLs to the media properties when a movie is added.  Mezzmo attempts to get a 720P format for the trailer which is a balance of speed and quality.  Mezzmo also provides the ability for you to host your own trailers.  You night want a higher quality trailer or have a favorite you like.  You can also order them how you'd like and the Mezzmo Kodi addon will Kodi will provide the option of playing multiple trailers, if you have the [Movie Trailer Count](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) option enabled in the settings.  This is something Kodi cannot do natively and typically requires another trailer addon.  
+
+To add your own trailers, simply download the trailers and save them where you'd like.  They can local files or URLs, if you run a web server.  In this example I have added 3 local trailers and left the You Tube trailers for the Mezzmo [web interface](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views), which will play them.  Note that the Mezzmo web interface cannot play and will not display local trailers from local files but will display and play local trailers if they are URLs hosted on a local web server. 
+
+![trailers3](https://user-images.githubusercontent.com/63779136/187081573-c66b2b60-d26c-4eca-8d4c-ca048a45a91b.jpg)
 
 
 <br>
