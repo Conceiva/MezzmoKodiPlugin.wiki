@@ -12,7 +12,7 @@ The Mezzmo Kodi addon was designed to minimize the time spent supporting your Ko
 Using the Mezzmo and the Mezzmo Kodi addon is a fairly simple 3 step process:
 
 1. Install Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting) .
-2. Import your video, music and pictures into Mezzmo.  Click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary) to see how to manage your library and add content
+2. Import your video, music and pictures into Mezzmo.  Click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) to see how to manage your library and add content
 3. Installation of the Mezzmo Kodi addon is as simple as downloading from [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin) and installing from the zipfile in Kodi.  Detailed instructions can be [found here](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_for_kodi_user_guide#installing_the_mezzmo_for_kodi_add-on_into_your_kodi_setup) .
 4.  The Mezzmo Kodi Addon has two operating modes, GUI mode and [Native Kodi mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access).  Native mode is disabled by default but can be enabled in the [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings).  When native mode is enabled you can flip back and forth between the modes seamlessly.  GUI mode has tighter integration with Mezzmo and more features but many folks are accustomed to native mode.  
 
