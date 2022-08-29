@@ -34,7 +34,7 @@ To add your own trailers, simply download the trailers and save them where you'd
 
 ![trailers3](https://user-images.githubusercontent.com/63779136/187081573-c66b2b60-d26c-4eca-8d4c-ca048a45a91b.jpg)
 
-It is recommended to [lock your metadata](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#metadata-locking) on movies where you have added local trailers.  This will avoid the potential of accidentally having Mezzmo rescrape the metadata and overwrite your trailers.
+It is recommended to [lock your metadata](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#metadata-locking) on movies where you have added local trailers.  This will avoid the potential of accidentally having Mezzmo rescrape the metadata and overwrite your trailers.
 
 <br>
 <br>
