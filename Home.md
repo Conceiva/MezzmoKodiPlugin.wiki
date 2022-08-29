@@ -22,10 +22,10 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 - Shows media in the sort order from the server
 - More metadata than standard UPnP view with support for most [uPNP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support)
 - Automatic Mezzmo and Kodi database synchronization using a background process
-- [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#automatic-discovery) of new library content
-- Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#deleting-content) of Kodi library content
-- Automatic detection of [duplicate](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary/_edit#duplicate-library-content) library content
-- Automatic support for [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets)
+- [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#automatic-discovery) of new library content
+- Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#deleting-content) of Kodi library content
+- Automatic detection of [duplicate](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library/_edit#duplicate-library-content) library content
+- Automatic support for [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets)
 - Automatically stop paused playback [user selectable](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) timer
 - Performance [statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) and log viewing
 - [Option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) for managing Kodi artwork caching for Mezzmo
@@ -51,7 +51,7 @@ While both statements are true they highlight the challenge today for many Kodi 
 
 The Mezzmo Kodi addon was designed to simplify the Kodi experience,  maximize the features available, give you your time back to enjoy watching your media and automate as much as possible.  Kodi is a great media client and a goal of the Mezzmo Kodi addon is to make it even better.  Many Mezzmo users often find themselves no longer spending nearly so much of their time maintaining Kodi, Kodi addons or their Kodi databases.  Their Kodi instances are typically far more stable as some of the functions are moved to and managed by Mezzmo, leaving the Kodi clients to be more efficient and much less complex. In Kodi environments where multiple clients are involved the value is even greater since, with Mezzmo, you can [centrally manage](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-sharing) what your clients see and not spend time trying to manage each client.  
 
-Mezzmo will also grow with you as your needs increase.  Whether you want superior [library management](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary) tools, share your library across multiple Kodi and non-Kodi clients,  host all forms of media, add parental controls and more, Mezzmo has the solution for you.  See [here](http://www.conceiva.com/products/mezzmo/features.asp) for a complete set of Mezzmo features. 
+Mezzmo will also grow with you as your needs increase.  Whether you want superior [library management](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) tools, share your library across multiple Kodi and non-Kodi clients,  host all forms of media, add parental controls and more, Mezzmo has the solution for you.  See [here](http://www.conceiva.com/products/mezzmo/features.asp) for a complete set of Mezzmo features. 
 
 If you are ready to fully enjoy Kodi the easy way, then Mezzmo is probably the solution for you.
 
