@@ -43,6 +43,18 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 <br>
 
+### Why Mezzmo ?
+
+Kodi, with its huge addon community,  has a ton of functionality and there are a number of other popular uPNP solutions, so why Mezzmo and the Mezzmo Kodi addon ?<br>
+
+While both statements are true they highlight the challenge today for many Kodi users.  Many users start out enjoying the capabilities of Kodi and sometimes other sharing solutions only to find themselves spending more and more time managing the complexities that have built up over time.  These complexities are often the many Kodi addons, metadata scraping challenges,  software upgrade driven issues, media / file sharing challenges and limitations of various SMB, file structures and difficult XML file configurations and other complexities.  Other popular uPNP solutions often cause their own set of complexities or force their users to sacrifice certain  functionality.    
+
+The Mezzmo Kodi addon was designed to simplify the Kodi experience,  maximize the features available, give you your time back to enjoy watching your media and automate as much as possible.  Kodi is a great media client and a goal of the Mezzmo Kodi addon is to make it even better.  Many Mezzmo users often find themselves no longer spending so much of their time maintaining Kodi, Kodi addons or their Kodi databases.   
+
+If you are ready to fully enjoy Kodi the easy way, then Mezzmo is probably the solution for you.
+
+<br>        
+
 ### Sample Mezzmo Kodi addon screenshots
 
 ![kodi_video](https://user-images.githubusercontent.com/63779136/164052020-94bbdc90-1851-4779-bb8a-169add154d4f.jpg)
