@@ -76,7 +76,6 @@ Last updated August 29, 2022
 **Q.** Will my Kodi backup software backup the Mezzmo Kodi addon Logs & Statistics data ? <br>
 **A.** Maybe.  Kodi doesn't have a standard backup solution.  As long as the backup solution you are using backs up the Databases folder in Kodi then the Mezzmo Kodi addon Logs & statistics data will be backed up.  Backups have been successfully tested with LibreElec and OSMC.
 
-
 **Q.** Does the Mezzmo Kodi addon create its own interfaces in Kodi ?  <br>
 **A.** No, the Mezzmo Kodi addon is fully integrated into Kodi and looks like any other Kodi addon and content.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) to view sample screenshots of a Mezzmo library in Kodi.
 
@@ -96,7 +95,7 @@ Last updated August 29, 2022
 **A.** Not at this time but this could change in the future if it became very difficult to maintain feature parity between the various versions of Kodi.  This topic will be reevaluated once Kodi 20 (Nexus) has been in production for a period of time. 
 
 **Q.** A number of Kodi addons have seen development wane or stop.  Is the Mezzmo Kodi addon being actively developed ? <br>
-**A.** Yes, the development activity has been continuous and was one of the primary reasons for adding the automatic update capability.  For a complete history of development activities please see the [readme.txt](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) file
+**A.** Yes, the development activity has been continuous and was one of the primary reasons for adding the automatic update capability.  For a complete history of development activities please see the [readme.txt](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) file.  You can also view the Proposed New Features [Wiki page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) for potential upcoming new features.
 
 **Q.**  Some addons have a lot of dependencies which are hard to manage and often break.  Does the Mezzmo Kodi addon have dependencies ? <br>
 **A.**  Currently the Mezzmo Kodi addon does not leverage any other dependencies other than Python which is provided native to Kodi.  Like you I do not want to manage a lot of other things which could impact stability of the addon.  My goal is to make everything native to the addon itself.  
