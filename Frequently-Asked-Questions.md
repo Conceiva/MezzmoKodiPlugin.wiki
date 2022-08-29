@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated August 28, 2022
+Last updated August 29, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -114,7 +114,10 @@ Last updated August 28, 2022
 **A.**  No.  With the Mezzmo Kodi addon you can choose GUI mode, native mode or both simultaneously.  The default is GUI mode but [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) can be enabled in the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).  From the native mode Mezzmo [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) item you can launch the GUI for [advanced features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#limitations) provided in GUI mode.
 
 **Q.** What about h265 and bitstream audio ? <br>
-**A.** Both are fully supported, including at 4K at full UHD bitrates with no stuttering or buffering types of often seen similar issues.  
+**A.** Both are fully supported, including at 4K at full UHD bitrates with no stuttering or buffering types of often seen similar issues. 
+
+**Q.**  Can Mezzmo and the Mezzmo Kodi addon discover and play ISO files ? <br>
+**A.**  Yes, both [DVD ISO](http://www.mezzmo.com/wiki/doku.php?id=adding_dvds) and [Blu-Ray ISO](http://www.mezzmo.com/wiki/doku.php?id=adding_blu-rays) formats are fully supported by Mezzmo and the Mezzmo Kodi addon.   Note that the ISO file must not be encrypted and menus are not supported.  
 
 **Q.** Will Mezzmo with the Mezzmo Kodi addon eliminate the stuttering issues I am seeing with my SMB mount solution ? <br>
 **A.** Likely, yes.  SMB mount solutions require each client to grab chunks of the file via SMB from a file share and then process the video in Kodi. SMB wasn't designed to be a streaming protocol and these solutions often require very stable networks, more powerful clients or complex tuning.  With Mezzmo, Mezzmo will read the SMB mount once (vs. every client) and then will stream to the clients via HTTP.  This reduces the overhead on the clients and provides a smooth streaming experience.  Mezzmo adjusts its buffering based upon the speed of the network connection.  I've successfully tested full bitrate 4K HEVC video over 5ghz wireless to a Raspberry Pi 4 running LibreElec with no stuttering or buffering issues. 
@@ -128,14 +131,14 @@ Last updated August 28, 2022
 **Q.** Can I still use my Kodi PVR ? <br>
 **A.** Yes, you should be able to.  Please see the Mezzmo Kodi Addon with PVR Wiki [page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-with-PVRs) for more specific details.
 
-**Q.** Do I still need my Kodi trailer addon ? <br>
-**A.** Trailer support is automatic with Mezzmo.  [Trailers](https://user-images.githubusercontent.com/63779136/164109733-8d0429d2-07a7-4079-9fda-17ed60fdb888.jpg) will be scraped with the other metadata by Mezzmo.  While Kodi itself is limited to viewing only one trailer via the video information view, the Mezzmo Kodi add provides for managing [multiple trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) per movie (up to 20).  It will also note which trailers you have already viewed.
+**Q.** Do I still need my Kodi movie trailer addon ? <br>
+**A.** Movie trailer support is automatic with Mezzmo.  [Trailers](https://user-images.githubusercontent.com/63779136/164109733-8d0429d2-07a7-4079-9fda-17ed60fdb888.jpg) will be scraped with the other metadata by Mezzmo.  While Kodi itself is limited to viewing only one trailer via the video information view, the Mezzmo Kodi add provides for managing [multiple trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) per movie (up to 20).  It will also note which trailers you have already viewed.
 
 **Q.**  Do I need the Kodi You Tube addon to view trailers ? <br>
 **A.**  The Mezzmo Kodi addon has a design theme to minimize the number of dependencies.  This includes the You Tube addon, which is not required to play movie trailers.  Your Mezzmo server will handle pulling You Tube movie trailers and streaming them to Kodi.  
 
 **Q.**  Can I host my movie trailers locally ? <br>
-**A.**  Yes. There may be a number of reasons why you might want to host some or all of your movie trailers locally.  This can be done on a movie by movie or trailer-by-trailer basis.  You have full control of which trailers you host and their ordering.  You can mix / match Mezzmo scraped trailers with your own.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers) for more details.
+**A.**  Yes. There may be a number of reasons why you might want to host some or all of your movie trailers locally.  This can be done on a movie-by-movie or trailer-by-trailer basis.  You have full control of which movie trailers you host and their ordering.  You can mix / match Mezzmo scraped trailers with your own.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers) for more details.
  
 **Q.** With Kodi I have a problem with artwork caching and not being updated when I make changes.  Does the Mezzmo Kodi addon solve this ? <br>
 **A.** Yes, this is a key feature of the Mezzmo Kodi addon.  You can [select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) the Mezzmo Kodi addon to not cache any artwork and download it on every browse function from your Mezzmo server or allow the Mezzmo Kodi addon background cache refresh timer to expire out cached artwork every 30 minutes.  I recommend leaving it set enabled and allow the cache timer to operate. This reduces overhead on the Mezzmo server and improves browsing speed.  You can see the cache timer operating in the Logs & Statistics [general logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics).  
