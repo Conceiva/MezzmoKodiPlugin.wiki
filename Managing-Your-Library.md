@@ -49,7 +49,7 @@ Have you ever gotten your library to a point whre you want it and then a change 
 
 One of the main features of the Mezzmo Kodi addon is the background synchronization of your Mezzmo metadata to all Kodi clients.  However, at times you may not want to sync things like home movies and such, which may not have any metadata of interest, to Kodi.  This is especially true when running in the preferred GUI mode of operation for the addon.  In native mode you will either need to provide your own metadata via manual entry or NFO file or you can create a playlist favorite from the Mezmo GUI move and the favourite will be available in the native Kodi skin view mode.  
 
-Mezzmo offers two easy ways to not sync private content to the Kodi clients, both via the nosync function.  The first way, for existing content in your library is by adding the nosync category to your content. You can use the [multi-select feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#multi-selecting--bulk-changes) to make bulk updates.
+Mezzmo offers two easy ways to not sync private content to the Kodi clients, both via the nosync function.  The first way, for existing content in your library is by adding the nosync category to your content. You can use the [multi-select feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) to make bulk updates.
 
 ![nosync1](https://user-images.githubusercontent.com/63779136/175783092-7cf976e1-9cb0-4d1d-a080-ed2f331f8acd.jpg)
 
@@ -114,7 +114,7 @@ And Mezzmo asks for confirmation.
 
 ![library4](https://user-images.githubusercontent.com/63779136/164062234-d753a679-07e2-42b9-a864-6c2304e9cc96.jpg)
 
-How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary/_edit#multi-selecting--bulk-changes) many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
+How long did it take Mezzmo to delete this ?  Literally a split second in a good sized library (> 16,000 video files). You can also [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library/_edit#multi-selecting--bulk-changes) many items in your Smart Playlist.  Mezzmo will also delete all associated data with the items being deleted including being part of other playlists, actors associated with the items etc.. 
 
 ![library5](https://user-images.githubusercontent.com/63779136/164062305-34319545-375f-4f3c-9543-0afa3d9d352e.jpg)
 
