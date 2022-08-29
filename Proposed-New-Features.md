@@ -52,7 +52,7 @@ Lastly, when you click on a group you will see all the movies you have tagged as
 
 Added August 28, 2022
 
-Mezzmo and the Mezzmo Kodi addon fully support [movie sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-LIbrary#movie-sets) automatically and if enabled in the [addons settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) they are synchronized to the Kodi database.  However accessing movie sets is different between GUI and native modes and can require multiple menu moves.
+Mezzmo and the Mezzmo Kodi addon fully support [movie sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) automatically and if enabled in the [addons settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) they are synchronized to the Kodi database.  However accessing movie sets is different between GUI and native modes and can require multiple menu moves.
 
 This movie set proposal ads a content menu item for movie sets (if the current movie you select the context menu is part of a movie set) and then if you click on Mezzmo Movie Set all of the movies in the set will be quickly displayed.
 
