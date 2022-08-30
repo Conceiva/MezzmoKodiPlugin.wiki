@@ -6,7 +6,7 @@
 
 Mezzmo Windows is a powerful and flexible media server that lets you stream all your media (videos, music and photos) to your devices and web browsers inside your home and outside your home. Install it onto your PC or laptops and start streaming all your files in minutes!  
 
-With Mezzmo and Kodi together, Mezzmo is a centralized uPNP server which maintains your media libraries in one location but provides a powerful set of tools for metadata scraping, full customization of what each client sees, custom playlists with advanced query tools, full sharing of play counters, bookmarks (resume pointers) and similar with a full set of GUI based tools for easily maintaining your libraries.  Unlike many other uPNP solutions Mezzmo has full metadata support with Kodi.  This is one of many features which sets it apart from the others.  Additional features include full subtitle support, preferred audio stream settings, trailers, web based access, support for live streaming, integrated radio station addons, H.265/HEVC 4K support and more.  These features are all part of Mezzmo.  For additional information, [click here](http://www.conceiva.com/products/mezzmo/features.asp).
+With Mezzmo and Kodi together, Mezzmo is a centralized UPnP server which maintains your media libraries in one location but provides a powerful set of tools for metadata scraping, full customization of what each client sees, custom playlists with advanced query tools, full sharing of play counters, bookmarks (resume pointers) and similar with a full set of GUI based tools for easily maintaining your libraries.  Unlike many other UPnP solutions Mezzmo has full metadata support with Kodi.  This is one of many features which sets it apart from the others.  Additional features include full subtitle support, preferred audio stream settings, trailers, web based access, support for live streaming, integrated radio station addons, H.265/HEVC 4K support and more.  These features are all part of Mezzmo.  For additional information, [click here](http://www.conceiva.com/products/mezzmo/features.asp).
 
 With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access), database and features.  The addon will automatically sync Kodi's database to Mezzmo in the background.  You no longer need to worry about messing with the Kodi database.  It's all taken care of for you.  If you need to build a new client or start over with an existing client, just install Kodi, then the Mezzmo addon and everything else is automatic.  Discovery of new media is automatic in Mezzmo with a full set of customization features for managing the metadata in your library.  
 
@@ -20,7 +20,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 - Automatic backup of resume points every 30 seconds while media is playing
 - Full [data exporting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) of Kodi video database tables and Mezzmo addon data
 - Shows media in the sort order from the server
-- More metadata than standard UPnP view with support for most [uPNP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support)
+- More metadata than standard UPnP view with support for most [UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support)
 - Automatic Mezzmo and Kodi database synchronization using a background process
 - [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#automatic-discovery) of new library content
 - Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#deleting-content) of Kodi library content
@@ -45,9 +45,9 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### Why Mezzmo ?
 
-Kodi, with its huge addon community,  has a ton of functionality and there are a number of other popular uPNP solutions, so why Mezzmo and the Mezzmo Kodi addon ?<br>
+Kodi, with its huge addon community,  has a ton of functionality and there are a number of other popular UPnP solutions, so why Mezzmo and the Mezzmo Kodi addon ?<br>
 
-While both statements are true they highlight the challenge today for many Kodi users.  Many users start out enjoying the capabilities of Kodi and sometimes other sharing solutions only to find themselves spending more and more time managing the complexities that have built up over time.  These complexities are often the many Kodi addons, metadata scraping challenges,  software upgrade driven issues, media / file sharing challenges and limitations of various SMB, file structures and difficult XML file configurations and other complexities.  Other popular uPNP solutions often cause their own set of complexities or force their users to sacrifice certain  functionality.    
+While both statements are true they highlight the challenge today for many Kodi users.  Many users start out enjoying the capabilities of Kodi and sometimes other sharing solutions only to find themselves spending more and more time managing the complexities that have built up over time.  These complexities are often the many Kodi addons, metadata scraping challenges,  software upgrade driven issues, media / file sharing challenges and limitations of various SMB, file structures and difficult XML file configurations and other complexities.  Other popular UPnP solutions often cause their own set of complexities or force their users to sacrifice certain  functionality.    
 
 The Mezzmo Kodi addon was designed to simplify the Kodi experience,  maximize the features available, give you your time back to enjoy watching your media and automate as much as possible.  Kodi is a great media client and a goal of the Mezzmo Kodi addon is to make it even better.  Many Mezzmo users often find themselves no longer spending nearly so much of their time maintaining Kodi, Kodi addons or their Kodi databases.  Their Kodi instances are typically far more stable as some of the functions are moved to and managed by Mezzmo, leaving the Kodi clients to be more efficient and much less complex. In Kodi environments where multiple clients are involved the value is even greater since, with Mezzmo, you can [centrally manage](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-sharing) what your clients see and not spend time trying to manage each client.  
 
@@ -73,6 +73,4 @@ Click here to ([see more](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Nati
 <br>
 <br>
 <br>
-
-
 
