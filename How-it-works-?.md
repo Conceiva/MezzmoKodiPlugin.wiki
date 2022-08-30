@@ -78,7 +78,7 @@ Select something to play and click on the cast icon at the bottom.
 
 ![dlna2-1](https://user-images.githubusercontent.com/63779136/187393067-a88980f5-b5bc-4818-8670-d053c334ac25.jpg)
 
-This will bring up the target selection list so you can choose where to send the music.  In this case I am interested in Homeaudio.  This is a simple example of how, via DLNA, you can easily have your media devices interoperate.
+This will bring up the target selection list so you can choose where to send the music.  In this case I am interested in Homeaudio.  If I select Homeaudio the selected music will be sent from Mezzmo to this Kodi instance acting as a DMP. This is a simple example of how, via DLNA, you can easily have your media devices interoperate.
 
 ![dlna3-1](https://user-images.githubusercontent.com/63779136/187393387-2510b0d9-41bb-48a9-94ac-5293abc1b956.jpg)
 
