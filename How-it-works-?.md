@@ -82,7 +82,7 @@ This will bring up the target selection list so you can choose where to send the
 
 ![dlna3-1](https://user-images.githubusercontent.com/63779136/187393387-2510b0d9-41bb-48a9-94ac-5293abc1b956.jpg)
 
-In addition to the web Interface the DLNA Play-To functionality is available via the [Mezzmo Android](http://www.conceiva.com/products/mezzmo/mezzmo_android.asp) application and the [Mezzmo Management GUI](http://www.conceiva.com/products/mezzmo/images/mezzmo_windows_screenshot_music.png). 
+In addition to the web Interface the DLNA Play-To functionality is available via the [Mezzmo Android](http://www.conceiva.com/products/mezzmo/mezzmo_android.asp) application and the [Mezzmo Management GUI](http://www.conceiva.com/products/mezzmo/images/mezzmo_windows_screenshot_music.png) with additional controls for the volume, FF/RW etc... 
 
 
  
