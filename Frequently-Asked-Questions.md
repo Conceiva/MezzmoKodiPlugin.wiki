@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated August 29, 2022
+Last updated August 230, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -32,7 +32,7 @@ Last updated August 29, 2022
 **A.**  After you OK the server not responding error message click the [refresh option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers).  This will eliminate all current server entries and refresh your server list based upon a new autodiscovery, including the new IP address of your server.
 
 **Q.** The [Kodi website](https://kodi.wiki/view/UPnP) says UPnP is insecure.  Is this really true ? <br>
-**A.** Technically yes.  UPnP and HTTP, as network protocols, have no inherent security controls.  However, the Mezmo Kodi addon running with Mezzmo provides security to alleviate this concern.  Mezzmo provides options to control who can access your library with its [Media Devices](http://www.mezzmo.com/wiki/doku.php?id=media_devices) capability where you can set it up so you must grant access before a device can access your library.  All sharing solutions have some form of risk.  Misconvigured or complex SMB shares are potentially more risky since they allow native file access to your data.  If you have specific concerns, see the [support page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) for help. 
+**A.** Technically yes.  UPnP and HTTP, as network protocols, have no inherent security controls.  However, the Mezzmo Kodi addon running with Mezzmo provides security to alleviate this concern.  Mezzmo provides options to control who can access your library with its [Media Devices](http://www.mezzmo.com/wiki/doku.php?id=media_devices) capability where you can set it up so you must grant access before a device can access your library.  All sharing solutions have some form of risk.  Misconfigured or complex SMB shares are potentially more risky since they allow native file access to your data.  If you have specific concerns, see the [support page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) for help. 
 
 **Q.** Can I use the Mezzmo Kodi addon with my current UPnP server even if I am not running Mezzmo ? <br>
 **A.** Absolutely.  While the Mezzmo Kodi addon really shines with a Mezzmo server, it has full [UPnP support](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support) for non-Mezzmo servers.  [If enabled](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) it will try to discover and display all UPnP servers on your network and when you access them it will pull all available metadata  from them. It will also attempt to stream using HTTP vs. UPnP for improved reliability.  But the ultimate experience is the Mezzmo Kodi addon working with a Mezzmo server. [Click here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support#mezzmo-kodi-addon-generic-UPnP-server-support) to see which UPnP servers the Mezzmo Kodi addon has been tested with.  If your UPnP server isn't on this list, it will still likely work.  
@@ -55,8 +55,8 @@ Last updated August 29, 2022
 **Q.**  Can I run the Mezzmo server and Kodi with the Mezzmo Kodi addon on the same Windows machine ? <br>
 **A.**  Yes, absolutely.  As long as the machine has enough CPU, memory  and storage it should run fine.  Transcoding of media is the biggest issue with any system resources, especially larger high bitrate Blu-Ray type files.  I highly recommend those be converted into a format where transcoding is not required.  This is where Kodi shines, since it can play natively almost any media format without transcoding.
 
-
-  
+**Q.**  Can I run Mezzmo on a virtual machine (VM) ? <br>
+**A.**  Yes.  Mezzmo has been fully tested running on Windows as a GuestOS in a virtualized environment. Again caution should be exercised with allocating the appropriate amount of system resources and avoiding transcoding.  Library media should be hosted external to the virtual machine and mapped as a file share or similar.
 
 **Q.** Why does the Mezzmo Kodi Addon write to the Kodi database ?  <br>
 **A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon in GUI mode comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.  When running the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access), you can select with the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) what Mezzmo data is synchronized to your Kodi client.
@@ -182,7 +182,7 @@ Last updated August 29, 2022
 **A.** Yes.  The addon can be started on any playlist via a Kodi [favourites](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Using-Kodi-Favorites) or you can use the [autostart](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) feature to start the addon on your favourite playlist when Kodi starts.
 
 **Q.**  Can I use Mezzmo to push music, videos or pictures to my TV or Kodi device ? <br>
-**A.**  Yes.  In addition to Chromecast Mezzmo supports the DLNA Play-To functionality which allows pushing content to most DLNA DMP or DMR devices.  The Play-To functionality is available via the Mezzmo web interface, Management GUI and Android applications. [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#dlna-features) for more details.
+**A.**  Yes.  In addition to [Chromecast](http://www.mezzmo.com/wiki/doku.php?id=streaming_videos_music_photos_and_subtitles_to_your_google_chromecast) Mezzmo supports the DLNA Play-To functionality which allows pushing content to most DLNA DMP or DMR devices.  The Play-To functionality is available via the Mezzmo web interface, Management GUI and Android applications. [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#dlna-features) for more details.
 
 
 ### Library Management
@@ -230,7 +230,7 @@ Q.  Can I continue to use Kodi [library nodes](https://kodi.wiki/view/Video_node
 A.  Yes.  Kodi library nodes are fully supported with a minor exception of paths.  With Mezzmo, the paths are owned and managed by Mezzmo and not seen by the Kodi client.  All other criteria should be supported.  Library nodes are a way to deflatten the Kodi database.  Before you go down the library nodes route, it is highly suggested that you explore the Mezzmo [library managemen](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library)t tools, which I believe are far superior, GUI based and are perfect for allowing you to design your library layout just how you want.  
 
 **Q.** How can I clear the resume pointer and play count indicators on a partially watched file ? <br>
-**A.** The Mezzmo Kodi addon adds [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) items including a Mezzmo mark watched and Mezzmo mark unwatched option.  Just access the item context menu and click on Mezmo Mark Unwatched.  This will clear the play counter and resume pointer.  
+**A.** The Mezzmo Kodi addon adds [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) items including a Mezzmo mark watched and Mezzmo mark unwatched option.  Just access the item context menu and click on Mezzmo Mark Unwatched.  This will clear the play counter and resume pointer.  
 
 **Q.** How can I create a playlist which has the last 100 items I have viewed ? <br>
 **A.** Mezzmo has what are called [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) which provide a powerful set of query capabilities allowing you to select content from your library by the criteria you set.  You can adjust how many items, how they are sorted, how they appear in your Kodi listings and more. You will create the Smart Playlist once in Mezzmo and never need to touch your Kodi and non-Kodi clients again.  Once created in Mezzmo it is available to all clients immediately. 
@@ -252,6 +252,10 @@ A.  Yes.  Kodi library nodes are fully supported with a minor exception of paths
 
 **Q.**  Can I adjust the size of my poster and backdrop files from Mezzmo either because they are fuzzy or take up too much space on my Kodi device ? <br>
 **A.**  Yes, the default poster and backdrop sizes can be changed in the Mezzmo [streaming options](http://www.mezzmo.com/wiki/doku.php?id=options_streaming).  Note that you will need to perform maintenance on your Mezzmo library in order to change existing files to the new size.  Also, these are global settings.  If you want a different device setting you will need to update the profile for your device. Contact Mezzmo support if you are unsure how to do this.
+
+**Q.**  With other solutions it becomes very difficult to add storage space to existing paths / folders, often requiring rescraping of my library.  Can Mezzmo help with this ?  <br>
+**A.**  Yes, absolutely.  Mezzmo has a logical folder concept which allows you to easily leverage multiple underlying storage mechanisms into a single logical folder.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) for more information.  Mezzmo also has a [maintenance tool ](http://www.mezzmo.com/wiki/doku.php?id=maintenance_tools#maintenance_tools) rename utility to allow you to move content between folders with different names and avoid the need to rescrape your metadata.  
+
 
 <br> <br> <br>
 
