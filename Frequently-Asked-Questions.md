@@ -52,6 +52,12 @@ Last updated August 29, 2022
 **Q.** Will the Mezzmo Kodi addon work with more than one Mezzmo server ? <br>
 **A.** There are no inherent limits to the number of [uPNP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) the Mezzmo Kodi addon will discover and can browse, including multiple Mezzmo servers.  However, it will only sync to one right now.  The sync server can be selected in the [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers).  If you only have one Mezzmo server it is selected as the sync server automatically. 
 
+**Q.**  Can I run the Mezzmo server and Kodi with the Mezzmo Kodi addon on the same Windows machine ? <br>
+**A.**  Yes, absolutely.  As long as the machine has enough CPU, memory  and storage it should run fine.  Transcoding of media is the biggest issue with any system resources, especially larger high bitrate Blu-Ray type files.  I highly recommend those be converted into a format where transcoding is not required.  This is where Kodi shines, since it can play natively almost any media format without transcoding.
+
+
+  
+
 **Q.** Why does the Mezzmo Kodi Addon write to the Kodi database ?  <br>
 **A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon in GUI mode comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.  When running the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access), you can select with the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) what Mezzmo data is synchronized to your Kodi client.
 
@@ -174,6 +180,10 @@ Last updated August 29, 2022
 
 **Q.** Can I use Kodi favourites with the Mezzmo Kodi addon ? <br>
 **A.** Yes.  The addon can be started on any playlist via a Kodi [favourites](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Using-Kodi-Favorites) or you can use the [autostart](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) feature to start the addon on your favourite playlist when Kodi starts.
+
+**Q.**  Can I use Mezzmo to push music, videos or pictures to my TV or Kodi device ? <br>
+**A.**  Yes.  In addition to Chromecast Mezzmo supports the DLNA Play-To functionality which allows pushing content to most DLNA DMP or DMR devices.  The Play-To functionality is available via the Mezzmo web interface, Management GUI and Android applications. [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#dlna-features) for more details.
+
 
 ### Library Management
 
