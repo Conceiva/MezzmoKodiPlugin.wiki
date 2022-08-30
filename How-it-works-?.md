@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated May 17, 2022
+Updated August 30, 2022
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -54,6 +54,38 @@ PluginsFolder=C:\ProgramData\Conceiva\Mezzmo\plugins <br>
 In addition to deciding what folders and playlists can be shared with any Mezzmo client, including Kodi, Mezzmo has a comprehensive set of parental controls.  These include by content rating, time of day, by device, system-wide and managing unrated material.  See [here](http://www.mezzmo.com/wiki/doku.php?id=parental_control) for a complete description.  Here is a screenshot of the parental controls in the Media Devices tab for managing parental controls on a specific device.
 
 ![parental1](https://user-images.githubusercontent.com/63779136/164915810-676da372-d7f8-4e4a-abb7-f83b1bef8c0f.jpg)
+
+
+### DLNA Features
+
+Mezzmo and Kodi both support the Digital Living Network Alliance ([DLNA](https://www.dlna.org/)) standards which denotes and simplifies how various DLNA media devices can interoperate.  Some main components of the DLNA standard are:
+
+**DMP** - Digital media player.  A device which can play media.
+**DMS** - Digital media server.  A device which stores and serves up media content
+**DMC** - Digital media controller. A device which sends command and controls media being played.
+**DMR** - Digital media renderer.  An expanded DMP which can reproduce content and often includes a DMS.
+
+DLNA devices can often perform multiple of these capabilities depending upon how they are configured.  For example Kodi is a DMP / DMR and Mezzmo a DMS / DMC depending upon configuration and how you utilize them.  
+
+One key capability of Mezzmo and Kodi working together is the DLNA Play-To functionality.  In this example the Mezzmo server will send music to Kodi to play via the Mezzmo DLNA Play-To functionality of its web interface.  I use this for a headless whole home audio setup.  The first thing is to enable UPnP (UPnP is a network protocol used by DLNA for devices to communicate) DMP functionality in Kodi.  This is done within the Services --> uPNP [settings](https://kodi.wiki/view/Settings/Services/UPnP_DLNA).  Enable the first and last options, Enable UPnP support and Allow remote control via UPnP.
+
+Next simply go into the Mezzmo web interface a browse your media.
+
+![dlna1-1](https://user-images.githubusercontent.com/63779136/187393026-49da2266-4713-46d3-ac32-08e322e4fc0f.jpg)
+
+
+Select something to play and click on the cast icon at the bottom.
+
+![dlna2-1](https://user-images.githubusercontent.com/63779136/187393067-a88980f5-b5bc-4818-8670-d053c334ac25.jpg)
+
+This will bring up the target selection list so you can choose where to send the music.  In this case I am interested in Homeaudio.  This is a simple example of how, via DLNA, you can easily have your media devices interoperate.
+
+![dlna3-1](https://user-images.githubusercontent.com/63779136/187393387-2510b0d9-41bb-48a9-94ac-5293abc1b956.jpg)
+
+
+
+
+ 
 
 
 
