@@ -10,7 +10,7 @@ Last updated August 31, 2022
 **Q.** Are there any Kodi dependencies for the Mezzmo Kodi Addon ?  <br>
 **A.** The only requirement is Kodi itself.  The addon is written in Python and adheres to the Kodi development standards.  No other addons, libraries or similar are required to run the addon.
 
-**Q.** Will the Mezmo Kodi addon run on both Kodi 18 and Kodi 19 ? <br>
+**Q.** Will the Mezzmo Kodi addon run on both Kodi 18 and Kodi 19 ? <br>
 **A.** Yes.  There is two versions of the addon, supporting [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin) and [Kodi 19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+).  They have feature parity.
 
 **Q.**  Do all of my Kodi clients need to be on the same version of software like some other Kodi media sharing options ? <br>
@@ -40,9 +40,6 @@ Last updated August 31, 2022
 **Q.** Will Mezzmo and the Mezzmo Kodi addon support my large library ? <br>
 **A.**  Mezzmo has been tested with up to 500,000 items in its database and over 500TB in media content.  The Mezzmo Kodi Addon has been tested up to 17,000 videos and over 70,000 actors / actresses being written to the Kodi DB.  The Mezzmo Kodi addon should be able to support any library up to the ability of Kodi to render the number of items via Python.  If you have specific questions, please reach out in the [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support).
 
-**Q.** How many Kodi and non-Kodi clients can Mezmo stream concurrently ? <br>
-**A.** There are no built-in limits but Mezzmo has been tested streaming 8 concurrent Blu-Ray quality full bitrate streams (over 350mbps) with no issues.  The only known limitation is the speed of the LAN interface on the Mezzmo server.
-
 **Q.** Does the Mezzmo Kodi Addon interfere or interact with any other Kodi addons ? <br>
 **A.** By design the addon should not interfere with any other Kodi addons.  Some of its functionality can be used to replace a number of your current addons thereby reducing your Kodi complexity and overall maintenance.  As with any software installation, **it is suggested that you backup your Kodi databases prior to installation**.  The addon cannot account for every Kodi addon possibility, especially ones which write to the Kodi database.
 
@@ -50,16 +47,7 @@ Last updated August 31, 2022
 **A.** Yes, and this is recommended if you are wanting to migrate so that you can see the side-by-side improvements.  All you need to do is install the Mezzmo server software, point it at your existing library files, let it import them into its library and then install the Mezzmo Kodi client.  You can [look here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-overview) to see a better overview of how it works and can run in parallel.  There will be a little time up front to build your library and likely play with its organization, now that you'll have a set of powerful tools to customize your layout but you'll free up a lot of time previously spent managing Kodi clients, metadata importing and many other issues often encountered with these other solutions.
 
 **Q.** Will the Mezzmo Kodi addon work with more than one Mezzmo server ? <br>
-**A.** There are no inherent limits to the number of [UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support) the Mezzmo Kodi addon will discover and can browse, including multiple Mezzmo servers.  However, it will only sync to one right now.  The sync server can be selected in the [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers).  If you only have one Mezzmo server it is selected as the sync server automatically. 
-
-**Q.**  Can I run the Mezzmo server and Kodi with the Mezzmo Kodi addon on the same Windows machine ? <br>
-**A.**  Yes, absolutely.  As long as the machine has enough CPU, memory  and storage it should run fine.  Transcoding of media is the biggest issue with any system resources, especially larger high bitrate Blu-Ray type files.  I highly recommend those be converted into a format where transcoding is not required.  This is where Kodi shines, since it can play natively almost any media format without transcoding.
-
-**Q.**  Can I run Mezzmo on a virtual machine (VM) ? <br>
-**A.**  Yes.  Mezzmo has been fully tested running on Windows as a GuestOS in a virtualized environment. The Host virtualization OS can be Linux, windows or something else.  Caution should be exercised with allocating the appropriate amount of Guest OS system resources and avoiding transcoding.  Library media should be hosted external to the virtual machine and mapped as a file share or similar.
-
-**Q.**  Will Mezzmo work with my NAS ? <br>
-**A**.  Yes, Mezzmo can access your NAS share with your media.  It is more secure. more stable and less complex than having each Kodi client access your NAS and Mezzmo will be the only thing accessing your shares, allowing for tighter security and improved performance.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) on how to add content to your Mezzmo library.  Typically Mezzmo will not run on top of your NAS because it is Windows based and NAS operating systems tend to be some form of Linux variant.  NAS processors and memory are often under powered for running applications, except for the most basic.      
+**A.** There are no inherent limits to the number of [UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support) the Mezzmo Kodi addon will discover and can browse, including multiple Mezzmo servers.  However, it will only sync to one right now.  The sync server can be selected in the [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers).  If you only have one Mezzmo server it is selected as the sync server automatically.    
 
 **Q.** Why does the Mezzmo Kodi Addon write to the Kodi database ?  <br>
 **A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon in GUI mode comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.  When running the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access), you can select with the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) what Mezzmo data is synchronized to your Kodi client.
@@ -178,15 +166,30 @@ Last updated August 31, 2022
 **Q.** What about streaming radio station addons ? <br>
 **A.** Like PVR addons, streaming radio addons should work fine with Mezzmo and the Mezzmo Kodi addon.  However, you might want to look at the radio station [plugins](http://www.mezzmo.com/wiki/doku.php?id=channels) available in Mezzmo.   Here's an [example](https://user-images.githubusercontent.com/63779136/164109342-fdc89e17-4149-4c83-9c65-402797031268.jpg) of the iHeart radio channel being added to a Mezzmo library.  This channel provides access to all iHeart streaming radio stations with [categories](https://user-images.githubusercontent.com/63779136/164109047-bcf3b900-9a73-4268-a4ab-549756afa5fc.jpg) for genre, geography etc.
 
-**Q.** Can I access my Mezzmo library with a browser ?  Outside of my home network ? <br>
-**A.** Yes, to both questions.  Mezzmo has a built-in web server for local and remote [access](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#streaming_to_web_browsers) to your library using a browser.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views) for a screenshot of the web interface.  
-
 **Q.** Can I use Kodi favourites with the Mezzmo Kodi addon ? <br>
 **A.** Yes.  The addon can be started on any playlist via a Kodi [favourites](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Using-Kodi-Favorites) or you can use the [autostart](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) feature to start the addon on your favourite playlist when Kodi starts.
+
+
+### Running Mezzmo
+
+**Q.**  Can I run the Mezzmo server and Kodi with the Mezzmo Kodi addon on the same Windows machine ? <br>
+**A.**  Yes, absolutely.  As long as the machine has enough CPU, memory  and storage it should run fine.  Transcoding of media is the biggest issue with any system resources, especially larger high bitrate Blu-Ray type files.  I highly recommend those be converted into a format where transcoding is not required.  This is where Kodi shines, since it can play natively almost any media format without transcoding.
+
+**Q.**  Can I run Mezzmo on a virtual machine (VM) ? <br>
+**A.**  Yes.  Mezzmo has been fully tested running on Windows as a GuestOS in a virtualized environment. The Host virtualization OS can be Linux, windows or something else.  Caution should be exercised with allocating the appropriate amount of Guest OS system resources and avoiding transcoding.  Library media should be hosted external to the virtual machine and mapped as a file share or similar.
+
+**Q.**  Will Mezzmo work with my NAS ? <br>
+**A**.  Yes, Mezzmo can access your NAS share with your media.  It is more secure. more stable and less complex than having each Kodi client access your NAS and Mezzmo will be the only thing accessing your shares, allowing for tighter security and improved performance.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) on how to add content to your Mezzmo library.  Typically Mezzmo will not run on top of your NAS because it is Windows based and NAS operating systems tend to be some form of Linux variant.  NAS processors and memory are often under powered for running applications, except for the most basic. 
+
+**Q.** How many Kodi and non-Kodi clients can Mezzmo stream concurrently ? <br>
+**A.** There are no built-in limits but Mezzmo has been tested streaming 8 concurrent Blu-Ray quality full bitrate streams (over 350mbps) with no issues.  The only known limitation is the speed of the LAN interface on the Mezzmo server.
 
 **Q.**  Can I use Mezzmo to push music, videos or pictures to my TV or Kodi device ? <br>
 **A.**  Yes.  In addition to [Chromecast](http://www.mezzmo.com/wiki/doku.php?id=streaming_videos_music_photos_and_subtitles_to_your_google_chromecast) Mezzmo supports the DLNA Play-To functionality which allows pushing content to most DLNA DMP or DMR devices.  The Play-To functionality is available via the Mezzmo web interface, Management GUI and Android applications. [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#dlna-features) for more details.
 
+**Q.** Can I access my Mezzmo library with a browser ?  Outside of my home network ? <br>
+**A.** Yes, to both questions.  Mezzmo has a built-in web server for local and remote [access](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#streaming_to_web_browsers) to your library using a browser.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views) for a screenshot of the web interface.  
+  
 
 ### Library Management
 
