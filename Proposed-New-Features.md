@@ -33,7 +33,7 @@ Clicking on the Mezzmo quick Play menu item will provide a listing of different 
 ![qplay3](https://user-images.githubusercontent.com/63779136/182800360-51f4c93a-c938-4ab4-8129-5749fd74c23a.jpg)
 
 
-Lastly, when you click on a group you will see all the movies you have tagged as Quick Play (i.e. your favorites0.  There are two possible options at this point, a simple list or a standard Kodi video listing with all the metadata.  The simple list is much easier to code vs. the full Kodi listing and I am wondering since these are your most favorite movies, is all of the metadata really necessary.  I am open to suggestions here but I am thinking most people know there favorites pretty well already.
+Lastly, when you click on a group you will see all the movies you have tagged as Quick Play (i.e. your favorites0.  There are two possible options at this point, a simple list or a standard Kodi video listing with all the metadata.  The simple list is much easier to code vs. the full Kodi listing and I am wondering since these are your most favorite movies, is all of the metadata really necessary.  I am open to suggestions here but I am thinking most people know their favorites pretty well already.
 
 **Simple list option**
 
@@ -52,9 +52,9 @@ Lastly, when you click on a group you will see all the movies you have tagged as
 
 Added August 28, 2022
 
-Mezzmo and the Mezzmo Kodi addon fully support [movie sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) automatically and if enabled in the [addons settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) they are synchronized to the Kodi database.  However accessing movie sets is different between GUI and native modes and can require multiple menu moves.
+Mezzmo and the Mezzmo Kodi addon fully support [movie sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) automatically and if enabled in the [addons settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) they are synchronized to the Kodi database.  However accessing movie sets is different between GUI and native modes and can require multiple menu moves to get to displaying movie sets.  
 
-This movie set proposal ads a content menu item for movie sets (if the current movie you select the context menu is part of a movie set) and then if you click on Mezzmo Movie Set all of the movies in the set will be quickly displayed.
+This movie set proposal adds a content menu item for movie sets (if the current movie you select the context menu is part of a movie set) and then if you click on Mezzmo Movie Set all of the movies in the set will be quickly displayed.
 
 **Current native mode context menu**
 
