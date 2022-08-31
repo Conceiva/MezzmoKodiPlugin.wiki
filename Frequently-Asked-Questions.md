@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated August 30, 2022
+Last updated August 31, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -56,7 +56,10 @@ Last updated August 30, 2022
 **A.**  Yes, absolutely.  As long as the machine has enough CPU, memory  and storage it should run fine.  Transcoding of media is the biggest issue with any system resources, especially larger high bitrate Blu-Ray type files.  I highly recommend those be converted into a format where transcoding is not required.  This is where Kodi shines, since it can play natively almost any media format without transcoding.
 
 **Q.**  Can I run Mezzmo on a virtual machine (VM) ? <br>
-**A.**  Yes.  Mezzmo has been fully tested running on Windows as a GuestOS in a virtualized environment. Again caution should be exercised with allocating the appropriate amount of system resources and avoiding transcoding.  Library media should be hosted external to the virtual machine and mapped as a file share or similar.
+**A.**  Yes.  Mezzmo has been fully tested running on Windows as a GuestOS in a virtualized environment. The Host virtualization OS can be Linux, windows or something else.  Caution should be exercised with allocating the appropriate amount of Guest OS system resources and avoiding transcoding.  Library media should be hosted external to the virtual machine and mapped as a file share or similar.
+
+**Q.**  Will Mezzmo work with my NAS ? <br>
+**A**.  Yes, Mezzmo can access your NAS share with your media.  It is more secure. more stable and less complex than having each Kodi client access your NAS and Mezzmo will be the only thing accessing your shares, allowing for tighter security and improved performance.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) on how to add content to your Mezzmo library.  Typically Mezzmo will not run on top of your NAS because it is Windows based and NAS operating systems tend to be some form of Linux variant.  NAS processors and memory are often under powered for running applications, except for the most basic.      
 
 **Q.** Why does the Mezzmo Kodi Addon write to the Kodi database ?  <br>
 **A.** With the power of Mezzmo, the addon only writes what is necessary to the Kodi DB to offer enhanced functionality like actor / actress searches and such.  Most of what you see when running the addon in GUI mode comes straight from the Mezzmo server and not the Mezzmo data written to the Kodi databases.  When running the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access), you can select with the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) what Mezzmo data is synchronized to your Kodi client.
