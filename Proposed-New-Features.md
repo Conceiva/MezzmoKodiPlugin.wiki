@@ -1,4 +1,4 @@
-Last updated August 29, 2022
+Last updated September 5, 2022
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -87,7 +87,7 @@ Movie versions are where you want to have multiple versions of the same movie bu
     
 ### Immediate Full Sync
 
-Updated August 30, 2022
+Updated August 30, 2022 - **New feature Added to v1.1.6.5 and v2.1.6.5**
 
 Currently the Mezzmo Kodi addon allows clearing of the Mezzmo data in the Kodi database via the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) option Kodi DB clear Mezzmo data on startup.  The rebuilding of the Mezzmo data in the Kodi database is controlled by the Mezzmo Background Sync settings.  As long as it isn't disabled it will detect the out of sync condition and begin the rebuild process.  This can take up to 6 hours since the sync process does 1/6th of the Mezzmo database each hour, to avoid bogging down Kodi.   
 
