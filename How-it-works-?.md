@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated August 30, 2022
+Updated September 5, 2022
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -54,6 +54,30 @@ PluginsFolder=C:\ProgramData\Conceiva\Mezzmo\plugins <br>
 In addition to deciding what folders and playlists can be shared with any Mezzmo client, including Kodi, Mezzmo has a comprehensive set of parental controls.  These include by content rating, time of day, by device, system-wide and managing unrated material.  See [here](http://www.mezzmo.com/wiki/doku.php?id=parental_control) for a complete description.  Here is a screenshot of the parental controls in the Media Devices tab for managing parental controls on a specific device.
 
 ![parental1](https://user-images.githubusercontent.com/63779136/164915810-676da372-d7f8-4e4a-abb7-f83b1bef8c0f.jpg)
+
+### Mezzmo Background Sync
+
+Synchronizing Mezzmo library data to the Kodi video database is a key capability of the Mezzmo Kodi addon.  A complete set of options are available in the [Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) and [Native Mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) settings.  When you first install the Mezzmo Kodi addon it will automatically select your Mezzmo server as a sync server the first time you launch the GUI.  If you ever have a problem with No Sync Server selected error messages then go to the [Timers & Servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) settings and use the [Select Mezzmo Sync Server](https://user-images.githubusercontent.com/63779136/188417613-1fc85e52-9be0-4154-95d0-7191b59fbb0b.jpg) option.  
+
+The synchronization process has three modes of operation:
+
+**Real Time -**  When running in GUI mode and real time sync is enabled (the your Mezzmo library will sync to your Kodi database as you browse your library.  If Auto Background Sync is enabled real time sync will be disabled when the Mezzo Kodi addon detects that Mezzmo and Kodi are in Sync. <br>
+
+**Background -** The background sync process begins when the Mezzmo Kodi addon is started and then runs every hour.  It detects when a video or music is playing and will skip syncing for that period.  Hourly it will sync only the 400 newest items in your Mezzmo library or the 400 newest items and 1/6th of your library (depending on the Mezzmo Background Sync setting).  The background sync process also does a full daily sync where it will rebuild your Kodi database completely between midnight and 6AM.  This is how content which is deleted in Mezzmo is removed from Kodi.  This also ensure your video database is in pristine condition. <br>
+
+**On Demand -**  At any time you can trigger a full rebuild of your Kodi database by selecting FULL SYNC in the Kodi DB clear Mezzmo data on startup setting in [Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).  When FULL SYNC is selected the Mezzmo Kodi addon will first clear the Mezzmo data in your Kodi database and then perform a full synchronization.  You will get a notification along the way and at successful completion (see below).  If you cancel out during the sync process the background process will complete the remaining sync as part of the hourly process. 
+
+**Recommendation:** While the overall sync processing can sound confusing at first, like almost everything in the Mezzmo Kodi addon there is an easy button.  I recommend keeping the Auto Background Sync setting enabled in [Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) and it will handle everything automatically.  
+
+Full Sync interim notification
+
+![sync1-1](https://user-images.githubusercontent.com/63779136/188414836-4e12560d-49ca-461f-ba9f-aded0178d9d2.jpg)
+
+
+Full Sync completion notification
+    
+![sync2-1](https://user-images.githubusercontent.com/63779136/188415185-b1f3442a-b650-41ef-be50-a19a6de39649.jpg)
+
 
 
 ### DLNA Features
