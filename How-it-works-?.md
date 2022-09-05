@@ -84,14 +84,14 @@ Full Sync completion notification
 
 Mezzmo and Kodi both support the Digital Living Network Alliance ([DLNA](https://www.dlna.org/)) standards which denotes and simplifies how various DLNA media devices can interoperate.  Some main components of the DLNA standard are:
 
-**DMP** - Digital media player.  A device which can play media.
-**DMS** - Digital media server.  A device which stores and serves up media content
-**DMC** - Digital media controller. A device which sends command and controls media being played.
+**DMP** - Digital media player.  A device which can play media. <br>
+**DMS** - Digital media server.  A device which stores and serves up media content <br>
+**DMC** - Digital media controller. A device which sends command and controls media being played. <br>
 **DMR** - Digital media renderer.  An expanded DMP which can reproduce content and often includes a DMS.
 
 DLNA devices can often perform multiple of these capabilities depending upon how they are configured.  For example Kodi is a DMP / DMR and Mezzmo a DMS / DMC depending upon configuration and how you utilize them.  
 
-One key capability of Mezzmo and Kodi working together is the DLNA Play-To functionality.  In this example the Mezzmo server will send music to Kodi to play via the Mezzmo DLNA Play-To functionality of its web interface.  I use this for a headless whole home audio setup.  The first thing is to enable UPnP (UPnP is a network protocol used by DLNA for devices to communicate) DMP functionality in Kodi.  This is done within the Services --> uPNP [settings](https://kodi.wiki/view/Settings/Services/UPnP_DLNA).  Enable the first and last options, Enable UPnP support and Allow remote control via UPnP.
+One key capability of Mezzmo and Kodi working together is the DLNA Play-To functionality.  In this example the Mezzmo server will send music to Kodi to play via the Mezzmo DLNA Play-To functionality of its web interface.  I use this for a headless whole home audio setup.  The first thing is to enable UPnP (UPnP is a network protocol used by DLNA for devices to communicate) DMP functionality in Kodi.  This is done within the Services --> UPnP [settings](https://kodi.wiki/view/Settings/Services/UPnP_DLNA).  Enable the first and last options, Enable UPnP support and Allow remote control via UPnP.
 
 Next simply go into the Mezzmo web interface a browse your media.
 
