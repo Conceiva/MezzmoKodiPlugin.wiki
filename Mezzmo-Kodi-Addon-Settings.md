@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated September 4, 2022
+Last updated September 5, 2022
 
 ### Timers & Servers
 
@@ -31,9 +31,9 @@ Last updated September 4, 2022
 - Normal - Hourly sync of 1/6th of the Mezzmo database.  Cycles through all Mezzmo records every 6 hours and checks newest records every hour.  Also performs daily sync.
 - Newest - Checks newest 400 Mezzmo records every hour and performs daily sync. 
 
-**Automatic background Sync** - Kodi automatically manages the Mezzmo Background Sync setting based upon the sync state with Mezzmo.  Default is disabled but recommend enabling once you are comfortable with the background sync process. <br>
+**Automatic background Sync** - Kodi automatically manages the Mezzmo Background Sync setting based upon the sync state with Mezzmo.  Default is enabled. Disable for more manual control. <br>
 **Mezzmo Duplicate Logging** -  Logs duplicate entries in the Mezzmo database to the Kodi logfile during daily sync process (Midnight to 6AM). A handy feature to keep your Mezzmo database clean.  A duplicate entry is two or more video titles with the exact same name.  <br>
-**Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Enable to see performance stats. <br>
+**Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Default is enabled. <br>
 **Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br>
 **Kodi DB clear Mezzmo data on startup** - Clears and/or resync the Mezzmo entries in your Kodi database upon Mezzmo addon startup.  Clear: Just clears Mezzmo data in the Kodi DB.  Full sync: Clears and rebuilds all Mezzmo data in the Kodi DB.  Option will be set to Off when complete. A regular database clear is part of the daily sync process.  This option is for one time clearing.
 <br> <br>
