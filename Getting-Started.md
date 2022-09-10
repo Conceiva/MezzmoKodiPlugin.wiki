@@ -1,4 +1,4 @@
-Last updated July2, 2022
+Last updated September 10, 2022
 
 There is a lot of information in this Wiki and it may feel a bit daunting to get started.  My experience is that running Mezzmo with Kodi, leveraging the Mezzmo Kodi addon, is actually much simpler than trying to manage Kodi itself with a multitude of addons all trying to manage your library and viewing experience.  This is especially true if you have a large library, different types of content and multiple Kodi clients.  If you also have non-Kodi clients then the other solutions support overhead is even greater, often with far more pieces to cobble together.
 
