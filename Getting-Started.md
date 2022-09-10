@@ -20,7 +20,7 @@ If you want to understand how the pieces fit together click [here](https://githu
 If you want to see what it might look like running for you click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views).
 
 ### Getting help
-I am here to help.  I volunteered to take over maintaining the Mezzmo Kodi addon as a labor of love and a passion to improve UPnP server integration with Kodi.  I have tried some of the other solutions and decided to tackle the problem myself to improve my own Kodi experience.  Team Kodi has done a great job adding UPnP capabilities to Kodi and there are a number of other solutions available to share your media with Kodi. However, I found them lacking in features or overly complex and have watched too many people struggle and get frustrated with these solutions.  
+I am here to help.  I volunteered to take over maintaining the Mezzmo Kodi addon as a labor of love and a passion to improve UPnP server integration with Kodi.  I have tried some of the other solutions and decided to tackle the problem myself to improve my own Kodi experience.  Team Kodi has done a great job adding UPnP capabilities to Kodi and there are a number of other solutions available to share your media with Kodi. However, I found them lacking in features or overly complex and have watched too many people struggle and get frustrated with these solutions. A simple perusing of the Kodi support forums with the number of reported SMB sharing issues, metadata scraper and Kodi database issues will give you an of the complexities and challenges.  
 
 There are two main [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support) you can use for help. I monitor both of them.
 
