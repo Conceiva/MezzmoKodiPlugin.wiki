@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated September 5, 2022
+Updated September 10, 2022
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -10,9 +10,9 @@ Mezzmo is a powerful and flexible Windows based media server that lets you strea
 
 <br>  
 
-It provides a centralized easier and more secure way to manage all of your media.  Mezzmo can serve media content to Kodi and non-Kodi clients, including web clients via its internal web server.  Mezzmo supports many different [types of media](http://www.conceiva.com/products/mezzmo/formatsupport.asp) and provides full control of what each client sees. With Mezzmo you no longer have to manage complex SMB shares to all of your clients.  This is more simple and secure, since only Mezzmo will be accessing remote content on NAS or other SMB devices.  If all of your content is already on a server / PC / laptop with internal or USB attached storage then SMB mounts go away.  <br>
+It provides a centralized easier and more secure way to manage all of your media.  Mezzmo can serve media content to Kodi and non-Kodi clients, including web clients via its internal web server.  Mezzmo supports many different [types of media](http://www.conceiva.com/products/mezzmo/formatsupport.asp) and provides full control of what each client sees. With Mezzmo you no longer have to manage complex SMB shares to all of your clients.  This is more simple and secure, since only Mezzmo will be accessing remote content on NAS or other SMB devices.  If all of your content is already on a server / PC / laptop with internal or USB attached storage then SMB mounts go away.  Simply import your library into Mezzmo (existing NFO file imports or rescraping are both fine) and then let the Mezzmo Kodi addon [sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) do the rest automatically. <br>
 
-Media scraping, resume point management, trailers and many other common Kodi features that often require a list of addons, all can go away and be centrally managed by Mezzmo features.  The Mezzmo Kodi addon was designed to play nice with other Kodi addons and since Mezzmo doesn't leverage existing SMB mounts and similar you can test Mezzmo with the Mezzmo Kodi Addon in parallel with existing SMB mount or MySQL solutions to see the difference.  While the Mezzmo Kodi addon tracks its own data inside of the Kodi database, it cannot account for all other possible Kodi addons which may not play as nicely.  It is recommended that you backup your Kodi clients before deploying the Mezzmo Kodi Addon.  However, there have not been any recently reported issues with this. <br>
+Media scraping, resume point management, trailers, configuring Kodi paths / complicated scrapers, artwork dumping and many other common Kodi features / complexities that often require a list of addons and lots of maintenance time, all can go away and be centrally managed by existing Mezzmo capabilities.  The Mezzmo Kodi addon was designed to play nice with other Kodi addons and since Mezzmo doesn't leverage existing SMB mounts and similar you can test Mezzmo with the Mezzmo Kodi Addon in parallel with existing SMB mount or MySQL solutions to see the difference.  While the Mezzmo Kodi addon tracks its own data inside of the Kodi database, it cannot account for all other possible Kodi addons which may not play as nicely.  It is recommended that you backup your Kodi clients before deploying the Mezzmo Kodi Addon.  However, there have not been any recently reported issues with this. <br>
 
 ### Managing Sharing
 
