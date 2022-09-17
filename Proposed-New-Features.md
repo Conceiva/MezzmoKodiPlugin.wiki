@@ -106,7 +106,7 @@ What this proposal may provide is up to 4 different user selectable, fully custo
 
 Here's how it might work.  First, in Mezzmo you would create a smart playlist for each sync profile with a special name tag that the Kodi addon would tie to your Kodi profile and/or device.  There are a couple of specific items that would need to be in the smart playlist, specifically be located at the video level in your Mezzmo library, have a tag in the name of ###1, ###2, ###3 or ###4, and be sorted by most recently added.  Everything else could leverage the full power of the Mezzmo [smart playlists](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists).  
 
-In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1"
+In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1".  The Shared Folders part of the name is irrelevant and can be anything you want.  The ###1 is the important part.
 
 ![proposal7](https://user-images.githubusercontent.com/63779136/190845421-82093270-5b1f-4ace-b726-9fd0b165bfb1.jpg)
 
