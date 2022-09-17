@@ -1,4 +1,4 @@
-Last updated September 5, 2022
+Last updated September 17, 2022
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -96,6 +96,25 @@ This Immediate Full Sync proposal would modify the Kodi DB clear Mezzmo data on 
 The downside of this option is that while the progress bar is up you wouldn't be able to use Kodi to play media.  However, if you hit cancel the sync process would stop wherever it is at and the normal hourly sync process would finish synchronization between Mezzo and Kodi in the background.  
 
 ![proposal6](https://user-images.githubusercontent.com/63779136/187233133-7abfdfea-6b99-4288-a0f2-ae0dbb30480e.jpg)
+
+
+### Kodi Selective Sync
+
+The Mezzmo Kodi addon, like a number of other synchronization solutions which sync Kodi data to an external source, is an all or nothing solution except for [parental controls](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#parental-controls). Even with parental controls it becomes an all or nothing per device so if you wanted to run multiple profiles in Kodi, each with a different view of your Mezzmo library in Kodi, that currently isn't supported by the addon or most other sync solutions. 
+
+What this proposal may provide is up to 4 different user selectable, fully customizable, sync profiles for your Kodi instances.  These can be shared across Kodi instances and tied to your Kodi profiles.  
+
+Here's how it might work.  First, in Mezzmo you would create a smart playlist for each sync profile with a special name tag that the Kodi addon would tie to your Kodi profile and/or device.  There are a couple of specific items that would need to be in the smart playlist, specifically be located at the video level in your Mezzmo library, have a tag in the name of ###1, ###2, ###3 or ###4, and be sorted by most recently added.  Everything else could leverage the full power of the Mezzmo [smart playlists](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists).  
+
+In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1"
+
+![proposal7](https://user-images.githubusercontent.com/63779136/190845421-82093270-5b1f-4ace-b726-9fd0b165bfb1.jpg)
+
+The second step would be to select the associated tag in the Mezzmo Kodi addon native mode settings.  The setting would have 5 options, All, ###1,  ###2, ###3 and ###4 which would align to special tags in the smart playlists.  If you wanted to change what is shared via the sync process you simply would update the smart playlist criteria on Mezzmo which would either then be picked up by the hourly / daily sync process or you could force an immediate between Kodi and Mezzmo in the recently [added feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features/_edit#immediate-full-sync) above.  The new selective sync setting would only be visible if Kodi Native Mode Sync was enabled, which controls the overall sync process. 
+      
+
+![proposal8](https://user-images.githubusercontent.com/63779136/190846049-008d3408-bf7c-49ac-b4d2-9d1469e77d9e.jpg)
+
 
 
 <br>
