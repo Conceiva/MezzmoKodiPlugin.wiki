@@ -32,7 +32,7 @@ And here you see Kodi with the 3 playlists in the order specified.  This is just
 ![sharing2](https://user-images.githubusercontent.com/63779136/164051305-b9ccdfab-d638-43c0-8532-0359ba27fb06.jpg)
 
 
-All metadata, artwork and media is sharable across all Kodi clients.  Mezzmo includes a builtin web server for local or remote / Internet based access to your media.  
+All metadata, artwork and media is sharable across all Kodi clients.  Mezzmo includes a built-in web server for local or remote / Internet based access to your media.  
 
 ### Resume Point Sharing
 Resume points / bookmarks are also globally sharable.  By default they are local to each client. <br> 
