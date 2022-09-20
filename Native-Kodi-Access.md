@@ -1,4 +1,4 @@
-Last updated August 23, 2022 
+Last updated September 20, 2022 
 
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other uPNP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other uPNP](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) server content is accessible via the addon GUI mode. 
 
@@ -29,6 +29,24 @@ You can right click on your video items to see an additional set of Mezzmo funct
 
 
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (handled by Mezzmo Clear Bookmark). 
+
+### Mezzmo Selective Sync
+
+The Mezzmo Kodi addon offers selective synchronization of your Mezzmo library with Kodi.  This capability allows you do define up to 4 additional totally customizable views of your Mezzmo library, in addition to the default entire video library.  Example uses here could be different library content for one Kodi client vs. another or running multiple profiles on a single Kodi device where each profile has different Mezzmo library content in its Kodi database, all being centrally managed.
+
+Here's how works.  First, in Mezzmo you create a [smart playlist](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) for each sync profile with a special name tag that the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) would tie to your Kodi profile and/or device.  There are a couple of specific items that need to be in the smart playlist, specifically be located at the video level in your Mezzmo library (Library\Video), have a tag in the name of ###1, ###2, ###3 or ###4, and be sorted by most recently added.  Everything else could leverage the full power of the Mezzmo [smart playlists](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists) to customize the smart playlist.  You can create up to 4 of these smart playlists with each being different, however you'd like.   
+
+The Mezzmo Kodi addon will not display these special playlists when you browse your Mezzmo library in GUI mode but they will be visible in the Mezzmo management console where you have full flexibility on changing their content.  
+
+In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1".  The Shared Folders part of the name is irrelevant and can be anything you want.  The ###1 is the important part.
+
+![proposal7](https://user-images.githubusercontent.com/63779136/190845421-82093270-5b1f-4ace-b726-9fd0b165bfb1.jpg)
+
+The second step is to select the associated tag in the Mezzmo Kodi addon native mode settings.  The Mezzmo selective sync tag setting has 5 options: All, ###1,  ###2, ###3 and ###4 which align to special tags in the smart playlists with the default setting being All.  If you want to change what is shared via the sync process you simply update the smart playlist criteria on Mezzmo which is either then picked up automatically by the hourly / daily sync process on each Kodi instance or you can force an immediate resync between Kodi and Mezzmo in the recently [added feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features/_edit#immediate-full-sync) Immediate Full Sync.  
+
+The Mezzmo Selective Sync Tag setting is only be visible if Kodi Native Mode Sync is enabled, which controls the overall Mezzmo - Kodi sync process. When using the Mezzmo selective sync capability the Mezzmo Kodi addon checks to ensure the selected playlist tag (i.e. ###1,  ###2, ###3 and ###4) is found.  If it is not, it defaults to All, synchronizing your entire Mezzmo library.  The [sync logs](https://user-images.githubusercontent.com/63779136/191346202-86b52845-cbc4-4a02-8b0e-1d220085432b.jpg) will indicate whether a full sync or a selective sync occurs.  
+      
+![proposal8](https://user-images.githubusercontent.com/63779136/190846049-008d3408-bf7c-49ac-b4d2-9d1469e77d9e.jpg)
 
 
 ### Limitations
