@@ -9,8 +9,20 @@ Mezzmo Windows is a powerful and flexible media server that lets you stream all 
 With Mezzmo and Kodi together, Mezzmo is a centralized UPnP server which maintains your media libraries in one location but provides a powerful set of tools for metadata scraping, full customization of what each client sees, custom playlists with advanced query tools, full sharing of play counters, bookmarks (resume pointers) and similar with a full set of GUI based tools for easily maintaining your libraries.  Unlike many other UPnP solutions Mezzmo has full metadata support with Kodi.  This is one of many features which sets it apart from the others.  Additional features include full subtitle support, preferred audio stream settings, trailers, web based access, support for live streaming, integrated radio station addons, H.265/HEVC 4K support and more.  These features are all part of Mezzmo.  For additional information, [click here](http://www.conceiva.com/products/mezzmo/features.asp).
 
 With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access), database and features.  The addon will automatically sync Kodi's database to Mezzmo in the background.  You no longer need to worry about messing with the Kodi database.  It's all taken care of for you.  If you need to build a new client or start over with an existing client, just install Kodi, then the Mezzmo addon and everything else is automatic.  Discovery of new media is automatic in Mezzmo with a full set of customization features for managing the metadata in your library.  
+<br> 
+***
 
+### What's New ?
 
+The Mezzmo Kodi addon has been maintains a continuous development stream regularly deploying fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have focused on continuing with tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.
+
+**Major New Features**
+
+[Mezzmo Selective Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) now allows you to define up to 5 different views of your Mezzmo library which can be individually synchronized across Kodi profiles or devices all with a simple centralized management approach.  I believe this is another unique features which sets the Mezzmo Kodi addon apart from other Kodi library sharing solutions. unique 
+
+[Immediate Full Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#immediate-full-sync) is a new feature which allows you to perform a full synchronization of your Kodi database to Mezzmo (whether selective or full) on-the-fly.  The process is very fast on most systems, even with large libraries.  You will see a [status bar](https://user-images.githubusercontent.com/63779136/188414836-4e12560d-49ca-461f-ba9f-aded0178d9d2.jpg) showing the progress with an option to opt out and let the process continue in the background. 
+
+***
 ### Mezzmo addon features
 
 - [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin) and [19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity
@@ -41,7 +53,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 - Automatic software updates
 - Automatic Kodi database rebuild / restore
 
-<br>
+***
 
 ### Why Mezzmo ?
 
@@ -55,7 +67,7 @@ Mezzmo will also grow with you as your needs increase.  Whether you want superio
 
 If you are ready to fully enjoy Kodi the easy way, then Mezzmo is probably the solution for you.
 
-<br>        
+***       
 
 ### Sample Mezzmo Kodi addon screenshots
 
@@ -67,6 +79,8 @@ If you are ready to fully enjoy Kodi the easy way, then Mezzmo is probably the s
 Click here to ([see more](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access)).
 
 ![native_kodi1](https://user-images.githubusercontent.com/63779136/168551275-aebf5064-d2d5-4f07-b5de-5c36f1076f16.jpg)
+
+***
 
 ### GUI Based Library Editor
 
