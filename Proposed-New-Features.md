@@ -1,4 +1,4 @@
-Last updated September 17, 2022
+Last updated September 21, 2022
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -99,6 +99,8 @@ The downside of this option is that while the progress bar is up you wouldn't be
 
 
 ### Kodi Selective Sync
+
+Updated September 21, 2022 - **New feature Added to v1.1.6.6 and v2.1.6.6**
 
 The Mezzmo Kodi addon, like a number of other synchronization solutions which sync Kodi data to an external source, is an all or nothing solution except for [parental controls](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#parental-controls). Even with parental controls it becomes an all or nothing per device so if you wanted to run multiple profiles in Kodi, each with a different view of your Mezzmo library in Kodi, that currently isn't supported by the addon or many other external sync solutions. 
 
