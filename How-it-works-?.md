@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated September 10, 2022
+Updated September 21, 2022
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -58,6 +58,8 @@ In addition to deciding what folders and playlists can be shared with any Mezzmo
 ### Mezzmo Background Sync
 
 Synchronizing Mezzmo library data to the Kodi video database is a key capability of the Mezzmo Kodi addon.  A complete set of sync options are available in the [Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) and [Native Mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) settings.  When you first install the Mezzmo Kodi addon it will automatically select your Mezzmo server as a sync server the first time you launch the GUI.  If you ever have a problem with No Sync Server selected error messages then go to the [Timers & Servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) settings and use the [Select Mezzmo Sync Server](https://user-images.githubusercontent.com/63779136/188417613-1fc85e52-9be0-4154-95d0-7191b59fbb0b.jpg) option.  
+
+Beginning with versions 1.1.6.6 and 2.1.6.6 of the Mezzmo Kodi Addon you also have the ability to sync all or portions of your Mezzmo library to Kodi with the [Mezzmo Selective Sync Tag](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-syn) option. Selective synchronization can be useful when you are running multiple profiles on a Kodi instance in native mode and want each profile to have a different view of your Mezzmo library or if you want different views across Kodi devices.  The Mezzmo Selective Sync Tag option is found in the [Native Mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) settings in the addon.  
 
 The synchronization process has three modes of operation:
 
