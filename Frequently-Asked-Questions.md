@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated August 31, 2022
+Last updated September 21, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -17,7 +17,7 @@ Last updated August 31, 2022
 **A.**  No.  You can mix and match Kodi 18 and 19 clients, as well as use non-Kodi clients and web clients.  All at the same time.
 
 **Q.** What about Kodi v20 (Nexus) ? <br>
-**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus Alpha 2 build. Additional testing of the addon with Kodi 20 will continue as development on Kodi 20 progresses further.
+**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus Alpha 3 build. Additional testing of the addon with Kodi 20 will continue as development on Kodi 20 progresses further.
 
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
@@ -69,6 +69,9 @@ Last updated August 31, 2022
 
 **Q.** With other solutions if my client blows up or is rebuilt I could lose my Kodi database.  Is that the same with the Mezzmo Kodi addon ? <br>
 **A.** No.  The most you could lose, if you rebuild a Kodi client and don't have a backup which can be restored, are the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) data and your Mezzmo Kodi addon settings.  Logs & Statistics  stored locally in a separate database on each Kodi client but have no effect on your Kodi database and library viewing which are controlled by the Mezzmo server.  New Logs & Statistics will begin being created as soon as the Mezzmo Kodi addon is restarted on the rebuilt Kodi client.
+
+**Q.**  Does the Mezzmo Kodi addon work with Kodi profiles ? <br>
+**A.**  Yes, Kodi profiles are fully supported and beginning with versions 1.1.6.6 / 2.1.6.6 you can [selectively synchronize](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) what portions of your Mezzmo library is synchronized to each profile.   
 
 **Q.** Will my Kodi backup software backup the Mezzmo Kodi addon Logs & Statistics data ? <br>
 **A.** Maybe.  Kodi doesn't have a standard backup solution.  As long as the backup solution you are using backs up the Databases folder in Kodi then the Mezzmo Kodi addon Logs & statistics data will be backed up.  Backups have been successfully tested with LibreElec and OSMC.
@@ -195,6 +198,9 @@ Last updated August 31, 2022
 
 **Q.**  How do I add content to my Mezzmo library and the Mezzmo Kodi addon ? <br>
 **A.**  With a Mezzmo and Mezzmo Kodi addon solution you only need to add content to your Mezzmo library.  The Mezzmo Kodi addon will see content from Mezzmo and display it using Kodi.  it will also pickup any new Mezzmo content during the hourly sync process and update Kodi automatically in the background.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) for how to import content into Mezzmo.
+
+**Q.**  Does the Mezzmo Kodi addon sync all or part of my Mezzmo library to Kodi ?<br>
+**A.**  Beginning with versions 1.1.6.6 and 2.1.6.6 of the Mezzmo Kodi Addon you also have the ability to sync all or portions of your Mezzmo library to Kodi with the [Mezzmo Selective Sync Tag](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-syn) option. Selective synchronization can be useful when you are running multiple profiles on a Kodi instance in native mode and want each profile to have a different view of your Mezzmo library or if you want different views across Kodi devices.  The Mezzmo Selective Sync Tag option is found in the [Native Mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) settings in the addon.  
 
 **Q.**  Can Mezzmo automatically scan for new and changed content in my library vs. doing it manually ?  <br>
 **A.**  Absolutely yes.  Mezzmo allows you to set a timer in a library folder by folder basis.  You can set your PVR folders to a couple of minutes, popular movie folders to a few hours and other folders never.  You have total control.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#automatic-discovery) for more information. 
