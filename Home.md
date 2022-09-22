@@ -14,11 +14,11 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-The Mezzmo Kodi addon has been maintains a continuous development stream regularly deploying fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have focused on continuing with tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.
+The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.
 
 **Major New Features**
 
-[Mezzmo Selective Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) now allows you to define up to 5 different views of your Mezzmo library which can be individually synchronized across Kodi profiles or devices all with a simple centralized management approach.  I believe this is another unique features which sets the Mezzmo Kodi addon apart from other Kodi library sharing solutions. unique 
+[Mezzmo Selective Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) now allows you to define up to 5 different views of your Mezzmo library which can be individually synchronized across Kodi profiles or devices all with a simple centralized management approach.  I believe this is another unique features which sets the Mezzmo Kodi addon apart from other Kodi library sharing solutions. 
 
 [Immediate Full Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#immediate-full-sync) is a new feature which allows you to perform a full synchronization of your Kodi database to Mezzmo (whether selective or full) on-the-fly.  The process is very fast on most systems, even with large libraries.  You will see a [status bar](https://user-images.githubusercontent.com/63779136/188414836-4e12560d-49ca-461f-ba9f-aded0178d9d2.jpg) showing the progress with an option to opt out and let the process continue in the background. 
 
