@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated September 20, 2022
+Last updated September 23, 2022
 
 ### Timers & Servers
 
@@ -60,13 +60,14 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-![addon_settings9](https://user-images.githubusercontent.com/63779136/169712220-7ffeb3d3-b7f7-400d-ba48-9afc21b8c8aa.jpg)
-<br>
+![addon_settings15](https://user-images.githubusercontent.com/63779136/192089499-2f5941a7-8e9b-43a5-a912-c57d009aedb9.jpg)
+
 
 **Only Show Mezzmo Servers** - The Mezzmo addon works with many other uPNP servers.  Disabling this will display all uPNP servers found.  Default is enabled. <br>
 **Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
 **Automatic Slideshow Viewer** - Enable slideshow viewer when browsing pictures.  When enabled [a prompt](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) will be displayed asking if the pictures should be shown using a slideshow viewer.  Default is enabled. <br>
 **Multiple Trailer Count** - Sets the number of trailers to display when accessed via the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers).  0 is disabled, 10 is default and 20 is maximum. <br>
+**Prefer Local Trailers** - When enabled will only sync local trailers to Kodi when found otherwise You Tube trailers will sync.  Default is enabled. See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) for more information. <br>
 **View settings** - You can set your view preferences by skin (Estuary, Confluence, Aeon Nox 5).  If you don't see your skin use Confluence, which is also the default mapping.  The Mezzmo Kodi addon will detect the various media types and present them with the view mapping selected for each type.  If a playlist has mixed media types then the view will be based upon the last item in the list. <br> <br>
 
 
