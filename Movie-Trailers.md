@@ -1,4 +1,4 @@
-Last updated August 28, 2022
+Last updated September 23, 2022
 
 Mezzmo locates movie trailers as part of its metadata scraping process.  The Mezzmo Kodi addon provides single trailers to the Kodi video information screen for playback.  In addition the Mezzmo Kodi addon adds support for displaying and playing up to 20 trailers per movie.  These additional trailers are gathered as part of the Mezzmo Kodi addon sync process.  Support for multiple trailers is enabled via the Mezzmo [Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) options.  There are 3 options, 0, 10 and 20.  0 is disabled and the default is 10.  If the setting is 0 single movie trailers will still be available via the video information view.  Note that no other You Tube addons or similar are required for Mezzmo movie trailers.  This continues with the theme of no other dependencies.
 
@@ -35,6 +35,14 @@ To add your own trailers, simply download the trailers and save them where you'd
 ![trailers3](https://user-images.githubusercontent.com/63779136/187081573-c66b2b60-d26c-4eca-8d4c-ca048a45a91b.jpg)
 
 It is recommended to [lock your metadata](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#metadata-locking) on movies where you have added local trailers.  This will avoid the potential of accidentally having Mezzmo rescrape the metadata and overwrite your trailers.
+
+### Prefer Local Trailers
+
+If you decide to run local trailers and want to have You Tube trailers for the Mezzmo web interface you end up with a mix of You Tube URLs and local trailer files or URLs in the Mezzmo properties.  Normally these would also get replicated to Kodi and you run the risk of playing You Tube trailers vs. higher quality local trailers, depending on which trailer you select.  The Prefer Local Trailers feature solves that issue by detecting whether a movie has both local and You Tube trailers.  If it detects both and the Prefer Local Trailers [setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings/_edit#view) is enabled (Default setting is enabled) the Mezzmo Kodi addon will only synchronize the local trailers to Kodi.  If it detects You Tube trailers for a movie but there are no local trailers found then the You Tube trailers will be synchronized to Kodi.  If the Prefer Local Trailers setting is disabled then all trailers are synchronized to Kodi.  You can always export the Trailers table from your Kodi instance to see what trailers are in your Kodi database. 
+
+
+
+
 
 <br>
 <br>
