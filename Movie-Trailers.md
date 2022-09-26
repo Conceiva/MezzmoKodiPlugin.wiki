@@ -31,8 +31,7 @@ Note that population of the trailer database is part of the background sync proc
 Adding movie trailers is automatic with Mezzmo.  It will add the You Tube URLs to the media properties when a new movie is discovered.  Mezzmo attempts to get a 720P format for the trailer which is a balance of speed and quality.  Mezzmo also provides the ability for you to host your own trailers.  You night want a higher quality trailer or have a favorite you like.  You can also order them how you'd like and the Mezzmo Kodi addon will Kodi will provide the option of playing multiple trailers, if you have the [Movie Trailer Count](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) option enabled in the settings.  This is something Kodi cannot do natively and typically requires another trailer addon.  
 
 To add your own trailers, simply download the trailers and save them where you'd like.  They can local files or URLs, if you run a web server.  In this example I have added 3 local trailers and left the You Tube trailers for the Mezzmo [web interface](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views), which will play them.  Note that the Mezzmo web interface cannot play and will not display local trailers from local files but will display and play local trailers if they are URLs hosted on a local web server. 
-
-**Important Note -** When using local trailers not all characters can be used for file names due to encoding used between Mezzmo and Kodi.  Please use only the following characters to avoid potential playback issues: A–Z , a–z , 0–9 , + , / , _ and =    
+  
 
 ![trailers3](https://user-images.githubusercontent.com/63779136/187081573-c66b2b60-d26c-4eca-8d4c-ca048a45a91b.jpg)
 
