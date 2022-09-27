@@ -22,6 +22,8 @@ The Mezzmo Kodi addon maintains a continuous development stream regularly deploy
 
 [Immediate Full Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#immediate-full-sync) is a new feature which allows you to perform a full synchronization of your Kodi database to Mezzmo (whether selective or full) on-the-fly.  The process is very fast on most systems, even with large libraries.  You will see a [status bar](https://user-images.githubusercontent.com/63779136/188414836-4e12560d-49ca-461f-ba9f-aded0178d9d2.jpg) showing the progress with an option to opt out and let the process continue in the background. 
 
+[Prefer Local Trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) is a new feature which allows only syncing local trailers to the Kodi DB when found or otherwise it will sync You Tube trailers if no local trailers are found.  This allows You Tube trailers for the Mezzmo web interface and local trailers for all other clients with Kodi getting the higher quality local trailers.
+
 ***
 ### Mezzmo addon features
 
