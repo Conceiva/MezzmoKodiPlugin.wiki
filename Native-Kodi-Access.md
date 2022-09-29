@@ -38,7 +38,7 @@ Here's how it works.  First, in Mezzmo, you create a [smart playlist](https://gi
 
 The Mezzmo Kodi addon will not display these special playlists when you browse your Mezzmo library in GUI mode but they will be visible in the Mezzmo management console where you have full flexibility on changing their content.  
 
-In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1".  The Shared Folders part of the name is irrelevant and can be anything you want.  The ###1 is the important part.
+In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1".  The Shared Folders part of the name is irrelevant and can be anything you want.  The ###1 is the important part.  I chose to share a couple of library folders with the Smart Playlist criteria.
 
 ![proposal7](https://user-images.githubusercontent.com/63779136/190845421-82093270-5b1f-4ace-b726-9fd0b165bfb1.jpg)
 
