@@ -25,7 +25,7 @@ You can right click on your video items to see an additional set of Mezzmo funct
 **Mezzmo Clear Bookmark** - clears resume / bookmark position.  <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 **Mezzmo Search** - Launches the Mezzmo [search feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Searching-Your-Library) which allows searching of your Mezzmo content. <br>
-**Mezzmo Addon GUI** - Launches the Mezzmo addon GUI for browsing your Mezzmo library how if is presented by Mezzmo and the rich Mezzmo features. <br>
+**Mezzmo Addon GUI** - Launches the Mezzmo addon GUI for browsing your Mezzmo library how it is presented by Mezzmo and the rich Mezzmo features. <br>
 
 
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (handled by Mezzmo Clear Bookmark). 
