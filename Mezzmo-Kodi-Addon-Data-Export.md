@@ -2,7 +2,7 @@
 
 The Mezzmo Kodi Addon maintains a database on Kodi for [Performance Logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics).  These are available via the addon GUI accessible from the [Context Menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions) from any playlist or folder.  In addition the addon is syncing data between Mezzmo and the Kodi video database.  
 
-The Mezzmo Kodi Addon provides the ability to export data from both its database and the Kodi Video database in a CSV format.  The export facility is accessible in the addon [settings Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) tab.
+The Mezzmo Kodi Addon provides the ability to export data from both its addon database and the Kodi Video / Music databases in a CSV format.  The export facility is accessible in the addon [settings Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) tab.
 
 ![export1](https://user-images.githubusercontent.com/63779136/164063219-c4350eb6-d053-4afe-bd59-53db9309d615.jpg)
 
