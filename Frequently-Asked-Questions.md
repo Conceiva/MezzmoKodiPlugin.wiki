@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated September 21, 2022
+Last updated October 25, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -72,6 +72,9 @@ Last updated September 21, 2022
 
 **Q.** With other solutions if my client blows up or is rebuilt I could lose my Kodi database.  Is that the same with the Mezzmo Kodi addon ? <br>
 **A.** No.  The most you could lose, if you rebuild a Kodi client and don't have a backup which can be restored, are the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) data and your Mezzmo Kodi addon settings.  Logs & Statistics  stored locally in a separate database on each Kodi client but have no effect on your Kodi database and library viewing which are controlled by the Mezzmo server.  New Logs & Statistics will begin being created as soon as the Mezzmo Kodi addon is restarted on the rebuilt Kodi client.
+
+**Q.**  How do I upgrade Kodi with the Mezzmo Kodi addon ? <br>
+**A.**  With normal Kodi installations maintaining your library across upgrades can sometimes be very difficult and complicated (i.e. Kodi 18 to 19), including database exports, imports, piles of NFO files and more.  With the Mezzmo Kodi addon you simply need to have the proper version of the addon for the version of Kodi you are running.  Everything else is automatic and taken care of by the addon, including syncing your library, maintaining artwork, retaining watched statuses and bookmarks.  This is a much simpler approach to managing Kodi.  Worst case scenario is that you might have to reset your Mezzmo Kodi addon settings, if they got deleted during the upgrade.  Typically they don't unless you completely blow away Kodi and all its settings.   
 
 **Q.**  Does the Mezzmo Kodi addon work with Kodi profiles ? <br>
 **A.**  Yes, Kodi profiles are fully supported and beginning with versions 1.1.6.6 / 2.1.6.6 you can [selectively synchronize](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) what portions of your Mezzmo library is synchronized to each profile.   
