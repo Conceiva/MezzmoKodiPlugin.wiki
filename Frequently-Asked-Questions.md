@@ -22,6 +22,9 @@ Last updated October 25, 2022
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
 
+**Q.**  How do I upgrade Kodi with the Mezzmo Kodi addon ? <br>
+**A.**  With normal Kodi installations maintaining your Kodi library across upgrades can sometimes be very difficult and complicated (i.e. Kodi 18 to 19) including database exports, imports, piles of NFO files and more.  With the Mezzmo Kodi addon you simply need to have the proper version of the addon for the version of Kodi you are running.  Everything else is automatic and taken care of by the addon, including syncing your library, maintaining artwork, retaining watched statuses and bookmarks.  This is a much simpler approach to managing Kodi.  Worst case scenario is that you might have to reset your Mezzmo Kodi addon settings, if they got deleted during the upgrade.  Typically they don't unless you completely blow away Kodi and all its settings.   
+
 **Q.** Does the Mezzmo Kodi addon require Internet connectivity ? <br>
 **A.** No.  You can play media from Mezzmo with the Mezzmo Kodi addon without any Internet connectivity.  Although, it isn't required it is desired mainly for Mezzmo Kodi addon automatic updates (although these can done locally) and for playing trailers on the Internet.  Mezzmo needs Internet for metadata scraping and movie trailers but nothing else.  Artwork and such is served from the Mezzmo server and cached by Kodi. Artwork cache expiration with the Mezzmo Kodi addon can be immediate or every 30 minutes, depending upon the addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).
 
@@ -72,9 +75,6 @@ Last updated October 25, 2022
 
 **Q.** With other solutions if my client blows up or is rebuilt I could lose my Kodi database.  Is that the same with the Mezzmo Kodi addon ? <br>
 **A.** No.  The most you could lose, if you rebuild a Kodi client and don't have a backup which can be restored, are the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) data and your Mezzmo Kodi addon settings.  Logs & Statistics  stored locally in a separate database on each Kodi client but have no effect on your Kodi database and library viewing which are controlled by the Mezzmo server.  New Logs & Statistics will begin being created as soon as the Mezzmo Kodi addon is restarted on the rebuilt Kodi client.
-
-**Q.**  How do I upgrade Kodi with the Mezzmo Kodi addon ? <br>
-**A.**  With normal Kodi installations maintaining your library across upgrades can sometimes be very difficult and complicated (i.e. Kodi 18 to 19), including database exports, imports, piles of NFO files and more.  With the Mezzmo Kodi addon you simply need to have the proper version of the addon for the version of Kodi you are running.  Everything else is automatic and taken care of by the addon, including syncing your library, maintaining artwork, retaining watched statuses and bookmarks.  This is a much simpler approach to managing Kodi.  Worst case scenario is that you might have to reset your Mezzmo Kodi addon settings, if they got deleted during the upgrade.  Typically they don't unless you completely blow away Kodi and all its settings.   
 
 **Q.**  Does the Mezzmo Kodi addon work with Kodi profiles ? <br>
 **A.**  Yes, Kodi profiles are fully supported and beginning with versions 1.1.6.6 / 2.1.6.6 you can [selectively synchronize](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) what portions of your Mezzmo library is synchronized to each profile.   
