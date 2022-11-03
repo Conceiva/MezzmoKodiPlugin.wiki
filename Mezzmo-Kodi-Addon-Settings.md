@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated September 23, 2022
+Last updated November 3, 2022
 
 ### Timers & Servers
 
@@ -42,7 +42,7 @@ Last updated September 23, 2022
 
 The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of your Kodi native mode experience.
 
-![addon_settings13](https://user-images.githubusercontent.com/63779136/190846049-008d3408-bf7c-49ac-b4d2-9d1469e77d9e.jpg)
+![addon_settings16](https://user-images.githubusercontent.com/63779136/199855767-651b97dd-aa78-4600-ae9a-bc3a3c6a5161.jpg)
 
 
 **Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata, movie sets and similar in native mode operation.  Default is disabled.  With Mezzmo Kodi addon version 2.1.6.4 and higher along with Kodi 20 (Nexus) or higher this setting also enables the Mezzmo [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) in native mode.  With Kodi 19 and lower the context menu is always enabled. (See note 1) <br>
@@ -50,11 +50,13 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 **Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.  (See note 1)  <br>
 **Native Mode TV Show Actors** - Enables listing of all TV Show actors in native skin mode.   Default is disabled. (See note 1) <br>
 **Sync Kodi Tags From Mezzmo** - Enable for native Kodi mode to sync Mezzmo keywords to Kodi tags.  Default is disabled. (See note 1 and note 2) <br>
+**Kodi Music Video Sync** - Enable to sync Mezzmo category music video as Kodi music videos otherwise they will sync as movies.  Default is disabled.  (See note 3)  <br>
 **Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.   <br>
 
 **Note 1** - When enabling these settings a full sync cycle is needed for the Kodi database to update for additional native mode capabilities. <br>
-**Note 2** - When synchronizing TV show Keywords to Kodi Tags all episodes in Mezzmo must have the keyword which is mapped to the tag.  This is due to Mezzmo not having an exact equivalent to a TV Show in Kodi.  You can use the [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) feature to bulk update the keyword all episodes in a TV series.
-<BR>
+**Note 2** - When synchronizing TV show Keywords to Kodi Tags all episodes in Mezzmo must have the keyword which is mapped to the tag.  This is due to Mezzmo not having an exact equivalent to a TV Show in Kodi.  You can use the [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) feature to bulk update the keyword all episodes in a TV series. <br>
+**Note 3** - Not all Kodi skins support native music videos.  Keep option disabled for those skins <br>
+
 <br>
 ### View
 
