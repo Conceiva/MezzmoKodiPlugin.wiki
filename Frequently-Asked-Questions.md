@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated October 25, 2022
+Last updated November 4, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -263,7 +263,7 @@ A.  Yes.  Kodi library nodes are fully supported with a minor exception of paths
 **A.**  Yes.  Beginning with versions 1.1.5.7 and 2.1.5.7 of the Mezzmo Kodi addon you can enable [a setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) that will sync [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#playlists-and-keywords) to Kodi Tags giving you an easy and centralized way of managing Kodi Tags across all clients.  The primary use here is with Kodi Native Mode.  Keywords with [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) are an easy way to manage content in the Mezzmo GUI mode of operation.
 
 **Q.**  How does Mezzmo Kodi addon handle music videos ?  <br>
-**A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  The Mezzmo Kodi addon currently focuses on movies and TV episodes mapping them to the Kodi equivalaent categories.  Everything else, including music videos, home movies and more are mapped to the movie category.  If there is enough interest, support for the Kodi music video category can be added to the Mezzmo Kodi addon.
+**A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  Beginning with Mezzmo Kodi addon versions 2.1.6.9 and 1.1.6.9 a [native mode setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) was added to allow selecting how music videos are treated, either as movies or [music videos](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-music-video-view).  Note that some Kodi skins do not support music videos and a resync of the Kodi database from Mezzmo is required after changing the music video setting.  The default is to treat music videos as movies.    
 
 **Q.**  Can I stop the Mezzmo Kodi addon from syncing my home movies or similar content to Kodi ?  <br>
 **A.**  Yes.  The Mezzmo Kodi addon will not sync any video that has nosync in the category.  Mezzmo offers two easy ways to mark your videos for nosync.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#no-sync) for more details. 
