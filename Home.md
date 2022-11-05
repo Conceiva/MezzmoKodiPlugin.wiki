@@ -14,11 +14,13 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated September 27, 2022 
+Updated November 5, 2022 
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.
 
 **Major New Features**
+
+[Native Kodi Music Videos](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-music-video-view) are now supported.  A Mezzmo Kodi [Addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) now allows selecting whether Mezzmo music videos are synchronized with Kodi as movies or music videos.  The default is movies and not all Kodi skins may support music videos but now you can choose how you would like music videos to be handled.
 
 [Mezzmo Selective Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) now allows you to define up to 5 different views of your Mezzmo library which can be individually synchronized across Kodi profiles or devices all with a simple centralized management approach.  I believe this is another unique features which sets the Mezzmo Kodi addon apart from other Kodi library sharing solutions. 
 
