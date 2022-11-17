@@ -83,7 +83,7 @@ Full Sync completion notification
 
 ### Managing Upgrades
 
-Managing Kodi upgrades for traditional Kodi usage has often been somewhat complicated requiring NFO file exports, backing up /restoring data and more.  This is especially true going from Kodi 18 to 19, where many addons broke and many folks did a full rebuild of Kodi.  With the Mezzmo Kodi addon, the upgrade process is seamless and easy to do, regardless of which version of Kodi you are starting with or going to.  Whether you are rebuilding your Kodi client to the new version of upgrading in place, the Mezzmo Kodi addon process is simply have the proper version of client installed.  Afterwards the Mezzmo Kodi addon takes care of the rest automatically via the background sync processing described above..  
+Managing Kodi upgrades for traditional Kodi usage has sometimes been somewhat complicated  requiring NFO file exports, backing up / restoring data and much more.  This is especially true going from Kodi 18 to 19, where many addons broke and many folks did a full rebuild of Kodi.  With the Mezzmo Kodi addon, the Kodi upgrade process is seamless and easy to do, regardless of which version of Kodi you are starting with or going to.  Whether you are rebuilding your Kodi client to the new version or upgrading in place, the Mezzmo Kodi addon process is simply to have the proper version of client installed.  Afterwards the Mezzmo Kodi addon takes care of the rest automatically via the background sync processing described above.  
 
 There are two versions of the Mezzmo Kodi client:
 
@@ -93,7 +93,7 @@ There are two versions of the Mezzmo Kodi client:
 
 Once the proper version of client is installed, it automatically takes care of synchronizing the Kodi database with Mezzmo and performs automatic upgrades of the Mezzmo Kodi addon, as long as automatic updates are enabled. If you do rebuild your Kodi client you will ant to check the [Mezzmo Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings), especially if you've made change to support [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access).  If you do an upgrade in place, from say Kodi 18 to 19, just install the new version of the Mezzmo Kodi addon and your settings should be maintained.  
 
-You also have the flexibility of mixing and matching your versions of Kodi with Mezzmo.  If you are doing a staged upgrade you can run clients with Kodi 18, 19 and 20 all at the same time as you upgrade each client individually.  Try this level of simplicity with another solution.  
+You also have the flexibility of mixing and matching your versions of Kodi with Mezzmo.  If you are doing a staged upgrade you can run clients with Kodi 18, 19 and 20 all at the same time as you upgrade each client individually.  I challenge you to find this level of simplicity with another solution.  
 
 
 ### DLNA Features
