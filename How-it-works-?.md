@@ -80,6 +80,7 @@ Full Sync completion notification
     
 ![sync2-1](https://user-images.githubusercontent.com/63779136/188415185-b1f3442a-b650-41ef-be50-a19a6de39649.jpg)
 
+<br>
 
 ### Managing Upgrades
 
@@ -94,6 +95,10 @@ There are two versions of the Mezzmo Kodi client:
 Once the proper version of client is installed, it automatically takes care of synchronizing the Kodi database with Mezzmo and performs automatic upgrades of the Mezzmo Kodi addon, as long as automatic updates are enabled. If you do rebuild your Kodi client you will ant to check the [Mezzmo Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings), especially if you've made change to support [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access).  If you do an upgrade in place, from say Kodi 18 to 19, just install the new version of the Mezzmo Kodi addon and your settings should be maintained.  
 
 You also have the flexibility of mixing and matching your versions of Kodi with Mezzmo.  If you are doing a staged upgrade you can run clients with Kodi 18, 19 and 20 all at the same time as you upgrade each client individually.  I challenge you to find this level of simplicity with another solution.  
+
+**Notes** <br>
+The Kodi music database is currently not supported by the Mezzmo Kodi addon so traditional approaches are needed to handle Kodi upgrades and rebuilds.  If there is enough interest synchronization of the Kodi music database can be added to the Mezzmo Kodi addon <br>
+The Mezzmo Kodi addon [performance stats and logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) are not synchronized with Mezzmo and can be lost with a full Kodi client rebuild.  They will be rebuilt over time but if you want to keep the old logs and statistics then  copying the \userdata\Database\Mezzmo10.db file from the old Kodi instance to the new one is required.
 
 
 ### DLNA Features
