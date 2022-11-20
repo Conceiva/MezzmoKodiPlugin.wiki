@@ -61,7 +61,7 @@ The second way, to automate marking content as nosync you can add a file called 
 ![nosync2](https://user-images.githubusercontent.com/63779136/175783407-749d57df-ce58-489f-a43a-6d2cd9d8f6be.jpg)
 
 
-You can see the count of nosync videos in the [sync statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics#mezzmo-kodi-addon-logs--statistics).  If you want a complete list of all items mark for nosync use the [CSV export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export#csv-data-export) function in the addon and select ADDON DB - No Sync Videos.   
+You can see the count of nosync videos in the [sync statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics#mezzmo-kodi-addon-logs--statistics).  If you want a complete list of all items marked for nosync use the [CSV export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export#csv-data-export) function in the addon and select ADDON DB - No Sync Videos.   
 
 
 ### UserPoster
