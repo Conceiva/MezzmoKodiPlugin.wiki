@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated November 17, 2022
+Last updated November 28, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -203,7 +203,7 @@ Last updated November 17, 2022
 ### Library Management
 
 **Q.**  How do I add content to my Mezzmo library and the Mezzmo Kodi addon ? <br>
-**A.**  With a Mezzmo and Mezzmo Kodi addon solution you only need to add content to your Mezzmo library.  The Mezzmo Kodi addon will see content from Mezzmo and display it using Kodi.  it will also pickup any new Mezzmo content during the hourly sync process and update Kodi automatically in the background.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) for how to import content into Mezzmo.
+**A.**  With a Mezzmo and Mezzmo Kodi addon solution you only need to add content to your Mezzmo library.  The Mezzmo Kodi addon will see content from Mezzmo and display it using Kodi.  it will also pickup any new Mezzmo content during the hourly [sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) and update Kodi automatically in the background.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) for how to import content into Mezzmo.
 
 **Q.**  Does the Mezzmo Kodi addon sync all or part of my Mezzmo library to Kodi ?<br>
 **A.**  Beginning with versions 1.1.6.6 and 2.1.6.6 of the Mezzmo Kodi Addon you also have the ability to sync all or portions of your Mezzmo library to Kodi with the [Mezzmo Selective Sync Tag](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-syn) option. Selective synchronization can be useful when you are running multiple profiles on a Kodi instance in native mode and want each profile to have a different view of your Mezzmo library or if you want different views across Kodi devices.  The Mezzmo Selective Sync Tag option is found in the [Native Mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) settings in the addon.  
@@ -273,6 +273,13 @@ A.  Yes.  Kodi library nodes are fully supported with a minor exception of paths
 
 **Q.**  With other solutions it becomes very difficult to add storage space to existing paths / folders, often requiring rescraping of my library.  Can Mezzmo help with this ?  <br>
 **A.**  Yes, absolutely.  Mezzmo has a logical folder concept which allows you to easily leverage multiple underlying storage mechanisms into a single logical folder.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) for more information.  Mezzmo also has a [maintenance tool ](http://www.mezzmo.com/wiki/doku.php?id=maintenance_tools#maintenance_tools) rename utility to allow you to move content between folders with different names and avoid the need to rescrape your metadata.  
+
+**Q.**  How do I manage path table entries in Kodi when I am using Mezzmo and the Mezzmo Kodi addon ? <br>
+**A.**  The short answer is, you don't.  The Mezzmo Kodi addon takes care of all Kodi database entries including path tables.  You no longer need to worry about them.  Your media library is all hosted by Mezzmo and Mezzmo handles access your paths and library folders.
+
+**Q.**  What if I want to travel and have some local Kodi content that I want to take with me to play ? <br>
+**A.**  There are two options for handling this.  The first is to scan your local travel content into your Kodi library like you normally do under your existing Kodi profile.  This isn't the recommended approach since you might get unwanted results if you end up selecting the local content instead of your Mezzmo content when you are at home.  The second suggested approach is to create a new Kodi profile, scan your local content into it and disable the Mezzmo background sync process for this profile in the [Mezzmo Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control). Specifically change the Mezzmo Background Sync option to off.  I'd also suggest disabled Kodi DB actor information copy and Kodi Db change detection, just to be safe.      
+
 
 
 <br> <br> <br>
