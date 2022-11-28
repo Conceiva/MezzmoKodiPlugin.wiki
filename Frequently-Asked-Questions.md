@@ -17,7 +17,7 @@ Last updated November 28, 2022
 **A.**  No.  You can mix and match Kodi 18 and 19 clients, as well as use non-Kodi clients and web clients.  All at the same time.
 
 **Q.** What about Kodi v20 (Nexus) ? <br>
-**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus Alpha 3 build. Additional testing of the addon with Kodi 20 will continue as development on Kodi 20 progresses further.
+**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus Beta 1 build. Additional testing of the addon with Kodi 20 will continue as development on Kodi 20 progresses further.
 
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
