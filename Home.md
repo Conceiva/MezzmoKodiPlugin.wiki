@@ -32,7 +32,7 @@ The Mezzmo Kodi addon maintains a continuous development stream regularly deploy
 ### Mezzmo addon features
 
 - [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin) and [19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity and seamless upgrades
-- **Kodi version 20 Nexus Alpha 3 tested and supported**
+- **Kodi version 20 Nexus Beta 1 tested and supported**
 - Kodi clients **do not** need to be on the same version.  You can mix versions 18,19 and 20.  
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) between other devices through the Mezzmo server
