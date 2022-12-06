@@ -161,7 +161,7 @@ This logical group makes it easier if I want to make a change to a subset of my 
 
 <br>
 
-### Adding capacity
+### Adding Capacity
 
 Mezzmo supports a broad set of underlying storage methods including internal drives, external drives and Windows shares from other systems. A [Mezzmo folder](http://www.mezzmo.com/wiki/doku.php?id=folder_properties) can be used to combine multiple multiple storage locations into a single Mezzmo folder for your library.  This can be an easy way to add capacity without replacing hard drives.  For example, if you have videos on multiple NAS systems and you begin to run our of storage on one.  You can easily add the second NAS system to your Mezzmo folder.  You can add as many as you want and they can be a mix of storage types (i.e. internal and external, internal and NAS etc..).  For more details on merging folders [see here](http://www.mezzmo.com/wiki/doku.php?id=merging_folders).  Adding a new logical folder for more capacity is exactly the same. Just create the new media folder on your underlying storage and then add it to an existing Mezzmo folder.  
 
