@@ -129,8 +129,12 @@ This will bring up the target selection list so you can choose where to send the
 
 In addition to the web Interface the DLNA Play-To functionality is available via the [Mezzmo Android](http://www.conceiva.com/products/mezzmo/mezzmo_android.asp) application and the [Mezzmo Management GUI](http://www.conceiva.com/products/mezzmo/images/mezzmo_windows_screenshot_music.png) with additional controls for the volume, FF/RW etc... 
 
-
+<br>
  
+
+## Managing Storage
+
+If you are like me your storage needs have grown over time as your media library has increased.  Mezzmo offers a number of key features to simplify this process without resorting to things like rebuilding your entire library and such. 
 
 
 
