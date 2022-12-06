@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated November 17, 2022
+Updated December 6, 2022
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -97,8 +97,8 @@ Once the proper version of client is installed, it automatically takes care of s
 You also have the flexibility of mixing and matching your versions of Kodi with Mezzmo.  If you are doing a staged upgrade you can run clients with Kodi 18, 19 and 20 all at the same time as you upgrade each client individually.  I challenge you to find this level of simplicity with another solution.  
 
 **Notes** <br>
-The Kodi music database is currently not supported by the Mezzmo Kodi addon so traditional approaches are needed to handle Kodi upgrades and rebuilds.  If there is enough interest, synchronization of the Kodi music database can be added to the Mezzmo Kodi addon <br>
-The Mezzmo Kodi addon [performance stats and logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) are not synchronized with Mezzmo and can be lost with a full Kodi client rebuild.  They will be rebuilt over time but if you want to keep the old logs and statistics then  copying the \userdata\Database\Mezzmo10.db file from the old Kodi instance to the new one is required.
+* The Kodi music database is currently not supported by the Mezzmo Kodi addon so traditional approaches are needed to handle Kodi upgrades and rebuilds.  If there is enough interest, synchronization of the Kodi music database can be added to the Mezzmo Kodi addon <br>
+* The Mezzmo Kodi addon [performance stats and logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) are not synchronized with Mezzmo and can be lost with a full Kodi client rebuild.  They will be rebuilt over time but if you want to keep the old logs and statistics then  copying the \userdata\Database\Mezzmo10.db file from the old Kodi instance to the new one is required.
 
 
 ### DLNA Features
