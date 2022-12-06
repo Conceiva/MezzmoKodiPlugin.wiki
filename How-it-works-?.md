@@ -134,7 +134,58 @@ In addition to the web Interface the DLNA Play-To functionality is available via
 
 ## Managing Storage
 
-If you are like me your storage needs have grown over time as your media library has increased.  Mezzmo offers a number of key features to simplify this process without resorting to things like rebuilding your entire library and such. 
+If you are like me your storage needs have grown over time as your media library has increased.  Mezzmo offers a number of key features and tools to simplify this process without resorting to things like rebuilding your entire library and such. Before discussing the features and tools, I have some suggestions on how to organize your media.  Setting up a flexible structure will make managing your library much easier in the future.  
+
+My recommended structure is to separate media types and don't place media folders at the root level of your storage.  Here's an example of the format I use: 
+
+**Audio**
+
+e:\audio library\audio books <br>
+e:\audio library\christmas <br>
+e:\audio library\country <br>
+e:\audio library\jazz <br>
+etc....
+
+**Video**
+
+e:\video library\action <br>
+e:\video library\comedy <br>
+f:\video library2\mystery <br>
+f:\video library2\science fiction <br>
+g:\video library3\television <br>
+etc ....
+
+I also suggest placing your Mezzmo database separate from your media libraries, even if in a different folder on the same physical hard drive.  Mezzmo does this by default.  I don't suggest changing this but Mezzmo does offer [a tool](http://www.mezzmo.com/wiki/doku.php?id=change_mezzmo_database_location) if you need to move your Mezzmo database but I don't generally recommend it.  I have a very large library of 18,000 videos and 10,00 music files and my Mezzmo database is 15GB in size, including all artwork.  My suggestion is when you setup Mezzmo just allocation enough space for your Mezzmo database and artwork.  Then don't touch it.  It is your media files which will grow quite a bit.   
+
+This logical group makes it easier if I want to make a change to a subset of my library including things like adding more storage, changing the path etc.  The folders become important when you leverage the Mezzmo Kodi addon in GUI mode because you'll be browsing the logical folder structure you built, as well as the various smart, active and similar playlists you create.  In native mode it is less important because your Mezzmo library is synchronized to your Kodi library.  You also no longer need to manage sources, path tables and similar on your Kodi clients.  You manage your library under Mezzmo and the Mezzmo Kodi addon handles updating your clients. 
+
+<br>
+
+### Adding capacity
+
+Mezzmo supports a broad set of underlying storage methods including internal drives, external drives and Windows shares from other systems. A [Mezzmo folder](http://www.mezzmo.com/wiki/doku.php?id=folder_properties) can be used to combine multiple multiple storage locations into a single Mezzmo folder for your library.  This can be an easy way to add capacity without replacing hard drives.  For example, if you have videos on multiple NAS systems and you begin to run our of storage on one.  You can easily add the second NAS system to your Mezzmo folder.  You can add as many as you want and they can be a mix of storage types (i.e. internal and external, internal and NAS etc..).  For more details on merging folders [see here](http://www.mezzmo.com/wiki/doku.php?id=merging_folders).  Adding a new logical folder for more capacity is exactly the same. Just create the new media folder on your underlying storage and then add it to an existing Mezzmo folder.  
+
+![storage1](https://user-images.githubusercontent.com/63779136/205887462-8e5d439a-62eb-4d6b-914c-2a26135af7af.jpg)
+
+Another common thing you might want to do is replace a hard drive for more media storage.  With Mezzmo all you need to do is copy your media from your old hard drive to your new one.  As long as you aren't changing any storage paths, drive letters or similar then nothing else is required.  Again, you won't need to do anything in Kodi.  If you do want to change the drive letters then see the next section below on leveraging Mezzmo's tool to update folder locations.
+
+<br>
+
+### Moving Media Locations
+
+Have you ever struggled to move your media in Kodi without having to rescrape your library for the items which moved, as well as deleting the old media files from your library ?  This is partially due to the reliance on sources and not having an internal tool to help you make a bulk path change.  Mezzmo provides [a tool](http://www.mezzmo.com/wiki/doku.php?id=updating_your_mezzmo_library_after_moving_media_files) if you want to move portions of your library.  **As with any of these types of operations, it is highly suggested that you backup your Mezzmo database before starting**.
+
+In this example the media in d:\videos was moved to \\NAS-DRIVE\media\video_files.  The Mezzmo change path tool will update the Mezzmo database for you including any media files and associated artwork (i.e. poster.jpg, folder.jpg etc..) files.  You won't need to do anything in Kodi.
+
+
+![storage2](https://user-images.githubusercontent.com/63779136/205893288-5be14893-57c2-4087-aa7e-7c577e9e604f.jpg)
+
+
+
+  
+
+
+
 
 
 
