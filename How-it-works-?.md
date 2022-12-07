@@ -82,7 +82,7 @@ Full Sync completion notification
 
 <br>
 
-### Managing Upgrades
+### Managing Kodi Upgrades
 
 Managing Kodi upgrades for traditional Kodi usage has sometimes been somewhat complicated  requiring NFO file exports, backing up / restoring data and much more.  This is especially true going from Kodi 18 to 19, where many addons broke and many folks did a full rebuild of Kodi.  With the Mezzmo Kodi addon, the Kodi upgrade process is seamless and easy to do, regardless of which version of Kodi you are starting with or going to.  Whether you are rebuilding your Kodi client to the new version or upgrading in place, the Mezzmo Kodi addon process is simply to have the proper version of client installed.  Afterwards the Mezzmo Kodi addon takes care of the rest automatically via the background sync processing described above.  
 
