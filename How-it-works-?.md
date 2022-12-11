@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated December 6, 2022
+Updated December 11, 2022
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -180,9 +180,27 @@ In this example the media in d:\videos was moved to \\NAS-DRIVE\media\video_file
 
 ![storage2](https://user-images.githubusercontent.com/63779136/205893288-5be14893-57c2-4087-aa7e-7c577e9e604f.jpg)
 
+<br>
+ 
+
+## Performance
+
+In order to have an effective media sharing service, the ability to serve library content to multiple clients simultaneously with no stuttering, skips or similar is extremely import.  As is supporting multiple audio / video codecs, container formats, subtitles and versions of Kodi client.  
+
+Here's a stress test I ran on my setup running 6 streams to 3 difference versions of Kodi (18, 19 and 20) all at the same time.  The source content had 3 full bitrate 4K UHD streams with HEVC encoding with Dolby Atmos audio.  3 streaming were all full bitrate Blu-Ray 1080P streams with a mix of container, video codec and audio formats.
+
+<br>
+   
+![performance1](https://user-images.githubusercontent.com/63779136/206909526-7ba70651-a773-449a-ab5e-71afe12a03e6.jpg)
 
 
-  
+<br>
+
+Here's the network interface on the server while all 6 were running.  All ran perfectly with no playback issues, no issues with FF/RW or similar.  2 of the devices were connected via wireless and 4 were connected with Ethernet.  In order to really stress the system I also had a 10TB file copy running in the background which is why you see high disk utilization on drives G and F.  Content to the 6 streams was being served off of drives E, F and G.  My goal was to attempt maximum stress on the Mezzmo server.  
+
+<br>
+
+![performance2](https://user-images.githubusercontent.com/63779136/206909258-4449cd5c-54db-47bc-b3a4-cf1ccff0ba7e.jpg)
 
 
 
