@@ -187,7 +187,7 @@ In this example the media in d:\videos was moved to \\NAS-DRIVE\media\video_file
 
 In order to have an effective media sharing service, the ability to serve library content to multiple clients simultaneously with no stuttering, skips or similar is extremely important.  As is supporting multiple audio / video codecs, container formats, subtitles and versions of Kodi client.  This is in addition to the standard things like sharing play counters, bookmarks / watch statuses, library content, playlists, trailers, artwork etc..   
 
-Here's a stress test I ran on my setup running 6 streams to 3 difference versions of Kodi (18, 19 and 20) all at the same time.  The clients were a mix of LibreElec, OSMC and Windows running on an Intel NUC, Vero 4K+, Raspberry Pis and a PC.  One of the clients was even a Kodi 18.9 LibreElec virtual machine running under Windows Workstation.  The source content had 3 full bitrate 4K UHD streams with HEVC encoding with Dolby Atmos and TrueHD audio.  The other 3 streaming were all full bitrate Blu-Ray 1080P streams with a mix of container, video codec and audio formats.
+Here's a stress test I ran on my setup running 6 streams to 3 difference versions of Kodi (18, 19 and 20) all at the same time.  The clients were a mix of LibreElec, OSMC and Windows running on an Intel NUC, Vero 4K+, Raspberry Pi and a PC.  One of the clients was even a Kodi 18.9 LibreElec virtual machine running under Windows Workstation.  The source content had 3 full bitrate 4K UHD streams with HEVC encoding with Dolby Atmos and TrueHD audio.  The other 3 streaming were all full bitrate Blu-Ray 1080P streams with a mix of container, video codec and audio formats.
 
 <br>
    
