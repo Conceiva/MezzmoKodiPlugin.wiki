@@ -1,4 +1,4 @@
-Last updated October 7, 2022
+Last updated December 12, 2022
 
 ## Mezzmo Kodi Addon Installation, Updates and Support
 
@@ -42,10 +42,14 @@ Feedback is welcome. <br><br>
 
 Once you install the Mezzmo Kodi addon and launch it into GUI mode the first thing you will see is a listing of Mezzmo servers that the addon automatically discovers.  You should see your Mezzmo server listed with the name you gave it when you installed Mezzmo.
 
+<br>
+
 ![connections3](https://user-images.githubusercontent.com/63779136/177753312-9f263175-79f2-420d-af5a-65f62f71c063.jpg)
 
 
 If your server is not listed you can try hitting Refresh and letting it try again to automatically discover your server.  Make sure your server is started in the Mezzmo GUI.  If your Mezzmo server still isn't automatically discovered you can enter the server IP address manually by clicking on Add Server Manually.   
+
+<br>
 
 ![connections4](https://user-images.githubusercontent.com/63779136/177753610-045eb8c1-fab8-4999-88ef-4731f4922054.jpg)
 
@@ -59,6 +63,11 @@ Lastly, you will be prompted for the server port number.  The default port, base
 
 You should get a notification message indicating your server was added and once the server list refreshes loading you should now see your new server in the list.
 
+One issue which can occur is that a previously discovered server goes away but the Mezzmo Kodi addon still tries to query it on startup, eventually giving a message that the server did not respond.  The timing of this delay is based upon the [Server Search Time](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) value in the addon settings.  
+
+You cannot manually delete a server which isn't responding.  Hitting the Refresh option will clear all currently discovered servers (including manually added servers), including the one which isn't responding, and the Mezzmo Kodi addon will rediscover all currently responding servers.  If you had previously manually entered a sever, you will need to add it again after doing a Refresh.
+
+<br>
 
 **Notes on manually entered server IP addresses:**
 
