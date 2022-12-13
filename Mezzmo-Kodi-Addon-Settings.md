@@ -58,6 +58,7 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 **Note 3** - Not all Kodi skins support native music videos.  Keep option disabled for those skins <br>
 
 <br>
+
 ### View
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
