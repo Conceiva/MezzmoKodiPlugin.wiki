@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated November 28, 2022
+Last updated December 13, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -191,7 +191,7 @@ Last updated November 28, 2022
 **A**.  Yes, Mezzmo can access your NAS share with your media.  It is more secure. more stable and less complex than having each Kodi client access your NAS and Mezzmo will be the only thing accessing your shares, allowing for tighter security and improved performance.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) on how to add content to your Mezzmo library.  Typically Mezzmo will not run on top of your NAS because it is Windows based and NAS operating systems tend to be some form of Linux variant.  NAS processors and memory are often under powered for running applications, except for the most basic. 
 
 **Q.** How many Kodi and non-Kodi clients can Mezzmo stream concurrently ? <br>
-**A.** There are no built-in limits but Mezzmo has been tested streaming 8 concurrent Blu-Ray quality full bitrate streams (over 350mbps) with no issues.  The only known limitation is the speed of the LAN interface on the Mezzmo server.
+**A.** There are no built-in limits but Mezzmo has been tested streaming 8 concurrent Blu-Ray quality full bitrate streams (over 350mbps) with no issues.  The only known limitation is the speed of the LAN interface on the Mezzmo server.  You can [click here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#performance) to see the latest performance stress test with Mezzmo and the Mezzmo Kodi addon.
 
 **Q.**  Can I use Mezzmo to push music, videos or pictures to my TV or Kodi device ? <br>
 **A.**  Yes.  In addition to [Chromecast](http://www.mezzmo.com/wiki/doku.php?id=streaming_videos_music_photos_and_subtitles_to_your_google_chromecast) Mezzmo supports the DLNA Play-To functionality which allows pushing content to most DLNA DMP or DMR devices.  The Play-To functionality is available via the Mezzmo web interface, Management GUI and Android applications. [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#dlna-features) for more details.
