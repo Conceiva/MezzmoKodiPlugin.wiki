@@ -14,13 +14,15 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated December 7, 2022 
+Updated December 17, 2022 
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
 Additional Wiki updates were added which discuss how to [manage Kodi upgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-upgrades) and [managing your storage](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-storage) with Mezzmo and the Mezzmo Kodi addon.  The managing storage updates include easily [adding capacity](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#adding-capacity) and [moving your library media](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#moving-media-locations) without rescraping your library or SQL tools. 
 
 **Major New Features**
+
+You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) which are not responding or no longer on your network from the server listing.  Previously a Refresh was required and rediscovering all servers on your network.
 
 [Native Kodi Music Videos](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-music-video-view) are now supported.  A Mezzmo Kodi [Addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) now allows selecting whether Mezzmo music videos are synchronized with Kodi as movies or music videos.  The default is movies and not all Kodi skins may support music videos but now you can choose how you would like music videos to be handled.
 
