@@ -1,4 +1,4 @@
-Last updated December 12, 2022
+Last updated December 17, 2022
 
 ## Mezzmo Kodi Addon Installation, Updates and Support
 
@@ -65,7 +65,12 @@ You should get a notification message indicating your server was added and once 
 
 One issue which can occur is that a previously discovered server goes away but the Mezzmo Kodi addon still tries to query it on startup, eventually giving a message that the server did not respond.  The timing of this delay is based upon the [Server Search Time](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) value in the addon settings.  
 
-You cannot manually delete a server which isn't responding.  Hitting the Refresh option will clear all currently discovered servers (including manually added servers), including the one which isn't responding, and the Mezzmo Kodi addon will rediscover all currently responding servers.  If you had previously manually entered a sever, you will need to add it again after doing a Refresh.
+Beginning with versions 1.1.7.2 and 2.1.7.2 you will be prompted to remove a UPnP server which is no longer responding.  If you choose "yes" the server will be removed from the saved server list and you will not be prompted again when restarting the Mezzmo Kodi addon GUI.  If you choose "No" the server will not be removed from the saved server list and will be checked again when you restart the Mezzmo Kodi addon GUI.  This is useful when you have taken a UPnP server down for a short period of time and you don't want to rediscover your UPnP servers.  
+
+Hitting the Refresh option will clear all currently discovered servers (including manually added servers), including the one which isn't responding, and the Mezzmo Kodi addon will rediscover all currently responding servers.  If you had previously manually entered a sever, you will need to add it again after doing a Refresh.
+
+![connections7](https://user-images.githubusercontent.com/63779136/208249124-1cd32b6f-7d42-46b9-bcce-66f1e1eefc75.jpg)
+
 
 <br>
 
