@@ -242,8 +242,11 @@ Last updated December 22, 2022
 **A.**  You don't.  With the Mezzmo Kodi addon and Mezzmo all metadata scraping is done by Mezzmo's premiere scraping solution.  You no longer touch or mess with Kodi scrapers. With NFO files you can use whatever metadata tools you'd like and have Mezzmo import the NFO file information.
 
 **Q.**  Can I still use Ember Media Manager, Tiny Media Manager or similar with Mezzmo ?  <br>
-**A.**  Yes, they can still be used to generate NFO files which Mezzmo will import.  None of them will write directly to Mezzmo's database. After using Mezzmo you may find that you no longer need those third party metadata tools due to the power of Mezzmo's GUI based [library management](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) tools. They typically exist due to Kodi GUI limitations, additional functionality or scraper challenges with native Kodi.    
+**A.**  Yes, they can still be used to generate NFO files which Mezzmo will import.  None of them will write directly to Mezzmo's database. After using Mezzmo you may find that you no longer need those third party metadata tools due to the power of Mezzmo's GUI based [library management](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) tools. They typically exist due to Kodi GUI limitations, additional functionality or scraper challenges with native Kodi.  
 
+**Q.**  Can I still use Kodi scrapers with Mezzmo and the Mezzmo Kodi addon ? <br>
+**A.**  You can but not easily.  You can use Kodi scrapers to create metadata and then create NFO files but it is not suggested to do it on a Kodi system with the Mezzmo Kodi addon because you will likely end up with lots of duplicate entries.  While I don't recommend using Kodi's scrapers with Mezzmo, if you do want to use them then I'd suggest using them on a standalone system or with a separate Kodi profile, then export the NFO files from Kodi and import them into Mezzmo.  However, this is very complex and I believe you'll find the Mezzmo library tools more than adequate once you start to see their full capabilities..     
+  
 **Q.**  Which databases do the Mezzmo metadata scrapers use ? <br>
 **A.**  Mezzmo's built-in solution uses the following scrapers:  Movies:  [The Movie Database](https://www.themoviedb.org/) Television:  [The TVDB](https://thetvdb.com/)  Music:   [FreeDB](https://www.freedb.org)
 
