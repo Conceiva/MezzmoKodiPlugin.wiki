@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated December 13, 2022
+Last updated December 22, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -17,7 +17,7 @@ Last updated December 13, 2022
 **A.**  No.  You can mix and match Kodi 18 and 19 clients, as well as use non-Kodi clients and web clients.  All at the same time.
 
 **Q.** What about Kodi v20 (Nexus) ? <br>
-**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus Beta 1 build. Additional testing of the addon with Kodi 20 will continue as development on Kodi 20 progresses further.
+**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus RC1 build. Additional testing of the addon with Kodi 20 will continue as development on Kodi 20 progresses further.
 
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
@@ -185,7 +185,7 @@ Last updated December 13, 2022
 **A.**  Yes, absolutely.  As long as the machine has enough CPU, memory  and storage it should run fine.  Transcoding of media is the biggest issue with any system resources, especially larger high bitrate Blu-Ray type files.  I highly recommend those be converted into a format where transcoding is not required.  This is where Kodi shines, since it can play natively almost any media format without transcoding.
 
 **Q.**  Can I run Mezzmo on a virtual machine (VM) ? <br>
-**A.**  Yes.  Mezzmo has been fully tested running on Windows as a GuestOS in a virtualized environment. The Host virtualization OS can be Linux, windows or something else.  Caution should be exercised with allocating the appropriate amount of Guest OS system resources and avoiding transcoding.  Library media should be hosted external to the virtual machine and mapped as a file share or similar.
+**A.**  Yes.  Mezzmo has been fully tested running on Windows as a GuestOS in a virtualized environment. The Host virtualization OS can be Linux, Windows or something else.  Caution should be exercised with allocating the appropriate amount of Guest OS system resources and avoiding transcoding.  Library media should be hosted external to the virtual machine and mapped as a file share or similar.
 
 **Q.**  Will Mezzmo work with my NAS ? <br>
 **A**.  Yes, Mezzmo can access your NAS share with your media.  It is more secure. more stable and less complex than having each Kodi client access your NAS and Mezzmo will be the only thing accessing your shares, allowing for tighter security and improved performance.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) on how to add content to your Mezzmo library.  Typically Mezzmo will not run on top of your NAS because it is Windows based and NAS operating systems tend to be some form of Linux variant.  NAS processors and memory are often under powered for running applications, except for the most basic. 
@@ -240,6 +240,9 @@ Last updated December 13, 2022
 
 **Q.**  How do I configure my Kodi scrapers with Mezzmo ?  <br>
 **A.**  You don't.  With the Mezzmo Kodi addon and Mezzmo all metadata scraping is done by Mezzmo's premiere scraping solution.  You no longer touch or mess with Kodi scrapers. With NFO files you can use whatever metadata tools you'd like and have Mezzmo import the NFO file information.
+
+**Q.**  Can I still use Ember Media Manager, Tiny Media Manager or similar with Mezzmo ?  <br>
+**A.**  Yes, they can still be used to generate NFO files which Mezzmo will import.  None of them will write directly to Mezzmo's database. After using Mezzmo you may find that you no longer need those third party metadata tools due to the power of Mezzmo's GUI based [library management](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) tools. They typically exist due to Kodi GUI limitations, additional functionality or scraper challenges with native Kodi.    
 
 **Q.**  Which databases do the Mezzmo metadata scrapers use ? <br>
 **A.**  Mezzmo's built-in solution uses the following scrapers:  Movies:  [The Movie Database](https://www.themoviedb.org/) Television:  [The TVDB](https://thetvdb.com/)  Music:   [FreeDB](https://www.freedb.org)
