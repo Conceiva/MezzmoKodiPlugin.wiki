@@ -1,5 +1,5 @@
 
-<br>Last updated August 30, 2022
+<br>Last updated December 27, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -57,6 +57,8 @@ Mezzmo offers two easy ways to not sync private content to the Kodi clients, bot
 ![nosync1](https://user-images.githubusercontent.com/63779136/175783092-7cf976e1-9cb0-4d1d-a080-ed2f331f8acd.jpg)
 
 The second way, to automate marking content as nosync you can add a file called _nosync_mezzmo (no file extension) to the root folder location where all new content that you add will automatically have the nosync category added by Mezzmo when it discovers new content.  In this example I do a lot of railfanning (train watching) where I record videos.  I place them in the Trains folder and don't want any of them to sync to any Kodi client.  Mezzmo automatically adds the nosync category whenever I post a new video.  
+
+If you do want to sync your home movies and personal content with Kodi (mainly for native mode operation) the suggested approach is to set the category type in Mezzmo to something other than Movie, Music Video or TV Show.  While Kodi only has these 3 main video category types, the Mezzmo Kodi addon will map anything not in the 3 matching categories to the Movie category in Kodi.  You might ask why not just set the category type to Movie ?  You can but by creating a new category in Mezzmo you have more flexibility with smart playlists and such.  It will also make it easier in the future if Kodi ever adds additional categories.    
 
 ![nosync2](https://user-images.githubusercontent.com/63779136/175783407-749d57df-ce58-489f-a43a-6d2cd9d8f6be.jpg)
 
