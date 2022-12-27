@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated December 22, 2022
+Last updated December 27, 2022
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -286,6 +286,8 @@ Last updated December 22, 2022
 **Q.**  What if I want to travel and have some local Kodi content that I want to take with me to play ? <br>
 **A.**  There are two options for handling this.  The first is to scan your local travel content into your Kodi library like you normally do under your existing Kodi profile.  This isn't the recommended approach since you might get unwanted results if you end up selecting the local content instead of your Mezzmo content when you are at home.  The second suggested approach is to create a new Kodi profile, scan your local content into it and either don't install the Mezzmo Kodi addon into this profile or disable the Mezzmo Kodi addon background sync process for this profile in the [Mezzmo Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control). Specifically change the Mezzmo Background Sync option to off.  I'd also suggest disabled Kodi DB actor information copy and Kodi Db change detection, just to be safe but the easiest option is to not install the Mezzmo Kodi addon into your Kodi travel profile.        
 
+**Q.**  How do I add personal content like home movies and such to Mezzmo and will the Mezzmo Kodi addon sync the content to Kodi ? <br>
+**A.**  You can easily add home movies and personal content to Mezzmo.  See the Importing Home Movies link in the [Managing Your Library - Adding Content](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) section of this Wiki.  For metadata you can provide your own via the Mezzmo GUI or create your own NFO files which Mezzmo will import.  The choice on whether to sync your Home Movie content to Kodi for native mode browsing can be controlled by the [Mezzmo no_sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#no-sync) functionality.  The default is to sync to the Kodi Movie database.  It is recommended to use the [User Poster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#userposter) feature if you want to add artwork for folks in the movies (i.e. relatives etc..)
 
 
 <br> <br> <br>
