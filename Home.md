@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated December 17, 2022 
+Updated December 31, 2022 
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -36,7 +36,7 @@ You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/w
 ### Mezzmo addon features
 
 - [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin) and [19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity and [seamless upgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
-- **Kodi version 20 Nexus RC 1 tested and supported**
+- **Kodi version 20 Nexus RC 2 tested and supported**
 - Kodi clients **do not** need to be on the same version.  You can mix versions 18,19 and 20.  
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) between other devices through the Mezzmo server
