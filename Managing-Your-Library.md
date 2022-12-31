@@ -1,5 +1,5 @@
 
-<br>Last updated December 27, 2022
+<br>Last updated December 30, 2022
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -46,7 +46,8 @@ A couple of other handy features are metadata locking and UserPoster.
 
 ### Metadata locking
 
-Have you ever gotten your library to a point where you want it and then a change is made on one of the Internet sites like TMDB, IMDB etc. and the next thing you know your metadata isn't how you wanted it ?  If so, Mezzmo offers a couple of solutions.  First, you can use NFO files or other external metadata but that may not always help with artwork changes and requires a lot more maintenance.  Another way to do this in Mezzmo is to lock the metadata so that Mezzmo will not scrape it again once you have it how you want. This can be accomplished as simply as clicking the [lock icon](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_properties.jpg) on your content.  This can be done on an item by item basis or you can select a group of items or an entire playlist.  If you are good with SQL you can also use an SQL query tool or editor to do bulk updates in the Mezzmo database.  
+Have you ever gotten your library to a point where you want it and then a change is made on one of the Internet sites like TMDB, IMDB etc. and the next thing you know your metadata isn't how you wanted it ?  If so, Mezzmo offers a couple of solutions.  First, you can use NFO files or other external metadata but that may not always help with artwork changes and requires a lot more maintenance.  Another way to do this in Mezzmo is to lock the metadata so that Mezzmo will not scrape it again once you have it how you want. This can be accomplished as simply as clicking the [lock icon](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Wiki-images/mezzmo_properties.jpg) on your content.  This can be done on an item by item basis or you can select a group of items or an entire playlist using the [Multi-selecting / Bulk Changes](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) feature described below.
+
 
 ### No sync
 
