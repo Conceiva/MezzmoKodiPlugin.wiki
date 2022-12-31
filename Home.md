@@ -20,6 +20,14 @@ The Mezzmo Kodi addon maintains a continuous development stream regularly deploy
 
 Additional Wiki updates were added which discuss how to [manage Kodi upgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-upgrades) and [managing your storage](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-storage) with Mezzmo and the Mezzmo Kodi addon.  The managing storage updates include easily [adding capacity](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#adding-capacity) and [moving your library media](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#moving-media-locations) without rescraping your library or SQL tools. 
 
+<br>
+
+**Upcoming New Features**
+
+The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  A [Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#fast-sync-proposal) proposal has been added recently to speed up native mode sync times between Mezzmo and Kodi.  The enhanced [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-set) and [Movie Versions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-versions) features are now planned for Q1 2023.
+
+<br>
+
 **Major New Features**
 
 You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) which are not responding or no longer on your network from the server listing.  Previously a Refresh was required and rediscovering all servers on your network.
