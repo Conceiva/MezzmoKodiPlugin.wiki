@@ -1,4 +1,4 @@
-Last updated September 21, 2022
+Last updated December 31, 2022
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -8,6 +8,15 @@ Thanks,
 
 Jeff
 
+
+### Fast Sync Proposal
+
+Added December 31, 2022 <br>
+Planned for Q1 2023
+
+The Mezzmo Kodi addon was originally designed for GUI mode operation with syncing to Kodi added later to take advantage of Kodi's ability to display actor information and perform quick searches.  Improvements for native mode support for Kodi, was added in 2022 beginning with versions 1.1.5.5 and 2.1.5.5 .  However, due to the current [sync design](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) the sync process runs hourly which means that native mode users can see a delay syncing new Mezzmo content and bookmark / resume pointer changes of up to an hour in Kodi.  GUI mode users see it all real time because GUI mode reads from the Mezzmo server directly whereas native mode reads from the Kodi database.  
+
+The fast sync proposal would reduce the new content and bookmark / resume pointer sync time for native mode to 60 seconds or less.  The fast sync option will check the Mezzmo server once a minute for new library content or bookmark / resume pointer changes and sync them to the Kodi database.  The hourly and daily sync processes would continue to operate as normal but this fast sync feature would get Kodi sync for native mode to near real time.
 
 
 ### Quick Play Proposal Overview
@@ -50,7 +59,8 @@ Lastly, when you click on a group you will see all the movies you have tagged as
 
 ### Mezzmo Movie Set
 
-Added August 28, 2022
+Added August 28, 2022 <br>
+Planned for Q1 2023
 
 Mezzmo and the Mezzmo Kodi addon fully support [movie sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) automatically and if enabled in the [addons settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) they are synchronized to the Kodi database.  However accessing movie sets is different between GUI and native modes and can require multiple menu moves to get to displaying movie sets.  
 
@@ -72,9 +82,10 @@ This movie set proposal adds a content menu item for movie sets (if the current 
 
 ### Mezzmo Movie Versions
 
-Added August 28, 2022
+Added August 28, 2022 <br>
+Planned for Q1 2023
 
-Movie versions are where you want to have multiple versions of the same movie but the versions are unique but grouped.  Examples could be different formats (i.e. 1090P, 4K, etc), different cuts (i.e. theatrical, director's etc..) or different years / versions of the same movie.  Other uPNP solutions often require complicated naming or file layout structures.  The Mezzmo proposed solution would simply need a Mezzmo keyword like ##version or similar added to the movies.  Using keywords would avoid having to rename files, create special file structure layouts or similar.  The Mezzmo keyword would not be synchronized to Kodi tags and would be used only by the Mezzmo Kodi addon to find multiple versions of the same movie.  Like with the movie set proposal there would be an additional context menu item if multiple versions of the selected movie exists.
+Movie versions are where you want to have multiple versions of the same movie but the versions are unique but grouped.  Examples could be different formats (i.e. 1090P, 4K, etc), different cuts (i.e. theatrical, director's etc..) or different years / versions of the same movie.  Other UPnP solutions often require complicated naming or file layout structures.  The Mezzmo proposed solution would simply need a Mezzmo keyword like ##version or similar added to the movies.  Using keywords would avoid having to rename files, create special file structure layouts or similar.  The Mezzmo keyword would not be synchronized to Kodi tags and would be used only by the Mezzmo Kodi addon to find multiple versions of the same movie.  Like with the movie set proposal there would be an additional context menu item if multiple versions of the selected movie exists.
 
 
 ![proposal5](https://user-images.githubusercontent.com/63779136/187082738-20810e95-2ac6-4101-9522-735100e69452.jpg)
