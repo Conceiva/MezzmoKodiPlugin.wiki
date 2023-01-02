@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated December 11, 2022
+Updated January 1, 2023
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -59,6 +59,8 @@ In addition to deciding what folders and playlists can be shared with any Mezzmo
 
 Synchronizing Mezzmo library data to the Kodi video database is a key capability of the Mezzmo Kodi addon.  A complete set of sync options are available in the [Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) and [Native Mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) settings.  When you first install the Mezzmo Kodi addon it will automatically select your Mezzmo server as a sync server the first time you launch the GUI.  If you ever have a problem with No Sync Server selected error messages then go to the [Timers & Servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) settings and use the [Select Mezzmo Sync Server](https://user-images.githubusercontent.com/63779136/188417613-1fc85e52-9be0-4154-95d0-7191b59fbb0b.jpg) option.  
 
+Note that to ensure  optimal performance, the Mezzmo Kodi addon will not perform a sync activity event if you are playing music or a video file with Kodi.  It will skip that sync activity and will pickup syncing again once playback has stopped.  A message will be placed in the Kodi logfile and the Mezzmo addon log database indicating a sync event was skipped.  It really shouldn't be a problem to have syn occur while something is playing but this playback checking was added for optimal Kodi client performance.
+
 Beginning with versions 1.1.6.6 and 2.1.6.6 of the Mezzmo Kodi Addon you also have the ability to sync all or portions of your Mezzmo library to Kodi with the [Mezzmo Selective Sync Tag](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-syn) option. Selective synchronization can be useful when you are running multiple profiles on a Kodi instance in native mode and want each profile to have a different view of your Mezzmo library or if you want different views across Kodi devices.  The Mezzmo Selective Sync Tag option is found in the [Native Mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) settings in the addon.  
 
 The synchronization process has three modes of operation:
@@ -71,12 +73,12 @@ The synchronization process has three modes of operation:
 
 **Recommendation:** While the overall sync processing can sound confusing at first, like almost everything in the Mezzmo Kodi addon there is an easy button.  I recommend keeping the Auto Background Sync setting enabled in [Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) and it will handle everything automatically.  
 
-Full Sync interim notification
+**Full Sync interim notification**
 
 ![sync1-1](https://user-images.githubusercontent.com/63779136/188414836-4e12560d-49ca-461f-ba9f-aded0178d9d2.jpg)
 
 
-Full Sync completion notification
+**Full Sync completion notification**
     
 ![sync2-1](https://user-images.githubusercontent.com/63779136/188415185-b1f3442a-b650-41ef-be50-a19a6de39649.jpg)
 
