@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated December 27, 2022
+Last updated January 7, 2023
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -241,7 +241,7 @@ Last updated December 27, 2022
 **Q.**  How do I configure my Kodi scrapers with Mezzmo ?  <br>
 **A.**  You don't.  With the Mezzmo Kodi addon and Mezzmo all metadata scraping is done by Mezzmo's premiere scraping solution.  You no longer touch or mess with Kodi scrapers. With NFO files you can use whatever metadata tools you'd like and have Mezzmo import the NFO file information.
 
-**Q.**  Can I still use Ember Media Manager, Tiny Media Manager or similar with Mezzmo ?  <br>
+**Q.**  Can I still use Ember Media Manager, Media Companion, Tiny Media Manager or similar with Mezzmo ?  <br>
 **A.**  Yes, they can still be used to generate NFO files which Mezzmo will import.  None of them will write directly to Mezzmo's database. After using Mezzmo you may find that you no longer need those third party metadata tools due to the power of Mezzmo's GUI based [library management](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) tools. They typically exist due to Kodi GUI limitations, additional functionality or scraper challenges with native Kodi.  
 
 **Q.**  Can I still use Kodi scrapers with Mezzmo and the Mezzmo Kodi addon ? <br>
