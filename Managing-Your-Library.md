@@ -195,7 +195,14 @@ Movie sets are also supported in native mode.  When Kodi Native Mode Sync is ena
 
 ![moviesets4](https://user-images.githubusercontent.com/63779136/176846954-d8fe1237-d8d6-4caa-9b2f-e2a7dc082bfb.jpg)
 
-Beginning with versions 1.1.7.3 and 2.1.7.3 of the Mezzmo Kodi addon an additional context menu item called Mezzmo Movie Set was added to allow quick access to all movies in a movieset.  Support for this feature works in both [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) and [Native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) operation.
+
+### Movieset Quick Access
+
+Beginning with versions 1.1.7.3 and 2.1.7.3 of the Mezzmo Kodi addon an additional context menu item called Mezzmo Movie Set was added to allow quick access to all movies in a movieset.  Support for this feature works in both [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) and [Native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) operation.  Now with a simple click you can retrieve all movies in a movie set.  
+
+![moviesets5](https://user-images.githubusercontent.com/63779136/214609617-ed516856-d946-4751-a3f2-6a81ad888c34.jpg)
+
+
 
 ### My View
 
