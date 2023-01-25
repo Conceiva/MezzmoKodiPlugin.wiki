@@ -1,5 +1,5 @@
 
-<br>Last updated January 1, 2023
+<br>Last updated January 25, 2023
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -195,7 +195,7 @@ Movie sets are also supported in native mode.  When Kodi Native Mode Sync is ena
 
 ![moviesets4](https://user-images.githubusercontent.com/63779136/176846954-d8fe1237-d8d6-4caa-9b2f-e2a7dc082bfb.jpg)
 
-
+Beginning with versions 1.1.7.3 and 2.1.7.3 of the Mezzmo Kodi addon an additional context menu item called Mezzmo Movie Set was added to allow quick access to all movies in a movieset.  Support for this feature works in both [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions) and [Native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) operation.
 
 ### My View
 
