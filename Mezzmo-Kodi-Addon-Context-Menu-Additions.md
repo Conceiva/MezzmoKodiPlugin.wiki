@@ -42,7 +42,7 @@ This Mezzmo context submenu will populate based upon certain conditions of the s
 **Mezzmo Mark Watched** - Sets Mezzmo and Kodi play counters to 1 for the selected item.  <br>
 **Mezzmo Mark Unwatched**  -   Sets Mezzmo and Kodi play counters to 0 and clears the last played time and bookmark / resume position for the selected item.   <br>
 **Mezzmo Play Trailers**  - Selects which [movie trailer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) to view, if enabled in the Mezzmo Kodi [Addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view). <br> 
-**Mezzmo Movie set** - If the selected item is a member of a movieset this option will bring up a listing of all movies in the movieset <br>
+**Mezzmo Movie Set** - If the selected item is a member of a movieset this option will bring up a listing of all movies in the movieset <br>
 **Mezzmo Clear Bookmark** - Clears Mezzmo and Kodi bookmark <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 
