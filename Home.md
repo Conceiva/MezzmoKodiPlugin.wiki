@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated December 31, 2022 
+Updated January 26, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -30,6 +30,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features**
 
+The Mezzmo Kodi addon has long supported moviesets automatically.  [Movieset Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) has been added to both GUI and Native modes to allow quick access to moviesets.  This feature searches your Mezzmo server and returns all of the movies in the set.
+
 You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) which are not responding or no longer on your network from the server listing.  Previously a Refresh was required and rediscovering all servers on your network.
 
 [Native Kodi Music Videos](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-music-video-view) are now supported.  A Mezzmo Kodi [Addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) now allows selecting whether Mezzmo music videos are synchronized with Kodi as movies or music videos.  The default is movies and not all Kodi skins may support music videos but now you can choose how you would like music videos to be handled.
@@ -43,8 +45,7 @@ You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/w
 ***
 ### Mezzmo addon features
 
-- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin) and [19](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity and [seamless upgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
-- **Kodi version 20 Nexus RC 2 tested and supported**
+- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19 and 20](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity and [seamless upgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
 - Kodi clients **do not** need to be on the same version.  You can mix versions 18,19 and 20.  
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) between other devices through the Mezzmo server
