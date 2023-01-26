@@ -1,4 +1,4 @@
-Last updated December 31, 2022
+Last updated January 26, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -61,7 +61,7 @@ Lastly, when you click on a group you will see all the movies you have tagged as
 ### Mezzmo Movie Set
 
 Added August 28, 2022 <br>
-Planned for Q1 2023
+Updated January 26, 2023 - **New feature Added to v1.1.7.3 and v2.1.7.3**
 
 Mezzmo and the Mezzmo Kodi addon fully support [movie sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) automatically and if enabled in the [addons settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) they are synchronized to the Kodi database.  However accessing movie sets is different between GUI and native modes and can require multiple menu moves to get to displaying movie sets.  
 
