@@ -1,4 +1,4 @@
-Last updated January 25, 2023 
+Last updated January 29, 2023 
 
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other uPNP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other uPNP](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) server content is accessible via the addon GUI mode. 
 
@@ -17,13 +17,14 @@ You can right click on your video items to see an additional set of Mezzmo funct
 
 ![native_kodi2](https://user-images.githubusercontent.com/63779136/168548935-bc3acdeb-7476-4ac1-b386-057b47a3ab2d.jpg)
 
-![native_kodi4](https://user-images.githubusercontent.com/63779136/214605432-2cad3cf5-417e-4fa9-aff3-a6b28bbf6ea1.jpg)
+![native_kodi5](https://user-images.githubusercontent.com/63779136/215339496-5726bdc9-0662-41f5-bd5b-a3f0a6fbdbbd.jpg)
 
 
 **Mezzmo Mark Watched** - Sets Mezzmo and Kodi play counters to 1 for the selected item.  <br>
 **Mezzmo Mark Unwatched**  -   Sets Mezzmo and Kodi play counters to 0 and clears the last played time and bookmark / resume position for the selected item.   <br>
 **Mezzmo Movie Trailers**  - Selects which [movie trailer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) to view, if enabled in the Mezzmo Kodi [Addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view). <br> 
-**Mezzmo Movie Set** - If the selected item is a member of a movieset this option will bring up a listing of all movies in the movieset <br>
+**Mezzmo Movie Set** - If the selected item is a member of a movieset this will access the [Movieset Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) feature <br>
+**Mezzmo Movie Collection** - If the selected item is a member of a collection this will access the Mezzmo Movie Collection feature <br>
 **Mezzmo Clear Bookmark** - clears resume / bookmark position.  <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 **Mezzmo Search** - Launches the Mezzmo [search feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Searching-Your-Library) which allows searching of your Mezzmo content. <br>
