@@ -73,6 +73,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | Paused autopstop       |       Yes        |       Yes          |
 | Movie Trailers         |       Yes        |       Yes          |
 | Movieset Quick View    |       Yes        |       Yes          |
+| Mezzmo Movie Collection|       Yes        |       Yes          |
 | Share resume points    |       Yes        | See note 2         |
 | Parental Controls      |       Yes        |       Yes          |
 | Kodi - Mezzmo DB sync  |       Yes        |       Yes          |
