@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated January 7, 2023
+Last updated January 29, 2023
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -17,7 +17,7 @@ Last updated January 7, 2023
 **A.**  No.  You can mix and match Kodi 18 and 19 clients, as well as use non-Kodi clients and web clients.  All at the same time.
 
 **Q.** What about Kodi v20 (Nexus) ? <br>
-**A.** Initial testing with the Nexus Alpha 2 release has been completed. Mezzmo Kodi addon [version 2.1.6.3](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) and higher fully supports the Nexus RC1 build. Additional testing of the addon with Kodi 20 will continue as development on Kodi 20 progresses further.
+**A.** The Mezzmo Kodi addon fully supports Kodi v20 (Nexus) using the [Kodi 19+ version](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) 2.1.6.3 and higher of the addon.
 
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
@@ -219,6 +219,9 @@ Last updated January 7, 2023
 
 **Q.** Can I have multiple entries in my library with the same name ? <br>
 **A.** You can but it is not recommended.  This will cause the Mezzmo Kodi addon to see duplicates and thus see metadata changes against the same name.  It is preferred that you distinguish the names and make them unique (i.e. add the year etc..).  
+
+**Q.**  Does Mezzmo and the Mezzmo Kodi addon support multiple versions, releases or similar of the same movie ? <br>
+**A.**  Yes, The [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) feature was added with versions 1.1.7.4 / 2.1.7.4 of the Mezzmo Kodi addon.  This feature allows quick access to all movies in a user defined movie collection. Other solutions either don't support movie collections (sometimes called versions) or require complicated file naming conventions, folder structures and similar. The Mezzmo Kodi Addon approach requires nothing complicated and is simply driven by Mezzmo keywords which contain the string ### in a keyword. Movie collections can be different versions, releases, formats or any other movie collection grouping you wish to define. They don't need to have anything in common other than the same keyword containing ###.  
 
 **Q.** How can I find duplicates in my library ? <br>
 **A.** The easiest way is to enable [duplicate reporting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) in the Mezzmo Kodi addon.  Each day during the daily sync process duplicates will be logged and can be seen in the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#duplicate-library-content) duplicate logs. You can also [export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) the duplicate logs to a CSV file.  
