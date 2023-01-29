@@ -220,7 +220,9 @@ The Mezzmo Movie Collection context menu items are available in both [GUI mode](
 
 **Mezzmo Movie Collection Notes:**
 
+-  Mezzmo movie collections only support movies.  Episodes, music and music videos etc. are not supported in collections <br>
 - All movies in a collection must have the same Mezzmo keyword which includes ### as part of the keyword <br>
+- The movie titles should be unique for each movie in a collection <br>
 - The ### can occur anywhere in the Mezzmo keyword but at the beginning is recommended <br>
 - There is no limit to the number of Mezzmo Movie Collections.  Each collection just needs to have a unique collection keyword <br>
 - Individual movies can have multiple keywords but only be part of one collection. <br>
