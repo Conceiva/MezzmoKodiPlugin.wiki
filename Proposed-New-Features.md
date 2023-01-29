@@ -1,4 +1,4 @@
-Last updated January 26, 2023
+Last updated January 29, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -22,7 +22,8 @@ The fast sync proposal would reduce the new content and bookmark / resume pointe
 
 ### Quick Play Proposal Overview
 
-Added August 4, 2022
+Added August 4, 2022 <br>
+Under consideration for Q1 2023
 
 The concept of Quick Play is similar to other addons like Super Favorites and similar where you can play your most favorite videos (movies, TV episodes, home videos etc..) by opening the context menu from anywhere without the need for managing yet another addon.  It would be built into the Mezzmo Kodi addon as another feature.  I am initially thinking it would be driven by Mezzmo keywords (aka tags for Kodi) but with a special naming and via the Mezzmo Kodi Sync process it would sync to all Kodi clients.  The feature could be enabled or disabled via the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).  No manual syncing / copying of data for each Kodi client like with other solutions. A stretch option would be, in addition to the centrally driven Mezzmo keyword lists, to allow clients to also manage their own local Quick Play lists but they would be local to a client.  I am less inclined for this since it breaks the overall simplicity of the feature.
 
@@ -84,7 +85,7 @@ This movie set proposal adds a content menu item for movie sets (if the current 
 ### Mezzmo Movie Versions
 
 Added August 28, 2022 <br>
-Planned for Q1 2023
+Updated January 29, 2023 - **New feature [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) added to v1.1.7.4 and v2.1.7.4**
 
 Movie versions are where you want to have multiple versions of the same movie but the versions are unique but grouped.  Examples could be different formats (i.e. 1090P, 4K, etc), different cuts (i.e. theatrical, director's etc..) or different years / versions of the same movie.  Other UPnP solutions often require complicated naming or file layout structures.  The Mezzmo proposed solution would simply need a Mezzmo keyword like ##version or similar added to the movies.  Using keywords would avoid having to rename files, create special file structure layouts or similar.  The Mezzmo keyword would not be synchronized to Kodi tags and would be used only by the Mezzmo Kodi addon to find multiple versions of the same movie.  Like with the movie set proposal there would be an additional context menu item if multiple versions of the selected movie exists.
 
