@@ -1,5 +1,5 @@
 
-<br>Last updated January 25, 2023
+<br>Last updated January 29, 2023
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -203,6 +203,30 @@ Beginning with versions 1.1.7.3 and 2.1.7.3 of the Mezzmo Kodi addon an addition
 ![moviesets5](https://user-images.githubusercontent.com/63779136/214609617-ed516856-d946-4751-a3f2-6a81ad888c34.jpg)
 
 
+### Mezzmo Movie Collection
+
+Beginning with versions 1.1.7.4 and 2.1.7.4 of the Mezzmo Kodi addon an additional context menu item called Mezzmo Movie Collection was added to allow quick access to all movies in a user defined movie collection.  Other solutions either don't support movie collections (sometimes called versions) or require complicated file naming conventions, folder structures and similar.  The Mezzmo Kodi Addon approach requires nothing complicated and is simply driven by Mezzmo keywords which contain the string ### in a keyword.  Movie collections can be different versions, 
+releases, formats or any other movie collection grouping you wish to define.  They don't need to have anything in common other than the same keyword containing ###.  
+
+In this example I have added the keyword ###Avengers to 2 movies with different formats leveraging Mezzmo's properties editor: 
+
+![movie_collection2](https://user-images.githubusercontent.com/63779136/215340160-a8a32a0f-3ffb-44b0-9d89-bc8d7ef88cd1.jpg)
+
+Then when I select Mezzmo Movie Collection when positioned on either movie in the library, the Mezzmo Movie Collection feature returns a listing of the two movies.  If the movie positioned on in Kodi does not contain a collection keyword the Mezzmo Movie Collection context menu option will not appear.
+
+![movie_collection3](https://user-images.githubusercontent.com/63779136/215340201-e0ff1b82-ba4c-4ba6-a6c6-254ab3ebffcc.jpg)
+
+The Mezzmo Movie Collection context menu items are available in both [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) and [Native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) context menus.
+
+**Mezzmo Movie Collection Notes:**
+
+- All movies in a collection must have the same Mezzmo keyword which includes ### as part of the keyword <br>
+- The ### can occur anywhere in the Mezzmo keyword but at the beginning is recommended <br>
+- There is no limit to the number of Mezzmo Movie Collections.  Each collection just needs to have a unique collection keyword <br>
+- Individual movies can have multiple keywords but only be part of one collection. <br>
+- Collection keywords can leverage all characters except they cannot contain a comma or US dollar sign character (i.e. , or $ not allowed) <br>
+
+<br>
 
 ### My View
 
