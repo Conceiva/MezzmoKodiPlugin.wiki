@@ -1,4 +1,4 @@
-Last updated January 25, 2023
+Last updated January 29, 2023
 
 ### Mezzmo Kodi Addon Context Menu Additions
 
@@ -35,14 +35,16 @@ The Mezzmo Kodi Addon has the built-in capability to automatically start the add
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (Handled by Mezzmo Clear Bookmark below).  Another option for resetting the resume position with Mezzmo is to start the video and go to where you want in the file.  Mezzmo automatically picks up the correct resume position when you stop / pause a file or saves it every 30 seconds to Mezzmo while a video or music file is playing.   
 
 
-![item_context8](https://user-images.githubusercontent.com/63779136/214600258-7548b686-a686-497c-91b6-09b83796ca1e.jpg)
+![item_context9](https://user-images.githubusercontent.com/63779136/215339053-67a5b70d-9680-48ad-be50-be32384328cd.jpg)
+
 
 This Mezzmo context submenu will populate based upon certain conditions of the selected movie.  The watched status will be detected, along with trailers, moviesets and bookmarks. Depending on whether these exist will determine if the associated menu option is displayed.
 
 **Mezzmo Mark Watched** - Sets Mezzmo and Kodi play counters to 1 for the selected item.  <br>
 **Mezzmo Mark Unwatched**  -   Sets Mezzmo and Kodi play counters to 0 and clears the last played time and bookmark / resume position for the selected item.   <br>
 **Mezzmo Play Trailers**  - Selects which [movie trailer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) to view, if enabled in the Mezzmo Kodi [Addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view). <br> 
-**Mezzmo Movie Set** - If the selected item is a member of a movieset this option will bring up a listing of all movies in the movieset <br>
+**Mezzmo Movie Set** - If the selected item is a member of a movieset this will enable the [Movieset Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) feature <br>
+**Mezzmo Movie Collection** - If the selected item is a member of a collection this will enable the Mezzmo Movie Collection feature <br>
 **Mezzmo Clear Bookmark** - Clears Mezzmo and Kodi bookmark <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 
