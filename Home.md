@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated January 26, 2023
+Updated January 29, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -30,6 +30,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features**
 
+[ Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) is a new feature which allows quick context menu access to all movies in a user defined movie collection. Other solutions either don't support movie collections (sometimes called versions) or require complicated file naming conventions, folder structures and similar. The Mezzmo Kodi Addon approach requires nothing complicated and is simply driven by Mezzmo keywords which contain the string ### in a keyword. Movie collections can be different versions, releases, formats or any other movie collection grouping you wish to define. They don't need to have anything in common other than the same keyword containing ###. 
+
 The Mezzmo Kodi addon has long supported moviesets automatically.  [Movieset Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) has been added to both GUI and Native modes to allow quick access to moviesets.  This feature searches your Mezzmo server and returns all of the movies in the set.
 
 You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) which are not responding or no longer on your network from the server listing.  Previously a Refresh was required and rediscovering all servers on your network.
@@ -40,7 +42,6 @@ You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/w
 
 [Immediate Full Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#immediate-full-sync) is a new feature which allows you to perform a full synchronization of your Kodi database to Mezzmo (whether selective or full) on-the-fly.  The process is very fast on most systems, even with large libraries.  You will see a [status bar](https://user-images.githubusercontent.com/63779136/188414836-4e12560d-49ca-461f-ba9f-aded0178d9d2.jpg) showing the progress with an option to opt out and let the process continue in the background. 
 
-[Prefer Local Trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) is a new feature which allows only syncing local trailers to the Kodi DB when found or otherwise it will sync You Tube trailers if no local trailers are found.  This allows You Tube trailers for the Mezzmo web interface and local trailers for all other clients with Kodi getting the higher quality local trailers.
 
 ***
 ### Mezzmo addon features
@@ -58,6 +59,7 @@ You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/w
 - Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#deleting-content) of Kodi library content
 - Automatic detection of [duplicate](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library/_edit#duplicate-library-content) library content
 - Automatic support for [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) with [Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) context menus
+- Flexible user definable [movie collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) with quick context menu access
 - Automatically stop paused playback [user selectable](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) timer
 - Performance [statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) and log viewing
 - [Option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) for managing Kodi artwork caching for Mezzmo
