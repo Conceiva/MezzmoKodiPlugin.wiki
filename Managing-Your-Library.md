@@ -1,5 +1,5 @@
 
-<br>Last updated January 29, 2023
+<br>Last updated February 2, 2023
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -216,11 +216,11 @@ Then when I select Mezzmo Movie Collection when positioned on either movie in th
 
 ![movie_collection3](https://user-images.githubusercontent.com/63779136/215340201-e0ff1b82-ba4c-4ba6-a6c6-254ab3ebffcc.jpg)
 
-The Mezzmo Movie Collection context menu items are available in both [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) and [Native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) context menus.
+The Mezzmo Movie Collection context menu items are available in both [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) and [Native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) context menus.  When positioned on a music video item the context menu will change to Mezzmo Music Video Collection.
 
 **Mezzmo Movie Collection Notes:**
 
--  Mezzmo movie collections only support movies.  Episodes, music and music videos etc. are not supported in collections <br>
+- Mezzmo movie collection supports movies and music videos.  Episodes, music, photos etc. are not supported in collections <br>
 - All movies in a collection must have the same Mezzmo keyword which includes ### as part of the keyword <br>
 - The movie titles should be unique for each movie in a collection <br>
 - The ### can occur anywhere in the Mezzmo keyword but at the beginning is recommended <br>
