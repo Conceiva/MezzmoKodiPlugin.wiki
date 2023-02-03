@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated January 29, 2023
+Last updated February 3, 2023
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -222,6 +222,9 @@ Last updated January 29, 2023
 
 **Q.**  Does Mezzmo and the Mezzmo Kodi addon support multiple versions, releases or similar of the same movie ? <br>
 **A.**  Yes, The [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) feature was added with versions 1.1.7.4 / 2.1.7.4 of the Mezzmo Kodi addon.  This feature allows quick access to all movies in a user defined movie collection. Other solutions either don't support movie collections (sometimes called versions) or require complicated file naming conventions, folder structures and similar. The Mezzmo Kodi Addon approach requires nothing complicated and is simply driven by Mezzmo keywords which contain the string ### in a keyword. Movie collections can be different versions, releases, formats or any other movie collection grouping you wish to define. They don't need to have anything in common other than the same keyword containing ###.  
+
+**Q.**  Does the [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) feature support Music Videos ?  <br>
+**A.**  Yes, beginning with Mezzmo Kodi addon versions 1.1.7.5 / 2.1.7.5 music videos are fully supported in the Mezzmo Movie Collection feature for both GUI and native mode operation. <br>
 
 **Q.** How can I find duplicates in my library ? <br>
 **A.** The easiest way is to enable [duplicate reporting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) in the Mezzmo Kodi addon.  Each day during the daily sync process duplicates will be logged and can be seen in the [Logs & Statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#duplicate-library-content) duplicate logs. You can also [export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) the duplicate logs to a CSV file.  
