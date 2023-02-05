@@ -244,7 +244,13 @@ Here I click on my favorite Science Fiction movies and the list of movies with t
    
 ![keywords2](https://user-images.githubusercontent.com/63779136/216815355-4c6b31ef-d3b4-453e-ad77-113d29c5c56d.jpg)
 
-Note that population of Mezzmo Keywords to select is done via the [background sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) process.  
+**Mezzmo Keywords Notes:**
+
+- The population of Mezzmo Keywords to select is done via the [background sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) process.  <br>
+- The list of known Mezzmo keywords will be rebuilt everyday via the daily sync. <br>
+- Library media to keywords is immediate since the Mezzmo Keywords feature searches the Mezzmo server real time <br>
+- Native mode syncing of Mezzmo keywords to [Kodi tags](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) is not required for the Mezzmo Keywords feature. <br>
+- Mezzmo Keywords support movies, music videos and TV Episodes  <br>
 
 
 
