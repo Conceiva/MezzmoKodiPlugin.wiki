@@ -1,5 +1,5 @@
 
-<br>Last updated February 2, 2023
+<br>Last updated February 5, 2023
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -227,6 +227,26 @@ The Mezzmo Movie Collection context menu items are available in both [GUI mode](
 - There is no limit to the number of Mezzmo Movie Collections.  Each collection just needs to have a unique collection keyword <br>
 - Individual movies can have multiple keywords but only be part of one collection. <br>
 - Collection keywords can leverage all characters except they cannot contain a comma or US dollar sign character (i.e. , or $ not allowed) <br>
+
+### Mezzmo Keywords
+
+As mentioned above in the [Playlists and Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#playlists-and-keywords) section above, Mezzmo Keywords are a great way to organize your library and often are used to create groups of library content which can then be used in Mezzmo [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists). In order to make the Mezzmo Kodi addon even more user friendly, beginning with versions 1.1.7.6 / 2.1.7.6 a new feature called Mezzmo Keywords was added.  
+
+The Mezzmo Keywords feature is an additional context menu item, like Mezzmo Moviesets and Collections, which will provide a quick access listing of all Mezzmo keywords and when clicked with return a listing of library content that contains the selected keyword.  Now you don't even need to create a Smart Playlist if you were using the keywords in Mezzmo just to filter on favorite content.  Just add the keyword to your library content in Mezzmo and it is available in Mezzmo Keywords.  
+
+In this example I created a few Keywords for some movie favorites.  Note that keywords can be single words or groups of words.  They just need to be separated by a comma in the Mezzmo properties editor.  You will note that Mezzmo Movie Collection keywords are not presented in the list since quick access to them is available with [Mezzmo Movie Collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection).
+
+
+![keywords1](https://user-images.githubusercontent.com/63779136/216815277-d4a8b554-634c-4896-86ac-d34b2cb43651.jpg)
+
+ 
+Here I click on my favorite Science Fiction movies and the list of movies with the associated keywords are returned.  No creation of a smart playlist or navigating to Kodi tags is required.
+   
+![keywords2](https://user-images.githubusercontent.com/63779136/216815355-4c6b31ef-d3b4-453e-ad77-113d29c5c56d.jpg)
+
+Note that population of Mezzmo Keywords to select is done via the [background sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) process.  
+
+
 
 <br>
 
