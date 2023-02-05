@@ -1,4 +1,4 @@
-Last updated January 29, 2023
+Last updated February 5, 2023
 
 ### Mezzmo Kodi Addon Context Menu Additions
 
@@ -35,7 +35,7 @@ The Mezzmo Kodi Addon has the built-in capability to automatically start the add
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (Handled by Mezzmo Clear Bookmark below).  Another option for resetting the resume position with Mezzmo is to start the video and go to where you want in the file.  Mezzmo automatically picks up the correct resume position when you stop / pause a file or saves it every 30 seconds to Mezzmo while a video or music file is playing.   
 
 
-![item_context9](https://user-images.githubusercontent.com/63779136/215339053-67a5b70d-9680-48ad-be50-be32384328cd.jpg)
+![item_context10](https://user-images.githubusercontent.com/63779136/216815974-89686401-e69b-4164-b091-1bbbefcf9734.jpg)
 
 
 This Mezzmo context submenu will populate based upon certain conditions of the selected movie.  The watched status will be detected, along with trailers, moviesets and bookmarks. Depending on whether these exist will determine if the associated menu option is displayed.
@@ -45,6 +45,7 @@ This Mezzmo context submenu will populate based upon certain conditions of the s
 **Mezzmo Play Trailers**  - Selects which [movie trailer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) to view, if enabled in the Mezzmo Kodi [Addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view). <br> 
 **Mezzmo Movie Set** - If the selected item is a member of a movieset this will access the [Movieset Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) feature <br>
 **Mezzmo Movie Collection** - If the selected item is a member of a collection this will access the [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) feature <br>
+**Mezzmo Keywords** - Allows quick access to library [content with keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) without the need for smart playlists. <br> 
 **Mezzmo Clear Bookmark** - Clears Mezzmo and Kodi bookmark <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 
