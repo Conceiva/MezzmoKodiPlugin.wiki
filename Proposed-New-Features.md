@@ -1,4 +1,4 @@
-Last updated January 29, 2023
+Last updated February 5, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -23,7 +23,7 @@ The fast sync proposal would reduce the new content and bookmark / resume pointe
 ### Quick Play Proposal Overview
 
 Added August 4, 2022 <br>
-Under consideration for Q1 2023
+Updated February 5 2023 - **Functionality added as a subset of new feature, [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords). Added to v1.1.7.6 and v2.1.7.6**
 
 The concept of Quick Play is similar to other addons like Super Favorites and similar where you can play your most favorite videos (movies, TV episodes, home videos etc..) by opening the context menu from anywhere without the need for managing yet another addon.  It would be built into the Mezzmo Kodi addon as another feature.  I am initially thinking it would be driven by Mezzmo keywords (aka tags for Kodi) but with a special naming and via the Mezzmo Kodi Sync process it would sync to all Kodi clients.  The feature could be enabled or disabled via the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).  No manual syncing / copying of data for each Kodi client like with other solutions. A stretch option would be, in addition to the centrally driven Mezzmo keyword lists, to allow clients to also manage their own local Quick Play lists but they would be local to a client.  I am less inclined for this since it breaks the overall simplicity of the feature.
 
@@ -44,7 +44,7 @@ Clicking on the Mezzmo quick Play menu item will provide a listing of different 
 ![qplay3](https://user-images.githubusercontent.com/63779136/182800360-51f4c93a-c938-4ab4-8129-5749fd74c23a.jpg)
 
 
-Lastly, when you click on a group you will see all the movies you have tagged as Quick Play (i.e. your favorites0.  There are two possible options at this point, a simple list or a standard Kodi video listing with all the metadata.  The simple list is much easier to code vs. the full Kodi listing and I am wondering since these are your most favorite movies, is all of the metadata really necessary.  I am open to suggestions here but I am thinking most people know their favorites pretty well already.
+Lastly, when you click on a group you will see all the movies you have tagged as Quick Play (i.e. your favorites).  There are two possible options at this point, a simple list or a standard Kodi video listing with all the metadata.  The simple list is much easier to code vs. the full Kodi listing and I am wondering since these are your most favorite movies, is all of the metadata really necessary.  I am open to suggestions here but I am thinking most people know their favorites pretty well already.
 
 **Simple list option**
 
@@ -62,7 +62,7 @@ Lastly, when you click on a group you will see all the movies you have tagged as
 ### Mezzmo Movie Set
 
 Added August 28, 2022 <br>
-Updated January 26, 2023 - **New feature Added to v1.1.7.3 and v2.1.7.3**
+Updated January 26, 2023 - **[New feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) Added to v1.1.7.3 and v2.1.7.3**
 
 Mezzmo and the Mezzmo Kodi addon fully support [movie sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) automatically and if enabled in the [addons settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) they are synchronized to the Kodi database.  However accessing movie sets is different between GUI and native modes and can require multiple menu moves to get to displaying movie sets.  
 
