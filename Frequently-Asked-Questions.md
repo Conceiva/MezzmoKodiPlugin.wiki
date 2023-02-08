@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated February 3, 2023
+Last updated February 8, 2023
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -257,7 +257,7 @@ Last updated February 3, 2023
 **A.**  Mezzmo's built-in solution uses the following scrapers:  Movies:  [The Movie Database](https://www.themoviedb.org/) Television:  [The TVDB](https://thetvdb.com/)  Music:   [FreeDB](https://www.freedb.org)
 
 **Q.**  Can I continue to use Kodi [library nodes](https://kodi.wiki/view/Video_nodes) with the Mezzmo Kodi addon ? <br>
-**A. ** Yes.  Kodi library nodes are fully supported with a minor exception of paths.  With Mezzmo, the paths are owned and managed by Mezzmo and not seen by the Kodi client.  All other criteria should be supported.  Library nodes are a way to deflatten the Kodi database.  Before you go down the library nodes route, it is highly suggested that you explore the Mezzmo [library managemen](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library)t tools, which I believe are far superior, GUI based and are perfect for allowing you to design your library layout just how you want.  
+**A.**  Yes.  Kodi library nodes are fully supported with a minor exception of paths.  With Mezzmo, the paths are owned and managed by Mezzmo and not seen by the Kodi client.  All other criteria should be supported.  Library nodes are a way to deflatten the Kodi database.  Before you go down the library nodes route, it is highly suggested that you explore the Mezzmo [library managemen](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library)t tools, which I believe are far superior, GUI based and are perfect for allowing you to design your library layout just how you want.  
 
 **Q.** How can I clear the resume pointer and play count indicators on a partially watched file ? <br>
 **A.** The Mezzmo Kodi addon adds [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) items including a Mezzmo mark watched and Mezzmo mark unwatched option.  Just access the item context menu and click on Mezzmo Mark Unwatched.  This will clear the play counter and resume pointer.  
@@ -272,7 +272,7 @@ Last updated February 3, 2023
 **A.** Absolutely and the process is typically automatic.  No more managing complicated NFO files and other complex solutions.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) for more details on the easy way to do movie sets.  Beginning with versions 1.1.5.8 / 2.1.5.8 of the Mezzmo Kodi addon and higher native mode syncing of Kodi movie sets to the Mezzmo series information is supported when Kodi Native Mode Sync is enabled in the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).
 
 **Q.**  Can Mezzmo update my Kodi Tags ? <br>
-**A.**  Yes.  Beginning with versions 1.1.5.7 and 2.1.5.7 of the Mezzmo Kodi addon you can enable [a setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) that will sync [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#playlists-and-keywords) to Kodi Tags giving you an easy and centralized way of managing Kodi Tags across all clients.  The primary use here is with Kodi Native Mode.  Keywords with [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) are an easy way to manage content in the Mezzmo GUI mode of operation.
+**A.**  Yes.  Beginning with versions 1.1.5.7 and 2.1.5.7 of the Mezzmo Kodi addon you can enable [a setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) that will sync [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#playlists-and-keywords) to Kodi Tags giving you an easy and centralized way of managing Kodi Tags across all clients.  The primary use here is with Kodi Native Mode.  Keywords with [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) are an easy way to manage content in the Mezzmo GUI mode of operation.  The [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) feature pretty much eliminates the need for syncing Kodi tags from Mezzmo.    
 
 **Q.**  How does Mezzmo Kodi addon handle music videos ?  <br>
 **A.**  Kodi is limited to three main video category types, while Mezzmo has an unlimited number, including creating your own types.  Beginning with Mezzmo Kodi addon versions 2.1.6.9 and 1.1.6.9 a [native mode setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) was added to allow selecting how music videos are treated, either as movies or [music videos](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-music-video-view).  Note that some Kodi skins do not support music videos and a resync of the Kodi database from Mezzmo is required after changing the music video setting.  The default is to treat music videos as movies.    
