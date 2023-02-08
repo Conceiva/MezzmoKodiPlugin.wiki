@@ -1,5 +1,5 @@
 
-<br>Last updated February 7, 2023
+<br>Last updated February 8, 2023
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -252,7 +252,7 @@ Here I click on my favorite Science Fiction movies and the list of movies with t
 - Native mode syncing of Mezzmo keywords to [Kodi tags](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) is not required for the Mezzmo Keywords feature. <br>
 - Mezzmo Keywords support movies, music videos and TV Episodes  <br>
 
-**Mezzmo Keywords naming**
+### Mezzmo Keywords naming
 
 Beginning with Mezzmo Kodi addon versions 1.1.7.7 / 2.1.7.7 you can control on a keyword-by-keyword basis whether Mezzmo keywords sync to Kodi (assuming Kodi native tag syncing is enabled in the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode)) or are available in Mezzmo Keywords.  There could be scenarios where you want to use some keywords within Mezzmo itself for advanced Smart Playlists and similar and want to control whether they sync to Kodi tags or are in the Mezzmo Keywords quick access context menu.  The words **nosync** and **noview** control the behavior.  If a Mezzmo keyword contains nosync it will not sync to Kodi tags.  If it contains noview it will not appear in Mezzmo keywords.
 
