@@ -255,7 +255,7 @@ Here I click on my favorite Science Fiction movies and the list of movies with t
 
 ### Mezzmo Keywords naming
 
-Beginning with Mezzmo Kodi addon versions 1.1.7.7 / 2.1.7.7 you can control on a keyword-by-keyword basis whether Mezzmo keywords sync to Kodi (assuming Kodi native tag syncing is enabled in the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode)) or are available in Mezzmo Keywords.  There could be scenarios where you want to use some keywords within Mezzmo itself for advanced Smart Playlists and similar and want to control whether they sync to Kodi tags or are in the Mezzmo Keywords quick access context menu.  The words **nosync** and **noview** control the behavior.  If a Mezzmo keyword contains nosync it will not sync to Kodi tags.  If it contains noview it will not appear in Mezzmo keywords.
+Beginning with Mezzmo Kodi addon versions 1.1.7.7 / 2.1.7.7 you can control on a keyword-by-keyword basis whether Mezzmo keywords sync to Kodi (assuming Kodi native tag syncing is enabled in the [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode)) or are available in Mezzmo Keywords.  There could be scenarios where you want to use some keywords within Mezzmo itself for advanced Smart Playlists and similar but want to control whether they sync to Kodi tags or are in the Mezzmo Keywords quick access context menu.  The words **nosync** and **noview** control the behavior.  If a Mezzmo keyword contains nosync it will not sync to Kodi tags.  If it contains noview it will not appear in Mezzmo keywords.
 
 Here is a table of examples and the associated keyword handling:
 
