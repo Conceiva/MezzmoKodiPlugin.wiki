@@ -234,8 +234,7 @@ As mentioned above in the [Playlists and Keywords](https://github.com/Conceiva/M
 
 The Mezzmo Keywords feature is an additional context menu item, like Mezzmo Moviesets and Collections, which will provide a quick access listing of all Mezzmo keywords and when clicked with return a listing of library content that contains the selected keyword.  Now you don't even need to create a Smart Playlist if you were using the keywords in Mezzmo just to filter on favorite content.  Just add the keyword to your library content in Mezzmo and it is available in Mezzmo Keywords.  
 
-In this example I created a few Keywords for some movie favorites.  Note that keywords can be single words or groups of words.  They just need to be separated by a comma in the Mezzmo properties editor.  You will note that Mezzmo Movie Collection keywords are not presented in the list since quick access to them is available with [Mezzmo Movie Collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection).
-
+In this example I created a few Keywords for some movie favorites.  Note that keywords can be single words or groups of words.  They just need to be separated by a comma in the Mezzmo properties editor.  
 
 ![keywords1](https://user-images.githubusercontent.com/63779136/216815277-d4a8b554-634c-4896-86ac-d34b2cb43651.jpg)
 
@@ -251,6 +250,8 @@ Here I click on my favorite Science Fiction movies and the list of movies with t
 - Library media to keywords is immediate since the Mezzmo Keywords feature searches the Mezzmo server real time <br>
 - Native mode syncing of Mezzmo keywords to [Kodi tags](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) is not required for the Mezzmo Keywords feature. <br>
 - Mezzmo Keywords support movies, music videos and TV Episodes  <br>
+- Mezzmo Movie Collection keywords are not presented in Mezzmo Keywords since quick access is available with [Mezzmo Movie Collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection). <br>
+
 
 ### Mezzmo Keywords naming
 
