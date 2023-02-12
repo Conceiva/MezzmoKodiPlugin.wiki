@@ -1,5 +1,5 @@
 
-<br>Last updated February 8, 2023
+<br>Last updated February 12, 2023
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -206,7 +206,9 @@ Beginning with versions 1.1.7.3 and 2.1.7.3 of the Mezzmo Kodi addon an addition
 ### Mezzmo Movie Collection
 
 Beginning with versions 1.1.7.4 and 2.1.7.4 of the Mezzmo Kodi addon an additional context menu item called Mezzmo Movie Collection was added to allow quick access to all movies in a user defined movie collection.  Other solutions either don't support movie collections (sometimes called versions) or require complicated file naming conventions, folder structures and similar.  The Mezzmo Kodi Addon approach requires nothing complicated and is simply driven by Mezzmo keywords which contain the string ### in a keyword.  Movie collections can be different versions, 
-releases, formats or any other movie collection grouping you wish to define.  They don't need to have anything in common other than the same keyword containing ###.  
+releases, formats or any other movie collection grouping you wish to define.  They don't need to have anything in common other than the same keyword containing ###.
+
+Beginning with versions 1.1.7.8 / 2.1.7.8 collections can contain movies, music videos and TV episodes.  Syncing Mezzmo keywords to Kodi tags is no longer required in the Mezzmo Kodi [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) for Mezzmo Movie Collections to operate in both GUI and native modes.  Also collection keywords containing ### will not sync to Kodi tags if syncing keywords to Kodi tags is enabled. A nosync tag is no longer required for collection keywords.   
 
 In this example I have added the keyword ###Avengers to 2 movies with different formats leveraging Mezzmo's properties editor: 
 
@@ -220,7 +222,7 @@ The Mezzmo Movie Collection context menu items are available in both [GUI mode](
 
 **Mezzmo Movie Collection Notes:**
 
-- Mezzmo movie collection supports movies and music videos.  Episodes, music, photos etc. are not supported in collections <br>
+- Mezzmo movie collection supports movies, music videos and episodes. Music, photos etc. are supported in collections but do not have context menu quick access.<br>
 - All movies in a collection must have the same Mezzmo keyword which includes ### as part of the keyword <br>
 - The movie titles should be unique for each movie in a collection <br>
 - The ### can occur anywhere in the Mezzmo keyword but at the beginning is recommended <br>
@@ -263,8 +265,8 @@ Here is a table of examples and the associated keyword handling:
 | Mezzmo Keyword Example  |                       Mezzmo Keyword Results                             |
 |-------------------------|--------------------------------------------------------------------------|
 | My Movies               |  Syncs to Kodi tags and visible in Mezzmo Keywords feature               |
-| ###My Movies            |  Mezzmo collection, Syncs to Kodi tags not visible in Mezzmo Keywords    |
-| ###My Movies nosync     |  Mezzmo collection, no sync to Kodi tags not visible in Mezzmo Keywords  |
+| ###My Movies            |  Mezzmo collection no sync to Kodi tags not visible in Mezzmo Keywords   |
+| ###My Movies nosync     |  Mezzmo collection no sync to Kodi tags not visible in Mezzmo Keywords   |
 | My movies nosync        |  No sync to Kodi tags and visible in Mezzmo Keywords                     |
 | My movies noview        |  Syncs to Kodi tags not visible in Mezzmo Keywords                       |
 | My movies nosync noview |  No sync to Kodi tags not visible in Mezzmo Keywords                     |
