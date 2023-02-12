@@ -222,7 +222,7 @@ The Mezzmo Movie Collection context menu items are available in both [GUI mode](
 
 **Mezzmo Movie Collection Notes:**
 
-- Mezzmo movie collection supports movies, music videos and episodes. Music, photos etc. are supported in collections but do not have context menu quick access.<br>
+- Mezzmo movie collection supports movies, music videos and episodes. Music, photos etc. are not supported in collections.<br>
 - All movies in a collection must have the same Mezzmo keyword which includes ### as part of the keyword <br>
 - The movie titles should be unique for each movie in a collection <br>
 - The ### can occur anywhere in the Mezzmo keyword but at the beginning is recommended <br>
