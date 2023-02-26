@@ -179,7 +179,7 @@ Here is what the By Year active playlist looks like in the Mezzmo Kodi addon.  C
 
 ### Movie Sets
 
-Movie sets are extremely easy and generally automatic with Mezzmo.  When Mezzmo scrapes metadata for a movie it will attempt to identify if it is part of a movie set and will populate the series information.  If it doesn't populate it properly, you can easily do it manually.  Here's an example of a star Wars movie which Mezzmo populated.
+Movie sets are extremely easy and generally automatic with Mezzmo.  When Mezzmo scrapes metadata for a movie it will attempt to identify if it is part of a movie set and will populate the series information.  If it doesn't populate it properly, you can easily do it manually.  Here's an example of a Star Wars movie which Mezzmo populated.
 
 ![moviesets](https://user-images.githubusercontent.com/63779136/164950774-f7a7cf5b-1598-41bf-9523-2ee8548e5308.jpg)
 
