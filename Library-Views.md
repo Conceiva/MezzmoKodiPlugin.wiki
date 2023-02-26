@@ -1,4 +1,4 @@
-Last updated November 3, 2022
+Last updated February 26, 2023
 
 Here are some various views of a library in Mezzmo and in Kodi with the Mezzmo Kodi addon.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.   There are also a rich set of playlist builders including [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) and [Active Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#active-playlists).  These allow you to build your own specific playlists based upon a powerful set of database query tools.  In addition you can customize the sorting order of titles, add keywords for creating your own centralized favorites, customize how your [titles appear](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#display-titles) in Kodi and much more.  See the [Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
 
@@ -44,7 +44,16 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 
 ### Kodi Picture view
 
-![pictures1](https://user-images.githubusercontent.com/63779136/164233179-bddd0a79-50a2-4f33-8a53-511f0b69a366.jpg)
+![pictures2](https://user-images.githubusercontent.com/63779136/221387097-bc5f2426-ffd5-440f-9cd7-6e6ce81e033d.jpg)
+
+**Slideshow** - Displays entire picture playlist as a slideshow with the [Picture Slideshow Pause setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) if [automatic slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) is enabled <br>
+**Slideshow - Continuous** - Same as Slideshow except continuous playback in a loop until stopped  <br>
+**Pictures Normal Delay** - Displays individual pictures for length of time in the [Picture Slideshow Pause setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) <br>
+**Pictures Extended Delay** - Same as Pictures Normal Delay except the view time is 3X longer <br>
+
+Cancelling out allows individually selection of pictures to display with no timers or slideshows.
+
+<br>
 
 
 ### Mezzmo Web views
