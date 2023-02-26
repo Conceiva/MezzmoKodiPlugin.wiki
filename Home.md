@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated February 5, 2023
+Updated February 26, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -29,6 +29,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 <br>
 
 **Major New Features**
+
+Versions 1.1.8.0 / 2.1.8.0 add a [continuous loop](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) playback option to the automatic slideshow viewer for pictures.  Now you can select a single slideshow of your picture playlist or continuous playback until stopped.
 
 [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) feature is an additional context menu item, like Mezzmo Moviesets and Collections, which will provide a quick access listing of all Mezzmo keywords (Kodi tags) and when clicked with return a listing of library content that contains the selected keyword. Now you don't even need to create a Smart Playlist if you were using the keywords in Mezzmo just to filter on favorite content. Just add the keywords to your library content in Mezzmo and it is automatically available in Mezzmo Keywords.  This is an innovative, quick and easy way to access your favorite content.
 
@@ -71,7 +73,7 @@ You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/w
 - Default [view modes](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) for Movies, TV Shows and others
 - [Native](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) Kodi and addon [GUI](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views) viewing modes 
 - Play music with a [resume playback](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#music-item-context-menu-additions) capability
-- View Photos manually or with the built-in [slideshow](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) viewer
+- View Photos manually or with the built-in [slideshow](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) viewer including continuous loop option
 - Comprehensive [parental controls](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#parental-controls)
 - Movie [trailer previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) with up to 20 trailers
 - [User selection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) for syncing music videos as Kodi movies or [music videos](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-music-video-view) 
