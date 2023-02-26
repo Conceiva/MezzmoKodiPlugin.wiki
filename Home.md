@@ -30,7 +30,7 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features**
 
-Versions 1.1.8.0 / 2.1.8.0 add a [continuous loop](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) playback option to the automatic slideshow viewer for pictures.  Now you can select a single slideshow of your picture playlist or continuous playback until stopped.
+Versions 1.1.8.0 / 2.1.8.0 add a [continuous loop](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) playback option to the automatic slideshow viewer for pictures.  Now you can select a single slideshow of your picture playlist or continuous playback until stopped.  This feature will support slideshows of up to 1,000 images.
 
 [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) feature is an additional context menu item, like Mezzmo Moviesets and Collections, which will provide a quick access listing of all Mezzmo keywords (Kodi tags) and when clicked with return a listing of library content that contains the selected keyword. Now you don't even need to create a Smart Playlist if you were using the keywords in Mezzmo just to filter on favorite content. Just add the keywords to your library content in Mezzmo and it is automatically available in Mezzmo Keywords.  This is an innovative, quick and easy way to access your favorite content.
 
