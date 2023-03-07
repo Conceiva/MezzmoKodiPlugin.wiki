@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated February 26, 2023
+Updated March 7, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -53,15 +53,15 @@ You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/w
 - [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19 and 20](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity and [seamless upgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
 - Kodi clients **do not** need to be on the same version.  You can mix versions 18,19 and 20.  
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
-- Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) between other devices through the Mezzmo server
+- Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) / Watched statuses between other devices through the Mezzmo server
 - Automatic backup of resume points every 30 seconds while media is playing
 - Full [data exporting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) of Kodi video database tables and Mezzmo addon data
 - Shows media in the sort order from the server
 - More metadata than standard UPnP view with support for most [UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support)
 - Automatic Mezzmo and Kodi database synchronization using a background process with up to 5 [custom views](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync)
-- [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#automatic-discovery) of new library content
+- [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#automatic-discovery) of new library content with a powerful built-in metadata and artwork scraper
 - Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#deleting-content) of Kodi library content
-- Automatic detection of [duplicate](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library/_edit#duplicate-library-content) library content
+- Automatic detection of [duplicate](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library/_edit#duplicate-library-content) library content 
 - Automatic support for [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) with [Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) context menus
 - Flexible user definable [movie collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) with quick context menu access
 - Automatically stop paused playback [user selectable](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) timer
