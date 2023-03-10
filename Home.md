@@ -24,13 +24,13 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 **Upcoming New Features**
 
+**Initial testing for Kodi 21, Omega, has begun.** A minor update of the Mezzmo Kodi addon will be released soon to provide support for Omega.
+
 The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  A [Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#fast-sync-proposal) proposal has been added recently to speed up native mode sync times between Mezzmo and Kodi.  The enhanced [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-set) and [Movie Versions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-versions) features were planned for Q1 2023 and have been delivered..
 
 <br>
 
 **Major New Features**
-
-Initial testing for Kodi 21, Omega, has begun.  A minor update of the Mezzmo Kodi addon will be released soon to provide support for Omega.
 
 Versions 1.1.8.0 / 2.1.8.0 add a [continuous loop](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) playback option to the automatic slideshow viewer for pictures.  Now you can select a single slideshow of your picture playlist or continuous playback until stopped.  This feature will support slideshows of up to 1,000 images.
 
