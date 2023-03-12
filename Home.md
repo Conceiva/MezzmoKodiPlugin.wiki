@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated March 9, 2023
+Updated March 12, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -24,7 +24,7 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 **Upcoming New Features**
 
-**Initial testing for Kodi 21, Omega, has begun.** A minor update of the Mezzmo Kodi addon will be released soon to provide support for Omega.
+**Kodi Mezzo addon v2.1.8.2 has been released to provide initial support for Initial testing for Kodi 21, Omega, development releases**
 
 The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  
 
