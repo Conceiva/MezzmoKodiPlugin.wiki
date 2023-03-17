@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated February 16, 2023
+Last updated March 17, 2023
 
 ### Timers & Servers
 
@@ -43,7 +43,7 @@ Last updated February 16, 2023
 
 The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of your Kodi native mode experience.
 
-![addon_settings16](https://user-images.githubusercontent.com/63779136/199855767-651b97dd-aa78-4600-ae9a-bc3a3c6a5161.jpg)
+![addon_settings17](https://user-images.githubusercontent.com/63779136/225936101-4293f4d3-5388-432c-845f-7260144e77d9.jpg)
 
 
 **Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata, movie sets and similar in native mode operation.  Default is disabled.  With Mezzmo Kodi addon version 2.1.6.4 and higher along with Kodi 20 (Nexus) or higher this setting also enables the Mezzmo [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) in native mode.  With Kodi 19 and lower the context menu is always enabled. (See note 1) <br>
@@ -52,6 +52,7 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 **Native Mode TV Show Actors** - Enables listing of all TV Show actors in native skin mode.   Default is disabled. (See note 1) <br>
 **Sync Kodi Tags From Mezzmo** - Enable for native Kodi mode to sync Mezzmo keywords to Kodi tags.  Default is disabled. (See note 1 and note 2) <br>
 **Kodi Music Video Sync** - Enable to sync Mezzmo category music video as Kodi music videos otherwise they will sync as movies.  Default is disabled.  (See note 1 and note 3)  <br>
+**Kodi Director / Writer Sync** - Enabled to sync Kodi director_link and writer_link tables to Mezzmo for Kodi skins which leverage this feature.  Enabling this may cause movies and TV episodes to appear in actor searchers where the selected actor is the director when using the Kodi information window actor search. This is skin dependent.  Default is disabled (See note 1) <br>
 **Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.   <br>
 
 **Note 1** - When enabling these settings a full sync cycle is needed for the Kodi database to update for additional native mode capabilities. <br>
