@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated March 12, 2023
+Updated March 17, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -34,6 +34,8 @@ A [Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Fea
 
 **Major New Features**
 
+Versions 1.1.8.3 / 2.1.8.3 [add the option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) to sync Kodi director_link and writer_link tables to Mezzmo.  This will allow skins which have this feature to leverage director / writer searches in native mode operation.
+
 Versions 1.1.8.0 / 2.1.8.0 add a [continuous loop](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) playback option to the automatic slideshow viewer for pictures.  Now you can select a single slideshow of your picture playlist or continuous playback until stopped.  This feature will support slideshows of up to 1,000 images.
 
 [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) feature is an additional context menu item, like Mezzmo Moviesets and Collections, which will provide a quick access listing of all Mezzmo keywords (Kodi tags) and when clicked with return a listing of library content that contains the selected keyword. Now you don't even need to create a Smart Playlist if you were using the keywords in Mezzmo just to filter on favorite content. Just add the keywords to your library content in Mezzmo and it is automatically available in Mezzmo Keywords.  This is an innovative, quick and easy way to access your favorite content.
@@ -45,10 +47,6 @@ The Mezzmo Kodi addon has long supported moviesets automatically.  [Movieset Qui
 You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) which are not responding or no longer on your network from the server listing.  Previously a Refresh was required and rediscovering all servers on your network.
 
 [Native Kodi Music Videos](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-music-video-view) are now supported.  A Mezzmo Kodi [Addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) now allows selecting whether Mezzmo music videos are synchronized with Kodi as movies or music videos.  The default is movies and not all Kodi skins may support music videos but now you can choose how you would like music videos to be handled.
-
-[Mezzmo Selective Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) now allows you to define up to 5 different views of your Mezzmo library which can be individually synchronized across Kodi profiles or devices all with a simple centralized management approach.  I believe this is another unique features which sets the Mezzmo Kodi addon apart from other Kodi library sharing solutions. 
-
-[Immediate Full Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#immediate-full-sync) is a new feature which allows you to perform a full synchronization of your Kodi database to Mezzmo (whether selective or full) on-the-fly.  The process is very fast on most systems, even with large libraries.  You will see a [status bar](https://user-images.githubusercontent.com/63779136/188414836-4e12560d-49ca-461f-ba9f-aded0178d9d2.jpg) showing the progress with an option to opt out and let the process continue in the background. 
 
 
 ***
