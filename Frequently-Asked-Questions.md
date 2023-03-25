@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated February 8, 2023
+Last updated March 25, 2023
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -243,6 +243,12 @@ Last updated February 8, 2023
 
 **Q.** Can I use NFO or external metadata sources with Mezzmo and the Mezzmo Kodi addon ?   <br>
 **A.** Yes, Mezzmo supports a wide range of external metadata sources.  See [here](http://www.mezzmo.com/wiki/doku.php?id=supported_external_metadata_files) for the complete list. The Mezzmo Kodi addon will accept metadata from the Mezzmo server and write it to the Kodi database.  You no longer need to worry about getting metadata into the Kodi database.  That is automatic.  Mezzmo has a wide range of options for metadata retrieval including specific file naming for artwork and metadata.  See [here](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings&s[]=poster) for complete details. You can use the Mezzmo Kodi addon [CSV export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) utility to do metadata reporting.
+
+**Q.**  Will Mezzmo import my play counters and resume points from my Kodi NFO files so I don't lose them ? <br>
+**A.**  Yes, beginning with Mezzmo version 6.0.7.17, Mezzmo will import play counters and resume points / bookmarks into Mezzmo and then resync them back to Kodi via the Mezzmo Kodi addon sync processes.  <br>
+
+**Q.** Kodi's video database backup utility places a bunch of NFO files in my media folders.  Does the Mezzmo Kodi addon eliminate them to keep my video folders and filesystem cleaner ? <br>  
+**A.** Yes, Mezzmo and the Mezzmo Kodi addon do not need those NFO files other than for an initial Mezzmo library import of your Kodi data.  If your Kodi library isn't as clean as you'd like you can eliminate them altogether and allow Mezzmo premium scrapers to rescrape your Kodi library. After your library setup is complete Mezzmo has its own, far superior, [backup and restore capability](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#backup-and-restore).   <br>
 
 **Q.**  How do I configure my Kodi scrapers with Mezzmo ?  <br>
 **A.**  You don't.  With the Mezzmo Kodi addon and Mezzmo all metadata scraping is done by Mezzmo's premiere scraping solution.  You no longer touch or mess with Kodi scrapers. With NFO files you can use whatever metadata tools you'd like and have Mezzmo import the NFO file information.
