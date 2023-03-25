@@ -28,7 +28,8 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  
 
-A [Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#fast-sync-proposal) proposal has been added recently to speed up native mode sync times between Mezzmo and Kodi.  The enhanced [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-set) and [Movie Versions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-versions) features were planned for Q1 2023 and have been delivered..
+A [Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#fast-sync-proposal) proposal has been added recently to speed up native mode sync times between Mezzmo and Kodi.  <br> 
+The enhanced [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-set) and [Movie Versions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-versions) features were planned for Q1 2023 and have been delivered..
 
 <br>
 
