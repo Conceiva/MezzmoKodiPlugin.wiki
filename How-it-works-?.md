@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated January 1, 2023
+Updated March 27, 2023
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -73,6 +73,7 @@ The synchronization process has three modes of operation:
 
 **Recommendation:** While the overall sync processing can sound confusing at first, like almost everything in the Mezzmo Kodi addon there is an easy button.  I recommend keeping the Auto Background Sync setting enabled in [Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) and it will handle everything automatically.  
 
+
 **Full Sync interim notification**
 
 ![sync1-1](https://user-images.githubusercontent.com/63779136/188414836-4e12560d-49ca-461f-ba9f-aded0178d9d2.jpg)
@@ -81,6 +82,16 @@ The synchronization process has three modes of operation:
 **Full Sync completion notification**
     
 ![sync2-1](https://user-images.githubusercontent.com/63779136/188415185-b1f3442a-b650-41ef-be50-a19a6de39649.jpg)
+
+<br>
+
+**Mezzmo Background Sync Logging**
+
+All background sync logging is logged to the [Kodi.log](https://user-images.githubusercontent.com/63779136/228009537-a12899e7-5267-494f-86e5-607b9e031eda.jpg) file and to the Mezzmo Kodi addon [logging utility](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics)logging utility, for easy searching and CSV exporting.
+
+![sync5](https://user-images.githubusercontent.com/63779136/228009028-6bd40f99-849b-48ea-a4c8-ad5cb8184aa3.jpg)
+
+
 
 <br>
 
