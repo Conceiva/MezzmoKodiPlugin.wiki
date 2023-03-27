@@ -87,7 +87,7 @@ The synchronization process has three modes of operation:
 
 **Mezzmo Background Sync Logging**
 
-All background sync logging is logged to the [Kodi.log](https://user-images.githubusercontent.com/63779136/228009537-a12899e7-5267-494f-86e5-607b9e031eda.jpg) file and to the Mezzmo Kodi addon [logging utility](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics)logging utility, for easy searching and CSV exporting.
+All sync logging (background and on demand ) are logged to the [Kodi.log](https://user-images.githubusercontent.com/63779136/228009537-a12899e7-5267-494f-86e5-607b9e031eda.jpg) file and to the Mezzmo Kodi addon [logging utility](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics)logging utility, for easy searching and CSV exporting.
 
 ![sync5](https://user-images.githubusercontent.com/63779136/228009028-6bd40f99-849b-48ea-a4c8-ad5cb8184aa3.jpg)
 
