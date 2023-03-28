@@ -79,7 +79,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | Share resume points    |       Yes        | See note 2         |
 | Parental Controls      |       Yes        |       Yes          |
 | Kodi - Mezzmo DB sync  |       Yes        |       Yes          |
-| Mezzmo selective sync  |        No        |       Yes          |
+| Mezzmo selective sync  |       N/A        |       Yes          |
 | Autostart playlist     |       Yes        |       N/A          |
 | Smart playlists        |       Yes        | See note 1         |
 | Active playlists       |       Yes        | See note 1         |
