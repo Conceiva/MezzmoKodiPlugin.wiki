@@ -10,8 +10,8 @@ Last updated March 17, 2023
 **Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. Default is 0 seconds. <br>
 **Picture Slideshow Pause** - Adjust slideshow pause between photos / images 2-20 secs.  Default is 3 seconds.<br>
 **Mezzmo Server Timeout** - Mezzmo server response timeout value.  Default is 60 seconds. <br>
-**Other uPNP Server Timeout** - non-Mezzmo uPNP server response timeout value.  Default is 60 seconds. <br>
-**Server Search Time** - Mezzmo addon new uPNP server discovery timeout value.  Default is 5 seconds. <br>
+**Other UPnP Server Timeout** - non-Mezzmo UPnP server response timeout value.  Default is 60 seconds. <br>
+**Server Search Time** - Mezzmo addon new UPnP server discovery timeout value.  Default is 5 seconds. <br>
 **Pause Autostop** - Automatically stop paused video / music in minutes.  0 = never automatically stop paused playback.  <br>
 **Select Mezzmo Sync Server** - Select and view Mezzmo server to sync with Kodi.  If only one Mezzmo server is found it will be selected automatically. <br>
 <br>
@@ -68,7 +68,7 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 ![addon_settings15](https://user-images.githubusercontent.com/63779136/192089499-2f5941a7-8e9b-43a5-a912-c57d009aedb9.jpg)
 
 
-**Only Show Mezzmo Servers** - The Mezzmo addon works with many other uPNP servers.  Disabling this will display all uPNP servers found.  Default is enabled. <br>
+**Only Show Mezzmo Servers** - The Mezzmo addon works with many other UPnP servers.  Disabling this will display all UPnP servers found.  Default is enabled. <br>
 **Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
 **Automatic Slideshow Viewer** - Enable slideshow viewer when browsing pictures.  When enabled [a prompt](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) will be displayed asking if the pictures should be shown using a slideshow viewer.  Default is enabled. <br>
 **Multiple Trailer Count** - Sets the number of trailers to display when accessed via the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers).  0 is disabled, 10 is default and 20 is maximum. <br>
@@ -90,12 +90,12 @@ Searches can be initiated from the [context menu](https://github.com/Conceiva/Me
 
 ### Diagnostics
 
-Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and uPNP servers.  This avoids putting Kodi into debug mode to gather this information.
+Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and UPnP servers.  This avoids putting Kodi into debug mode to gather this information.
 
 ![addon_settings14](https://user-images.githubusercontent.com/63779136/183397991-8b704c0c-bc72-4fef-85f6-2dac7d58cb82.jpg)
 
 **Mezzmo Server Response Logging** - Enables logging a specific number of Mezzmo server responses before automatically disabling.  Default is disabled. Maximum is 25.<br>
-**uPNP Server Response Logging** - Enables logging a specific number of uPNP server responses before automatically disabling.  Default is disabled. Maximum is 25.
+**UPnP Server Response Logging** - Enables logging a specific number of UPnP server responses before automatically disabling.  Default is disabled. Maximum is 25.
 
 <br>
 <br>
