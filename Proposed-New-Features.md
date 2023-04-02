@@ -19,6 +19,7 @@ The Mezzmo Kodi addon was originally designed for GUI mode operation with syncin
 
 The fast sync proposal would reduce the new content and bookmark / resume pointer sync time for native mode to 60 seconds or less.  The fast sync option will check the Mezzmo server once a minute for new library content or bookmark / resume pointer changes and sync them to the Kodi database.  The hourly and daily sync processes would continue to operate as normal but this fast sync feature would get Kodi sync for native mode to near real time.  **Mezzmo has added support for this with a patch to version 6.0.7.14 and higher.  Addon development for this feature has begun, including the ability to detect the version of the Mezzmo server the addon is syncing with.**
 
+<br>
 
 ### Quick Play Proposal Overview
 
