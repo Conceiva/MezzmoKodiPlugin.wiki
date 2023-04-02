@@ -1,4 +1,4 @@
-Last updated February 5, 2023
+Last updated April 2, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -13,11 +13,11 @@ Jeff
 ### Fast Sync Proposal
 
 Added December 31, 2022 <br>
-Planned for Q1 2023
+Planned for Q2 2023
 
 The Mezzmo Kodi addon was originally designed for GUI mode operation with syncing to Kodi added later to take advantage of Kodi's ability to display actor information and perform quick searches.  Improvements for native mode support for Kodi, was added in 2022 beginning with versions 1.1.5.5 and 2.1.5.5 .  However, due to the current [sync design](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) the sync process runs hourly which means that native mode users can see a delay syncing new Mezzmo content and bookmark / resume pointer changes of up to an hour in Kodi.  GUI mode users see it all real time because GUI mode reads from the Mezzmo server directly whereas native mode reads from the Kodi database.  
 
-The fast sync proposal would reduce the new content and bookmark / resume pointer sync time for native mode to 60 seconds or less.  The fast sync option will check the Mezzmo server once a minute for new library content or bookmark / resume pointer changes and sync them to the Kodi database.  The hourly and daily sync processes would continue to operate as normal but this fast sync feature would get Kodi sync for native mode to near real time.
+The fast sync proposal would reduce the new content and bookmark / resume pointer sync time for native mode to 60 seconds or less.  The fast sync option will check the Mezzmo server once a minute for new library content or bookmark / resume pointer changes and sync them to the Kodi database.  The hourly and daily sync processes would continue to operate as normal but this fast sync feature would get Kodi sync for native mode to near real time.  **Mezzmo has added support for this with a patch to version 6.0.7.14 and higher.  Addon development for this feature has begun, including the ability to detect the version of the Mezzmo server the addon is syncing with.**
 
 
 ### Quick Play Proposal Overview
