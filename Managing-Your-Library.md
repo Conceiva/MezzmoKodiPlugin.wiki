@@ -1,5 +1,5 @@
 
-<br>Last updated February 12, 2023
+<br>Last updated April 2, 2023
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -198,14 +198,14 @@ Movie sets are also supported in native mode.  When Kodi Native Mode Sync is ena
 
 ### Movieset Quick Access
 
-Beginning with versions 1.1.7.3 and 2.1.7.3 of the Mezzmo Kodi addon an additional context menu item called Mezzmo Movie Set was added to allow quick access to all movies in a movieset.  Support for this feature works in both [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) and [Native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) operation.  Now with a simple click you can retrieve all movies in a movie set.  
+Beginning with versions 1.1.7.3 and 2.1.7.3 of the Mezzmo Kodi addon an additional [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) item called Mezzmo Movie Set was added to allow quick access to all movies in a movieset.  Support for this feature works in both [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) and [Native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) operation.  Now with a simple click you can retrieve all movies in a movie set.  
 
 ![moviesets5](https://user-images.githubusercontent.com/63779136/214609617-ed516856-d946-4751-a3f2-6a81ad888c34.jpg)
 
 
 ### Mezzmo Movie Collection
 
-Beginning with versions 1.1.7.4 and 2.1.7.4 of the Mezzmo Kodi addon an additional context menu item called Mezzmo Movie Collection was added to allow quick access to all movies in a user defined movie collection.  Other solutions either don't support movie collections (sometimes called versions) or require complicated file naming conventions, folder structures and similar.  The Mezzmo Kodi Addon approach requires nothing complicated and is simply driven by Mezzmo keywords which contain the string ### in a keyword.  Movie collections can be different versions, 
+Beginning with versions 1.1.7.4 and 2.1.7.4 of the Mezzmo Kodi addon an additional [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) item called Mezzmo Movie Collection was added to allow quick access to all movies in a user defined movie collection.  Other solutions either don't support movie collections (sometimes called versions) or require complicated file naming conventions, folder structures and similar.  The Mezzmo Kodi Addon approach requires nothing complicated and is simply driven by Mezzmo keywords which contain the string ### in a keyword.  Movie collections can be different versions, 
 releases, formats or any other movie collection grouping you wish to define.  They don't need to have anything in common other than the same keyword containing ###.
 
 Beginning with versions 1.1.7.8 / 2.1.7.8 collections can contain movies, music videos and TV episodes.  Syncing Mezzmo keywords to Kodi tags is no longer required in the Mezzmo Kodi [addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) for Mezzmo Movie Collections to operate in both GUI and native modes.  Also collection keywords containing ### will not sync to Kodi tags if syncing keywords to Kodi tags is enabled. A nosync tag is no longer required for collection keywords.   
