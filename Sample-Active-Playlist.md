@@ -19,3 +19,10 @@ Album view
 Track view
 
 ![active_rock6](https://user-images.githubusercontent.com/63779136/229529913-6b275901-ff70-427d-a8e9-f06e8de66cf6.jpg)
+
+Mezzmo inserting track numbers with Display Title feature
+
+![active_rock7](https://user-images.githubusercontent.com/63779136/229539796-e55b2b03-6acf-4ce9-82e1-b366c22219f0.jpg)
+
+
+
