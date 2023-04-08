@@ -19,7 +19,7 @@ Mezzmo movie previews is a feature which would give you a movie theater like exp
   
 ![movie_previews1](https://user-images.githubusercontent.com/63779136/230713576-e024c083-d9cb-41d7-acdb-1db5fedfa786.jpg)
 
-**Potential options:**
+**Potential settings options:**
 * Number of previews to play (1-10)
 * Previews from the year the movie was released to recreate the original movie experience
 * Previews from the current year with a playcount of 0 in your library for a modern previews experience of unwatched movies
