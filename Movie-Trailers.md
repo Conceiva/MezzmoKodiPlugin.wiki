@@ -48,6 +48,8 @@ If you decide to run local trailers and want to have You Tube trailers for the M
 
 [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki) is a tool designed to help you manage the [local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers) capabilities of Mezzmo. This tool communicates with your Mezzmo server, determines which movies have local trailers, downloads missing local trailers and will update the Mezzmo database with new local trailers. Powerful Kodi addons like the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) will then sync the new trailer information to all Kodi clients via its [sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync).
 
+[Click here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/How-it-works-%3F) to find out more about how it works.
+
 **Key Features**
 
 * Read current You Tube movie trailer information from the Mezzmo database
