@@ -1,4 +1,4 @@
-Last updated April 8, 2023
+Last updated April 30, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -13,14 +13,14 @@ Jeff
 ### Mezzmo Movie Previews
 
 Added April 8, 2022 <br>
-Planned for Q2 2023
+Updated April 30, 2023 - **New feature [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) added to v1.1.8.7 and v2.1.8.7**
 
 Mezzmo movie previews is a feature which would give you a movie theater like experience where you can play up to a selected number of movie previews / trailers before playing the main movie.  It would leverage the Mezzmo Kodi Addon [Local Movie Trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers) feature, be launched by the context menu and have a few option settings.
   
 ![movie_previews1](https://user-images.githubusercontent.com/63779136/230713576-e024c083-d9cb-41d7-acdb-1db5fedfa786.jpg)
 
 **Potential settings options:**
-* Number of previews to play (1-10)
+* Number of previews to play (1-6)
 * Previews from the year the movie was released to recreate the original movie experience
 * Previews from the current year with a playcount of 0 in your library for a modern previews experience of unwatched movies
    
