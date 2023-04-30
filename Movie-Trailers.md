@@ -1,4 +1,4 @@
-Last updated April 28, 2023
+Last updated April 30, 2023
 
 Mezzmo locates movie trailers as part of its metadata scraping process.  The Mezzmo Kodi addon provides single trailers to the Kodi video information screen for playback.  In addition the Mezzmo Kodi addon adds support for displaying and playing up to 20 trailers per movie.  These additional trailers are gathered as part of the Mezzmo Kodi addon sync process.  Support for multiple trailers is enabled via the Mezzmo [Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) options.  There are 3 options, 0, 10 and 20.  0 is disabled and the default is 10.  If the setting is 0 single movie trailers will still be available via the video information view.  Note that no other You Tube addons or similar are required for Mezzmo movie trailers.  This continues with the theme of no other dependencies.
 
@@ -78,6 +78,25 @@ If you decide to run local trailers and want to have You Tube trailers for the M
 * User ability to clear trailer information by movie name or database number 
 
 
+### Mezzmo Movie Previews
+
+Mezzmo Movie Previews is a feature that is available with versions 2.1.8.7 / 2.1.8.7 and higher that is designed to provide a theater like experience with your Mezzmo / Kodi library.  It is accessed via the normal Mezzmo context menu:
+
+![item_context11](https://user-images.githubusercontent.com/63779136/235358453-c8d70ec9-dd13-4df2-ab3c-b10b7590441f.jpg)
+
+When launched the Mezzmo Movie Previews feature will play movie trailers prior to the movie you selected, to simulate a theater like experience.  You have full control of which trailers, how many and more are played with the [Trailer Addon Settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki).  It is highly suggested to use local trailers with the [Prefer Local Trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) feature and use the [Mezzmo Trailer Checker](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-trailer-checker) to help manage your Mezzmo / Kodi trailers. 
+
+**Key features of Mezzmo Movie Previews**
+
+* Number of previews to play (1-6)
+* Option to prefer local trailers to only play local high quality trailers vs. You Tube
+* Previews from the year the movie was released to recreate the original movie experience
+* Previews from the current year with a playcount of 0 in your library for a modern previews experience of unwatched movies
+* Specific trailers will only be played once a day to avoid repeating
+* Automatic start of the main feature movie after the previews
+* Available in both native and GUI modes
+
+ 
 
 <br>
 <br>
