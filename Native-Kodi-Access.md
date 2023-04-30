@@ -1,4 +1,4 @@
-Last updated February 5, 2023 
+Last updated April 30, 2023 
 
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other uPNP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other uPNP](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) server content is accessible via the addon GUI mode. 
 
@@ -74,6 +74,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | Set / Clear playcount  |       Yes        |       Yes          |
 | Paused autopstop       |       Yes        |       Yes          |
 | Movie Trailers         |       Yes        |       Yes          |
+| Mezzmo Movie Previews  |       Yes        |       Yes          |
 | Movieset Quick View    |       Yes        |       Yes          |
 | Mezzmo Movie Collection|       Yes        |       Yes          |
 | Share resume points    |       Yes        | See note 2         |
