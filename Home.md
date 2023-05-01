@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated April 8, 2023
+Updated May 1, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -28,14 +28,14 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  
 
-A [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-previews) proposal has recently been added to provide a movie theater like experience by playing previews before your main movie.
-
 A [Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#fast-sync-proposal) proposal has been added recently to speed up native mode sync times between Mezzmo and Kodi.  <br> 
 The enhanced [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-set) and [Movie Versions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#mezzmo-movie-versions) features were planned for Q1 2023 and have been delivered..
 
 <br>
 
 **Major New Features**
+
+Version 1.1.8.7 / 2.1.8.7 added a major new feature, [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) to provide a theater like experience by playing a predefined set of movie trailers prior to the main feature.  The previews can be from the current year or the year the movie was released.  The main feature automatically starts after the previews, just like at the movies. 
 
 Versions 1.1.8.3 / 2.1.8.3 [add the option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) to sync Kodi director_link and writer_link tables to Mezzmo.  This will allow skins which have this feature to leverage director / writer searches in native mode operation.
 
