@@ -1,4 +1,4 @@
-Last updated December 17, 2022
+Last updated May 12, 2023
 
 ## Mezzmo Kodi Addon Installation, Updates and Support
 
@@ -55,7 +55,8 @@ If your server is not listed you can try hitting Refresh and letting it try agai
 
 Once you enter the IP address you will choose which server type you are adding.
 
-![connections5](https://user-images.githubusercontent.com/63779136/177753732-f541fbe2-7561-4ae2-b750-18455da51c2e.jpg)
+![connections8](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/da0750aa-fef6-4947-a7db-32dcfd83e3c0)
+
 
 Lastly, you will be prompted for the server port number.  The default port, based upon the server type you selected will be presented.  You can change it or stay with the default, if you didn't change it on your server.
 
