@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated March 25, 2023
+Last updated May 14, 2023
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -19,11 +19,17 @@ Last updated March 25, 2023
 **Q.** What about Kodi v20 (Nexus) ? <br>
 **A.** The Mezzmo Kodi addon fully supports Kodi v20 (Nexus) using the [Kodi 19+ version](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) 2.1.6.3 and higher of the addon.
 
+**Q.** And what about Kodi v21 (Nexus) ? <br>
+**A.** The Mezzmo Kodi addon fully supports Kodi v21 (Omega) using the [Kodi 19+ version](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) 2.1.8.2 and higher of the addon.
+
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
 
 **Q.**  How do I upgrade Kodi with the Mezzmo Kodi addon ? <br>
-**A.**  With normal Kodi installations maintaining your Kodi library across upgrades can sometimes be very difficult and complicated (i.e. Kodi 18 to 19) including database exports, imports, piles of NFO files and more.  With the Mezzmo Kodi addon you simply need to have the proper version of the addon for the version of Kodi you are running.  Everything else is automatic and taken care of by the addon, including syncing your library, maintaining artwork, retaining watched statuses and bookmarks.  This is a much simpler approach to managing Kodi.  Worst case scenario is that you might have to reset your Mezzmo Kodi addon settings, if they got deleted during the upgrade.  Typically they don't unless you completely blow away Kodi and all its settings.  For additional information [see here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-upgrades).   
+**A.**  With normal Kodi installations maintaining your Kodi library across upgrades can sometimes be very difficult and complicated (i.e. Kodi 18 to 19) including database exports, imports, piles of NFO files and more.  With the Mezzmo Kodi addon you simply need to have the proper version of the addon for the version of Kodi you are running.  Everything else is automatic and taken care of by the addon, including syncing your library, maintaining artwork, retaining watched statuses and bookmarks.  This is a much simpler approach to managing Kodi.  Worst case scenario is that you might have to reset your Mezzmo Kodi addon settings, if they got deleted during the upgrade.  Typically they don't unless you completely blow away Kodi and all its settings.  For additional information [see here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-upgrades).  
+
+**Q.** What about downgrading, how hard is it with the Mezzmo Kodi addon ? <br>
+**A.** Downgrading Kodi with the Mezzmo Kodi addon is no more difficult than upgrading.  Once you have completed the Kodi downgrade just make sure you have the right version of the Mezzmo Kodi addon installed and it will take care of the rest automatically.  I would suggest you do force a manual sync of Kodi to Mezzmo via the Kodi DB Clear Mezzmo data on startup [setting option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) but it isn't required.  A manual sync would just speeds up the full database background synchronization process. 
 
 **Q.** Does the Mezzmo Kodi addon require Internet connectivity ? <br>
 **A.** No.  You can play media from Mezzmo with the Mezzmo Kodi addon without any Internet connectivity.  Although, it isn't required it is desired mainly for Mezzmo Kodi addon automatic updates (although these can done locally) and for playing trailers on the Internet.  Mezzmo needs Internet for metadata scraping and movie trailers but nothing else.  Artwork and such is served from the Mezzmo server and cached by Kodi. Artwork cache expiration with the Mezzmo Kodi addon can be immediate or every 30 minutes, depending upon the addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).
