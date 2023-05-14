@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated March 31, 2023
+Updated May 14, 2023
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -97,7 +97,7 @@ All sync logging (background and on demand ) addon activities are logged to the 
 
 ### Managing Kodi Upgrades
 
-Managing Kodi upgrades for traditional Kodi usage has sometimes been somewhat complicated  requiring NFO file exports, backing up / restoring data and much more.  This is especially true going from Kodi 18 to 19, where many addons broke and many folks did a full rebuild of Kodi.  With the Mezzmo Kodi addon, the Kodi upgrade process is seamless and easy to do, regardless of which version of Kodi you are starting with or going to.  Whether you are rebuilding your Kodi client to the new version or upgrading in place, the Mezzmo Kodi addon process is simply to have the proper version of client installed.  Afterwards the Mezzmo Kodi addon takes care of the rest automatically via the background sync processing described above.  
+Managing Kodi upgrades for traditional Kodi usage has sometimes been somewhat complicated  requiring NFO file exports, backing up / restoring data and much more.  This is especially true going from Kodi 18 to 19, where many addons broke and many folks did a full rebuild of Kodi.  With the Mezzmo Kodi addon, the Kodi upgrade process is seamless and easy to do, regardless of which version of Kodi you are starting with or going to.  Whether you are rebuilding your Kodi client to the new version or upgrading in place, the Mezzmo Kodi addon process is simply to have the proper version of client installed.  This process is the same whether you are upgrading or downgrading Kodi.  Afterwards the Mezzmo Kodi addon takes care of the rest automatically via the background sync processing described above.  
 
 There are two versions of the Mezzmo Kodi client:
 
@@ -107,7 +107,7 @@ There are two versions of the Mezzmo Kodi client:
 
 Once the proper version of client is installed, it automatically takes care of synchronizing the Kodi database with Mezzmo and performs automatic upgrades of the Mezzmo Kodi addon, as long as automatic updates are enabled. If you do rebuild your Kodi client you will want to check the [Mezzmo Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings), especially if you've made change to support [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access).  If you do an upgrade in place, from say Kodi 18 to 19, just install the new version of the Mezzmo Kodi addon and your settings should be maintained.  
 
-You also have the flexibility of mixing and matching your versions of Kodi with Mezzmo.  If you are doing a staged upgrade you can run clients with Kodi 18, 19 and 20 all at the same time as you upgrade each client individually.  I challenge you to find this level of simplicity with another solution.  
+You also have the flexibility of mixing and matching your versions of Kodi with Mezzmo.  If you are doing a staged upgrade you can run clients with Kodi 18, 19, 20 and 21 all at the same time as you upgrade each client individually.  If you have problems and need to rollback to a prior version of Kodi, no problem.  Just have the right version of the Mezzmo Kodi addon installed and it will automatically figure out the rest.  I challenge you to find this level of ease and simplicity with another solution.  
 
 **Notes** <br>
 * The Kodi music database is currently not supported by the Mezzmo Kodi addon so traditional approaches are needed to handle Kodi upgrades and rebuilds.  If there is enough interest, synchronization of the Kodi music database can be added to the Mezzmo Kodi addon.  This limitation only impacts Kodi native mode operation.  The rich powerful tools of the Mezzmo server handling music are all available via the Mezzmo Kodi addon [GUI mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-music-views).   <br>
