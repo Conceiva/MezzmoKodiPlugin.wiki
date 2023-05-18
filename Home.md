@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated May 1, 2023
+Updated May 18, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -55,8 +55,8 @@ You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/w
 ***
 ### Mezzmo addon features
 
-- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19 and 20](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity and [seamless upgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
-- Kodi clients **do not** need to be on the same version.  You can mix versions 18,19 and 20.  
+- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19, 20 and 21](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity and [seamless upgrades / downgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
+- Kodi clients **do not** need to be on the same version.  You can mix versions 18,19, 20 and 21.  
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) / Watched statuses between other devices through the Mezzmo server
 - Automatic backup of resume points every 30 seconds while media is playing
@@ -68,7 +68,7 @@ You can now [delete UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/w
 - Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#deleting-content) of Kodi library content
 - Automatic detection of [duplicate](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library/#duplicate-library-content) library content
 - Movie [trailer previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) with up to 20 trailers and support for [local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers)
-- [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) to create a movie theater like experience from your Mezzmo library 
+- [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) to create a movie theater like experience from your movie library 
 - Automatic support for [Movie Sets](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movie-sets) with [Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) context menus
 - Flexible user definable [movie collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) with quick context menu access
 - Automatically stop paused playback [user selectable](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) timer
