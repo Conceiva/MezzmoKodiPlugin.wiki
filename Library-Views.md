@@ -1,4 +1,4 @@
-Last updated February 26, 2023
+Last updated May 21, 2023
 
 Here are some various views of a library in Mezzmo and in Kodi with the Mezzmo Kodi addon.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.   There are also a rich set of playlist builders including [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) and [Active Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#active-playlists).  These allow you to build your own specific playlists based upon a powerful set of database query tools.  In addition you can customize the sorting order of titles, add keywords for creating your own centralized favorites, customize how your [titles appear](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#display-titles) in Kodi and much more.  See the [Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
 
@@ -25,8 +25,10 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 
 ![kodi_properties](https://user-images.githubusercontent.com/63779136/164052067-a0a3c72e-22b1-414a-a81b-00f35ecac9de.jpg)
 
-
 ![kodi_properties3](https://user-images.githubusercontent.com/63779136/164052112-80eed27b-b0b1-4990-8753-8c8ff754d8f2.jpg)
+
+![library9](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/e1f1d234-8352-4bf8-9a99-3f77ff9e76d7)
+
 
 
 ### Kodi Music views
