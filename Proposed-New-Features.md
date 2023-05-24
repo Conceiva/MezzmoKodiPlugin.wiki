@@ -1,4 +1,4 @@
-Last updated April 30, 2023
+Last updated May 24, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -31,7 +31,7 @@ Mezzmo movie previews is a feature which would give you a movie theater like exp
 ### Fast Sync Proposal
 
 Added December 31, 2022 <br>
-Planned for Q2 2023
+Updated May 24, 2023 - **New feature [Mezzmo Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-fast-sync) added to v1.1.8.9 and v2.1.8.9**
 
 The Mezzmo Kodi addon was originally designed for GUI mode operation with syncing to Kodi added later to take advantage of Kodi's ability to display actor information and perform quick searches.  Improvements for native mode support for Kodi, was added in 2022 beginning with versions 1.1.5.5 and 2.1.5.5 .  However, due to the current [sync design](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) the sync process runs hourly which means that native mode users can see a delay syncing new Mezzmo content and bookmark / resume pointer changes of up to an hour in Kodi.  GUI mode users see it all real time because GUI mode reads from the Mezzmo server directly whereas native mode reads from the Kodi database.  
 
