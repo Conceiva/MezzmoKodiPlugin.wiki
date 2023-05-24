@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated April 30, 2023
+Last updated May 24, 2023
 
 ### Timers & Servers
 
@@ -43,11 +43,13 @@ Last updated April 30, 2023
 
 The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of your Kodi native mode experience.
 
-![addon_settings17](https://user-images.githubusercontent.com/63779136/225936101-4293f4d3-5388-432c-845f-7260144e77d9.jpg)
+![addon_settings20](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/1c4a5177-48f9-4cae-b072-512dde9d43fa)
+
 
 
 **Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata, movie sets and similar in native mode operation.  Default is disabled.  With Mezzmo Kodi addon version 2.1.6.4 and higher along with Kodi 20 (Nexus) or higher this setting also enables the Mezzmo [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) in native mode.  With Kodi 19 and lower the context menu is always enabled. (See note 1) <br>
 **Mezzmo Selective Sync Tag** -  Allows [selectively synchronizing](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync) all or part of your Mezzmo library with Kodi. Default is All.<br>
+**Mezzmo Fast Sync Time** - [Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-fast-sync) speeds up sync time between Mezzmo and Kodi when opperting in native mode.  )-5 minutes.  Default is 0, which is disabled <br>
 **Kodi Bookmark Sync** - Syncs Mezzmo bookmarks to the Kodi DB.  This is valuable if you access Mezzmo via the native Kodi skin.  Default is disabled.  (See note 1)  <br>
 **Native Mode TV Show Actors** - Enables listing of all TV Show actors in native skin mode.   Default is disabled. (See note 1) <br>
 **Sync Kodi Tags From Mezzmo** - Enable for native Kodi mode to sync Mezzmo keywords to Kodi tags.  Default is disabled. (See note 1 and note 2) <br>
