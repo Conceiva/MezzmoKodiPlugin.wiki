@@ -1,4 +1,4 @@
-Last updated May 24, 2023 
+Last updated May 25, 2023 
 
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other uPNP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other uPNP](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) server content is accessible via the addon GUI mode. 
 
@@ -57,14 +57,17 @@ The Mezzmo Selective Sync Tag setting is only be visible if Kodi Native Mode Syn
 
 ### Mezzmo Fast Sync
 
-Mezzo Fast Sync is a feature for native mode operation in Kodi to speed up how often each Kodi client checks the Mezzmo server for new content and new bookmarks / resume points.  This feature is available in versions 1.1.8.9 / 2.1.8.9 of the Mezzmo Kodi addon and requires Mezzmo version 6.0.7.14 or higher.  A Mezzmo patch can be requested from [support](mailto:support@conceiva.com) at Mezzmo.  The Fast Sync option is enabled in the Native section of the [add the option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).
+Mezzo Fast Sync is a feature for native mode operation in Kodi to speed up how often each Kodi client checks the Mezzmo server for new content and new bookmarks / resume points.  This feature is available in versions 1.1.8.9 / 2.1.8.9 of the Mezzmo Kodi addon and requires Mezzmo version 6.0.7.14 or higher.  A Mezzmo patch can be requested from [support](mailto:support@conceiva.com) at Mezzmo.  The Fast Sync option is enabled in the Native section of the [addon options](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).
 
 The options are 0 to 5 minutes.  0 is the default setting.  1-5 sets the check frequency, in minutes, for how often the Mezzmo Kodi addon will check the Mezzmo server.  If something is playing in Kodi or another sync process is running (i.e. hourly or daily) Fast Sync will skip checking the Mezzmo server until the video or sync process completes.  
 
 The Fast Sync process does not write full sync statistics to the Kodi logfile or the Mezzmo Kodi addon [Performance & Stats](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) database, like the hourly / daily processes do.  This is to avoid cluttering the logs and database.  Instead, when  Fast Sync is enabled, it will write a log message once an hour similar to this:
 
  
-info <general>: Mezzmo Fast Sync normal. 31 syncs since last log message.
+info <general>: Mezzmo Fast Sync normal. 30 syncs since last log message.
+
+
+**Note that Fast Sync and Selective Sync currently do not work together with the desired results.  If both are enabled the Fast Sync process will sync things outside of you Selective Sync folder, since it syncs the full Mezzmo server library vs. a subset set of library items like Selective Sync.  If there is a desire  for a Fast Sync solution for Selective Sync uses, it can be looked at for a future release.**
 
 
 
