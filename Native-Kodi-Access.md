@@ -95,6 +95,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | Movieset Quick View    |       Yes        |       Yes          |
 | Mezzmo Movie Collection|       Yes        |       Yes          |
 | Share resume points    |       Yes        | See note 2         |
+| Automatic new content  |       Yes        | See note 2         |
 | Parental Controls      |       Yes        |       Yes          |
 | Kodi - Mezzmo DB sync  |       Yes        |       Yes          |
 | Mezzmo selective sync  |       N/A        |       Yes          |
@@ -107,12 +108,12 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | Manage artwork caching |       Yes        | Time based only    |
 | Default view modes     |       Yes        |       N/A          |
 | CSV data export        |       Yes        |       Yes          |
-| Non-uPNP servers       |       Yes        |        No          |
+| Non-UPnP servers       |       Yes        |        No          |
 | Server autodiscovery   |       Yes        |       Yes          |
 
 
 Note 1 - Mezzmo playlists (including Smart, Active and others) can be added to Kodi favourites. <br>
-Note 2 - In Kodi native mode bookmark sharing to Kodi clients is via the sync process and can be delayed.  Leverage Mezzmo Fast Sync to speed up native mode bookmark / resume point sharing.   GUI mode bookmark sharing is immediate since it reads directly from the Mezzmo server.
+Note 2 - In Kodi native mode bookmark sharing to Kodi clients and  syncing of new library content from Mezzmo to Kodi are both handled via the sync process and can be delayed up to 60 minutes for the hourly sync.  Leverage Mezzmo Fast Sync to speed up native mode bookmark / resume point sharing and new content addition to Kodi.   GUI mode bookmark sharing and content additions are immediate since both read directly from the Mezzmo server.
 
 
 
