@@ -113,7 +113,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 
 
 Note 1 - Mezzmo playlists (including Smart, Active and others) can be added to Kodi favourites. <br>
-Note 2 - In Kodi native mode bookmark sharing to Kodi clients and  syncing of new library content from Mezzmo to Kodi are both handled via the sync process and can be delayed up to 60 minutes for the hourly sync.  Leverage Mezzmo Fast Sync to speed up native mode bookmark / resume point sharing and new content addition to Kodi.   GUI mode bookmark sharing and content additions are immediate since both read directly from the Mezzmo server.
+Note 2 - In Kodi native mode bookmark sharing to Kodi clients and  syncing of new library content from Mezzmo to Kodi are both handled via the sync process and can be delayed up to 60 minutes for the hourly sync.  Leverage [Mezzmo Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-fast-sync) to speed up native mode bookmark / resume point sharing and new content addition to Kodi.   GUI mode bookmark sharing and content additions are immediate since both read directly from the Mezzmo server.
 
 
 
