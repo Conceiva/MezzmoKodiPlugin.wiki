@@ -14,7 +14,7 @@ Using the Mezzmo and the Kodi addon is a simple process:
 
 **Mezzmo Kodi Addon only installation.**
 
-If you have an existing Mezzmo or uPNP server and only want to install the Mezzmo Kodi addon then you can skip steps 1 & 2.  If you are accessing a new or existing uPNP server, please see the [uPNP Server page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) and pay close attention to the proper [view setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
+If you have an existing Mezzmo or UPnP server and only want to install the Mezzmo Kodi addon then you can skip steps 1 & 2.  If you are accessing a new or existing uPNP server, please see the [uPNP Server page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) and pay close attention to the proper [view setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
 <br> <br>
 
 ### Updates
@@ -23,7 +23,7 @@ The latest version of the Kodi 18 version of the addon can be downloaded [found 
 
 The latest version of the Kodi 19+ version of the addon can be downloaded [found here](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) .  
 
-Once you have installed versions 1.1.4.4 or 2.1.4.4 and higher and have automatic updates enabled in Kodi, future updates of the Mezzmo Kodi addon will be automatic.  The addon is continuously being developed with new featues and fixes being added.  The development history can be [found here](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) .
+Once you have installed versions 1.1.4.4 or 2.1.4.4 and higher and have automatic updates enabled in Kodi, future updates of the Mezzmo Kodi addon will be automatic.  The addon is continuously being developed with new features and fixes being added.  The development history can be [found here](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) .
 <br> <br>
 
 
@@ -82,7 +82,7 @@ Hitting the Refresh option will clear all currently discovered servers (includin
 * The server name displayed in the listing is obtained from the server.  It cannot be changed in the Mezzmo Kodi addon. 
  
 
-Support for manually adding non-Mezzmo uPNP servers and Mezzmo running on nonstandard ports is available on versions 1.1.6.1 / 2.1.6.1  and higher of the Mezzmo Kodi addon.  
+Support for manually adding non-Mezzmo UPnP servers and Mezzmo running on nonstandard ports is available on versions 1.1.6.1 / 2.1.6.1  and higher of the Mezzmo Kodi addon.  
 
 
 <br> <br> <br>
