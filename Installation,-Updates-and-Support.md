@@ -5,7 +5,7 @@ Last updated May 12, 2023
 ### Installation
 Using the Mezzmo and the Kodi addon is a simple process:
 
-**Before starting:**  While the Mezzmo Kodi addon does its utmost not to interfere with any of your current Kodi database data, it is highly suggested to do a backup before starting.
+**Before starting:**  While the Mezzmo Kodi addon does its utmost not to interfere with any of your current Kodi database data, **it is highly suggested to do a backup before starting**.
 
 1. Install Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting) .
 2. Import your video, music and pictures into Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#adding_files_into_mezzmo)  [Supported media types.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#supported_formats) Click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) to see how to manage your library and add content.  For this phase I suggest going slow and starting with a single folder (i.e. path) in your existing Kodi library.  Remember you are building a new library in Mezzmo but Mezzmo can import your existing Kodi NFO files.  
