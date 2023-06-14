@@ -14,7 +14,7 @@ Using the Mezzmo and the Kodi addon is a simple process:
 
 **Mezzmo Kodi Addon only installation.**
 
-If you have an existing Mezzmo or UPnP server and only want to install the Mezzmo Kodi addon then you can skip steps 1 & 2.  If you are accessing a new or existing UPnP server, please see the [uPNP Server page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) and pay close attention to the proper [view setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
+If you have an existing Mezzmo or UPnP server and only want to install the Mezzmo Kodi addon then you can skip steps 1 & 2.  If you are accessing a new or existing UPnP server, please see the [UPnP Server page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/uPNP-Server-Support) and pay close attention to the proper [view setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
 <br> <br>
 
 ### Updates
