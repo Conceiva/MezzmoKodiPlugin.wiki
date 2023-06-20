@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated May 14, 2023
+Last updated June 20, 2023
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -47,7 +47,7 @@ Last updated May 14, 2023
 **A.** Absolutely.  While the Mezzmo Kodi addon really shines with a Mezzmo server, it has full [UPnP support](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support) for non-Mezzmo servers.  [If enabled](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) it will try to discover and display all UPnP servers on your network and when you access them it will pull all available metadata  from them. It will also attempt to stream using HTTP vs. UPnP for improved reliability.  But the ultimate experience is the Mezzmo Kodi addon working with a Mezzmo server. [Click here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support#mezzmo-kodi-addon-generic-UPnP-server-support) to see which UPnP servers the Mezzmo Kodi addon has been tested with.  If your UPnP server isn't on this list, it will still likely work.  
 
 **Q.** Will Mezzmo and the Mezzmo Kodi addon support my large library ? <br>
-**A.**  Mezzmo has been tested with up to 500,000 items in its database and over 500TB in media content.  The Mezzmo Kodi Addon has been tested up to 17,000 videos and over 70,000 actors / actresses being written to the Kodi DB.  The Mezzmo Kodi addon should be able to support any library up to the ability of Kodi to render the number of items via Python.  If you have specific questions, please reach out in the [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support).
+**A.**  Mezzmo has been tested with up to 500,000 items in its database and over 500TB in media content.  The Mezzmo Kodi Addon has been tested up to 20,000 videos and over 90,000 actors / actresses being written to the Kodi DB.  The Mezzmo Kodi addon should be able to support any library up to the ability of Kodi to render the number of items via Python.  If you have specific questions, please reach out in the [support forums](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#support).
 
 **Q.** Does the Mezzmo Kodi Addon interfere or interact with any other Kodi addons ? <br>
 **A.** By design the addon should not interfere with any other Kodi addons.  Some of its functionality can be used to replace a number of your current addons thereby reducing your Kodi complexity and overall maintenance.  As with any software installation, **it is suggested that you backup your Kodi databases prior to installation**.  The addon cannot account for every Kodi addon possibility, especially ones which write to the Kodi database.
@@ -203,8 +203,14 @@ Last updated May 14, 2023
 **A.**  Yes.  In addition to [Chromecast](http://www.mezzmo.com/wiki/doku.php?id=streaming_videos_music_photos_and_subtitles_to_your_google_chromecast) Mezzmo supports the DLNA Play-To functionality which allows pushing content to most DLNA DMP or DMR devices.  The Play-To functionality is available via the Mezzmo web interface, Management GUI and Android applications. [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#dlna-features) for more details.
 
 **Q.** Can I access my Mezzmo library with a browser ?  Outside of my home network ? <br>
-**A.** Yes, to both questions.  Mezzmo has a built-in web server for local and remote [access](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#streaming_to_web_browsers) to your library using a browser.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views) for a screenshot of the web interface.  
-  
+**A.** Yes, to both questions.  Mezzmo has a built-in web server for local and remote [access](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#streaming_to_web_browsers) to your library using a browser.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#mezzmo-web-views) for a screenshot of the web interface. 
+
+**Q.**  Do I need to enable Kodi UPnP services to run the Mezzmo Kodi addon ? <br>
+**A.**  No.  The Mezzmo Kodi addon leverages its own UPnP discovery and streaming functions and code.  You only need to enable the Kodi UPnP services if you wish to leverages them for other Kodi uses <br>   
+ 
+**Q.**  My Kodi client runs multi-netting (i.e. the network interface has multiple IP addresses across multiple subnets) and the Mezzmo Kodi addon isn't finding my Mezzmo / UPnP servers.  What do I do ? <br>
+**A.**  The Mezzmo Kodi addon leverages the UPnP multicast broadcast function to find UPnP content servers.  Some operating systems (i.e. Windows 10) will not send a multicast broadcast to all subnets when multi-netting is enabled.  You can temporarily disable the IP address on your Kodi client that does not have your Mezzmo and UPnP servers or you can [manually add](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) your servers with the Mezzmo Kodi addon.   <br> 
+
 
 ### Library Management
 
