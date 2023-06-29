@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated June 20, 2023
+Last updated June 29, 2023
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -195,6 +195,9 @@ Last updated June 20, 2023
 
 **Q.**  Will Mezzmo work with my NAS ? <br>
 **A**.  Yes, Mezzmo can access your NAS share with your media.  It is more secure. more stable and less complex than having each Kodi client access your NAS and Mezzmo will be the only thing accessing your shares, allowing for tighter security and improved performance.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#adding-content) on how to add content to your Mezzmo library.  Typically Mezzmo will not run on top of your NAS because it is Windows based and NAS operating systems tend to be some form of Linux variant.  NAS processors and memory are often under powered for running applications, except for the most basic. 
+
+**Q.**  Is there a Linux version of Mezzmo ? <br>
+**A.**  Not currently but Mezzmo has been tested using [WINE under Linux](http://www.mezzmo.com/wiki/doku.php?id=running_mezzmo_windows_on_wine).  Please contact [Mezzmo Support](http://www.mezzmo.com/wiki/doku.php?id=running_mezzmo_windows_on_wine) for more information. <br>
 
 **Q.** How many Kodi and non-Kodi clients can Mezzmo stream concurrently ? <br>
 **A.** There are no built-in limits but Mezzmo has been tested streaming 8 concurrent Blu-Ray quality full bitrate streams (over 350mbps) with no issues.  The only known limitation is the speed of the LAN interface on the Mezzmo server.  You can [click here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#performance) to see the latest performance stress test with Mezzmo and the Mezzmo Kodi addon.
