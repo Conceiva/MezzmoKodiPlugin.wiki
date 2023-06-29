@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated May 24, 2023
+Last updated June 29, 2023
 
 ### Timers & Servers
 
@@ -81,12 +81,17 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 The Mezzmo Kodi addon provides a set of capabilities for managing trailers and providing a unique experience with Mezzmo Movie Previews.  
 
-![addon_settings19](https://user-images.githubusercontent.com/63779136/235354195-9a8a128a-96f6-4592-b4ae-391b1749c11f.jpg)
+![addon_settings21](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/e4a53e10-5200-4e55-94d1-d4932861ce8b)
+
 
 **Multiple Trailer Count** - Sets the number of trailers to display when accessed via the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers).  0 is disabled, 10 is default and 20 is maximum. <br>
 **Mezzmo Movie Preview Count** - [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) feature number of trailers to play before the main movie 0-6. 0 = disabled. Default is 3. <br>
 **Prefer Local Trailers** - When enabled will only sync local trailers to Kodi when found otherwise You Tube trailers will sync.  Also the Mezzmo Movie Preview feature will only play local trailers.  Default is enabled. See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) for more information. <br>
 **Release Year Trailers** - When enabled the Mezzmo Movie Preview trailers will be from the year the movie was released to recreate a theater like experience.  If disabled they will be from the current year.  Default is enabled. <br>
+**Enhanced Trailer Information** - Provide additional local trailer information regarding trailer type and enables color settings by type.  Default is disabled. <br>
+**Player Trailer Color** - Selects trailer information color for trailers which have been played. <br>
+**Local IMDB Trailer Color** - Selects trailer information color for local IMDB trailers. <br>
+**Local YouTube Trailer Color** - Selects trailer information color for local YouTube trailers. <br>
 
 <br>
 
