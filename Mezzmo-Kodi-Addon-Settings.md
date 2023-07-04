@@ -120,4 +120,5 @@ Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics
 <br>
 <br>
 <br>  
+![addon_settings23](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/cff09d21-fa9a-4e87-ba80-c53eb0776c28)
 
