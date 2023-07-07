@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated June 30, 2023
+Last updated July 7, 2023
 
 ### Timers & Servers
 
@@ -35,6 +35,7 @@ Last updated June 30, 2023
 **Mezzmo Duplicate Logging** -  Logs duplicate entries in the Mezzmo database to the Kodi logfile during daily sync process (Midnight to 6AM). A handy feature to keep your Mezzmo database clean.  A duplicate entry is two or more video titles with the exact same name.  <br>
 **Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Default is enabled. <br>
 **Context Menu Confirmations** - Enable to provide context menu confirmation dialogs for bookmark clearing and watch status updates to protect against accidental changes.  Default is enabled. <br>
+**UPnP Dynamic Music Playlists** - When enabled will create dynamic music playlists for UPnP servers and add a context menu item to play them.  Default is disabled. <br>
 **Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br>
 **Kodi DB clear Mezzmo data on startup** - Clears and/or resync the Mezzmo entries in your Kodi database upon Mezzmo addon startup.  Clear: Just clears Mezzmo data in the Kodi DB.  Full sync: Clears and rebuilds all Mezzmo data in the Kodi DB.  Option will be set to Off when complete. A regular database clear is part of the daily sync process.  This option is for one time clearing.
 <br> <br>
