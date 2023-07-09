@@ -24,8 +24,6 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 **Upcoming New Features**
 
-**Kodi Mezzo addon v2.1.8.2 has been released to provide initial support for Initial testing for Kodi 21, Omega, development releases**
-
 The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  
 
 <br>
