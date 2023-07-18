@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated July 7, 2023
+Last updated July 17, 2023
 
 ### Timers & Servers
 
@@ -82,7 +82,7 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 The Mezzmo Kodi addon provides a set of capabilities for managing trailers and providing a unique experience with Mezzmo Movie Previews.  
 
-![addon_settings22](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/23f86793-98f6-490b-8564-8a1165e07e22)
+![addon_settings24](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/fc050111-bc10-4b02-812f-77963898d905)
 
 
 
@@ -90,6 +90,7 @@ The Mezzmo Kodi addon provides a set of capabilities for managing trailers and p
 **Mezzmo Movie Preview Count** - [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) feature number of trailers to play before the main movie 0-6. 0 = disabled. Default is 3. <br>
 **Prefer Local Trailers** - When enabled will only sync local trailers to Kodi when found otherwise You Tube trailers will sync.  Also the Mezzmo Movie Preview feature will only play local trailers.  Default is enabled. See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) for more information. <br>
 **Release Year Trailers** - When enabled the Mezzmo Movie Preview trailers will be from the year the movie was released to recreate a theater like experience.  If disabled they will be from the current year.  Default is enabled. <br>
+**Refresh Screen After Preview Playback** - When enabled will refresh the Kodi screen after playback of the main movie completes.  Not all Kodi skins (such as Confluence) refresh properly after playing a playlist.  Enabling this resolves the issue.  Default is disabled. <br>
 **Enhanced Trailer Information** - Provide additional local trailer information regarding trailer type and enables color settings by type.  Default is disabled. <br>
 **Player Trailer Color** - Selects trailer information color for trailers which have been played. <br>
 **Local IMDB Trailer Color** - Selects trailer information color for local IMDB trailers. <br>
