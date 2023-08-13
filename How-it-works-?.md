@@ -1,11 +1,12 @@
 
 ## Mezzmo Overview
 
-Updated May 14, 2023
+Updated August 13, 2023
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
-![mezzmosrv](https://user-images.githubusercontent.com/63779136/164159662-66ea2072-f152-4866-8d2d-ab9e027786d1.jpg)
+![mezzmosrv2](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/ee18ab18-a8fe-477f-9fa0-ab7caf884dad)
+
 
 
 <br>  
