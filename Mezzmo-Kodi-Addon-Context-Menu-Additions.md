@@ -17,7 +17,7 @@ The Mezzmo Kodi Addon creates additional context menu items for playlists, folde
 The Mezzmo Kodi Addon has the built-in capability to automatically start the addon on your favorite playlist / folder. Folder level context menu options are available to set or clear this setting.
 
 **Mezzmo Clear Autostart** - Will be displayed when the autostart feature has been enabled on a playlist or folder. <br>
-**Mezzmo Set Autostart** - Will be displayed when the autostart feature hasn't been enabled.  Enabling autostart on a playlist or folder tells the Mezzmo Kodi Addon to immediately go to the selected folder / playlist upon starting.When you enable autostart, it will bring up a confirmation box like this.   <br> 
+**Mezzmo Set Autostart** - Will be displayed when the autostart feature hasn't been enabled.  Enabling autostart on a playlist or folder tells the Mezzmo Kodi Addon to immediately go to the selected folder / playlist upon starting.  When you enable autostart, it will bring up a confirmation box like this.   <br> 
 
 ![folder_context4](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f46b9642-90c2-44bb-9120-962c3c600e39)
 
