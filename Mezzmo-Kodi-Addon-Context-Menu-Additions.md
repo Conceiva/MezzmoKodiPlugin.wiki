@@ -1,4 +1,4 @@
-Last updated February 5, 2023
+Last updated August 21, 2023
 
 ### Mezzmo Kodi Addon Context Menu Additions
 
@@ -14,10 +14,15 @@ The Mezzmo Kodi Addon creates additional context menu items for playlists, folde
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 
 ### Mezzmo Autostart 
-The Mezzmo Kodi Addon has the built-in capability to automatically start the addon on your favorite playlist. Context menu options are available to set or clear this setting.
+The Mezzmo Kodi Addon has the built-in capability to automatically start the addon on your favorite playlist / folder. Folder level context menu options are available to set or clear this setting.
 
 **Mezzmo Clear Autostart** - Will be displayed when the autostart feature has been enabled on a playlist or folder. <br>
-**Mezzmo Set Autostart** - Will be displayed when the autostart feature hasn't been enabled.  Enabling autostart on a playlist or folder tells the Mezzmo Kodi Addon to immediately go to the selected folder / playlist upon starting.When you enable autostart, it will bring up a confirmation box like this.   **Note** - If you have a problem selecting the proper playlist / folder for autostart, try doing a refresh first of your current folder / playlist and then try Mezzmo Set Autostart again.<br> 
+**Mezzmo Set Autostart** - Will be displayed when the autostart feature hasn't been enabled.  Enabling autostart on a playlist or folder tells the Mezzmo Kodi Addon to immediately go to the selected folder / playlist upon starting.When you enable autostart, it will bring up a confirmation box like this.   <br> 
+
+![folder_context4](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f46b9642-90c2-44bb-9120-962c3c600e39)
+
+After clicking on Mezzmo Set autostart you will be given a confirmation dialog box displaying the playlist / folder name.  
+**Note** - If you have a problem selecting the proper playlist / folder for autostart, try doing a refresh first of your current folder / playlist and then try Mezzmo Set Autostart again.
 
 ![folder_context2](https://user-images.githubusercontent.com/63779136/164062681-e8431555-e843-4c45-82ea-be12490b855e.jpg)
 
