@@ -21,7 +21,7 @@ The Mezzmo Kodi Addon has the built-in capability to automatically start the add
 
 ![folder_context4](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f46b9642-90c2-44bb-9120-962c3c600e39)
 
-After clicking on Mezzmo Set autostart you will be given a confirmation dialog box displaying the playlist / folder name.  
+After clicking on Mezzmo Set Autostart you will be given a confirmation dialog box displaying the playlist / folder name.  
 **Note** - If you have a problem selecting the proper playlist / folder for autostart, try doing a refresh first of your current folder / playlist and then try Mezzmo Set Autostart again.
 
 ![folder_context2](https://user-images.githubusercontent.com/63779136/164062681-e8431555-e843-4c45-82ea-be12490b855e.jpg)
