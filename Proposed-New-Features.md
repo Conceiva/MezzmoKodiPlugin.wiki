@@ -1,4 +1,4 @@
-Last updated May 24, 2023
+Last updated September 9, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -9,6 +9,36 @@ Thanks,
 Jeff
 
 <br>
+
+### Only Discover Mezzmo Servers
+
+Added September 9, 2023 <br>
+Status: Planned for Q4 2023
+
+The Mezzmo Kodi Addon currently attempts to find all UPnP servers on your network but you can limit displaying only Mezzmo servers in the [View Settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).  This proposal would add an additional option in the [Timers & Servers Settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) to only discover Mezzmo servers and ignore other UPnP servers on your network.  This would allow the addon to start faster and not be bothered by other UPnP servers going up / down.   
+
+<br>
+
+
+### Add full controls to slideshow viewer
+
+Added September 9, 2023 <br>
+Status: Being researched
+
+The Mezzmo Kodi Addon has a built-in picture / image slide show viewer with [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) to control playback.  The slide show viewer can handle up to 1,000 images.  The current controls though are limited to Stop, Pause and Resume.  This proposal would add controls to go forward and backwards in the slideshow.
+
+<br>
+
+
+### Full Season Bookmark and Playcount setting
+
+Added September 9, 2023 <br>
+Status: Being researched
+
+Current [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions) controls exist to set / clear the play count indicator and to clear bookmarks.  It works on the item you are positioned on or have selected.  This proposal would add the ability, when positioned on a TV series episode, to perform the selected action for the individual item or the entire season it is a part of.  This could be expanded to the entire TV series too.  Another option is to add this at the folder level [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) and perform the action on the selected folder.  This could be risky and have unwanted side effects depending upon your library folder structure.
+
+<br>
+
 
 ### Mezzmo Movie Previews
 
