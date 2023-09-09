@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated July 18, 2023
+Updated September 9, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -30,6 +30,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
+Versions 1.1.9.3 / 2.1.9.3 add a [new setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) called Sever No Response Dialog Box.  When enabled it will display an OK dialog box when a sever stops responding.  When disabled it displays a Kodi notification message.  This release improves stability for the sync process since the introduction of Fast Sync in releases 1.1.8.9 / 2.1.8.9.
+
 Versions 1.1.9.2 / 2.1.9.2 add a [new setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) to address issue where some Kodi skins (such as Confluence) do not automatically refresh after playing a Kodi playlist created by [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews).  This new setting allows for the Mezzmo Kodi addon to perform the refresh automatically. 
 
 Versions 1.1.9.1 / 2.1.9.1 add support for MediaMonkey UPnP servers and an option for dynamic music playlists for UPnP servers.  This feature will build an automatic music playlist when browsing UPnP music sources and add a context menu item to launch it for playback.  These versions also improve local trailer support information by allowing users to select the colors and more information for local YouTube, local IMDB and Internet YouTube trailers.  Now you can [easily distinguish](https://user-images.githubusercontent.com/63779136/249785704-9693acfd-9445-4585-ba7c-bbb82b6e1e69.jpg) which trailer you want to play and the source type. 
@@ -37,10 +39,6 @@ Versions 1.1.9.1 / 2.1.9.1 add support for MediaMonkey UPnP servers and an optio
 Versions 1.1.8.9 / 2.1.8.9 add another major new feature, [Mezzmo Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-fast-sync), which allows selecting a faster sync refresh interval between Mezzmo and Kodi.  You can now select 1-5 minutes.  This is primarily important when running the Mezzmo Kodi addon in native mode operation.  In GUI mode updates are instantaneous due to GUI mode reading directly from the Mezzmo database vs. native mode reads from the Kodi database.
 
 Versions 1.1.8.7 / 2.1.8.7 add a major new feature, [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) to provide a theater like experience by playing a predefined set of movie trailers prior to the main feature.  The previews can be from the current year or the year the movie was released.  The main feature automatically starts after the previews, just like at the movies. 
-
-Versions 1.1.8.3 / 2.1.8.3 [add the option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode) to sync Kodi director_link and writer_link tables to Mezzmo.  This will allow skins which have this feature to leverage director / writer searches in native mode operation.
-
-Versions 1.1.8.0 / 2.1.8.0 add a [continuous loop](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) playback option to the automatic slideshow viewer for pictures.  Now you can select a single slideshow of your picture playlist or continuous playback until stopped.  This feature will support slideshows of up to 1,000 images.
 
 [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) feature is an additional context menu item, like Mezzmo Moviesets and Collections, which will provide a quick access listing of all Mezzmo keywords (Kodi tags) and when clicked with return a listing of library content that contains the selected keyword. Now you don't even need to create a Smart Playlist if you were using the keywords in Mezzmo just to filter on favorite content. Just add the keywords to your library content in Mezzmo and it is automatically available in Mezzmo Keywords.  This is an innovative, quick and easy way to access your favorite content.
 
