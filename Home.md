@@ -24,7 +24,8 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 **Upcoming New Features**
 
-The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  
+The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  <br>
+**Note that three new feature proposals were added on September 9, 2023.  Please review and provide your input.**
 
 <br>
 
