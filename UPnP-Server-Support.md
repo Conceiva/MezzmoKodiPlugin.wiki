@@ -24,7 +24,7 @@ Here are the latest results (July 2022):
 | Bubble UPnP           | Video, Music  (via proxy mode)                                              |
 | Jellyfin              | Video, Music                                                                |
 | Kodi 18/19            | Video, Music                                                                |
-| MediaMonkey           | Music
+| MediaMonkey           | Music                                                                       |
 | SiliconDust           | Video                                                                       |
 | PlayOn                | Video                                                                       |
 | Tversity              | Video, Music   (via UPnP protocol)                                          |
