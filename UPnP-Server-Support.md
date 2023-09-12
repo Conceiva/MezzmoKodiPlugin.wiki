@@ -1,4 +1,4 @@
-Last updated August 30, 2022
+Last updated September 12, 2023
 
 ### Mezzmo Kodi Addon Generic UPnP Server Support
 
@@ -24,6 +24,7 @@ Here are the latest results (July 2022):
 | Bubble UPnP           | Video, Music  (via proxy mode)                                              |
 | Jellyfin              | Video, Music                                                                |
 | Kodi 18/19            | Video, Music                                                                |
+| MediaMonkey           | Music
 | SiliconDust           | Video                                                                       |
 | PlayOn                | Video                                                                       |
 | Tversity              | Video, Music   (via UPnP protocol)                                          |
