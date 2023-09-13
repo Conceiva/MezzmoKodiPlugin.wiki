@@ -1,5 +1,5 @@
 
-<br>Last updated April 2, 2023
+<br>Last updated September 13, 2023
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -14,6 +14,10 @@ If you already have your video, audio or image content laid out on your drives, 
 [Importing Pictures](http://www.mezzmo.com/wiki/doku.php?id=managing_photos) <br>
 
 A key unique feature of Mezzmo is the ability to have logical folders.  With Kodi and other solutions you are often tied to the underling storage volumes and drives.  With Mezzmo's [logical folders](http://www.mezzmo.com/wiki/doku.php?id=adding_folders) you can easily add multiple underlying storage folders, volumes and drives to extend your logical folder.  This is especially helpful as drives fill up and you need more space.  You are no longer constrained by your storage capacity or Kodi.  Folders can be local to your Mezzmo system or file shares from a NAS or similar.  
+
+### Subtitles
+
+Another challenge with many other Kodi sharing solutions is managing subtitles.  With Mezzmo all subtitles are centrally managed and stored.  No more copying subtitle files to each Kodi instance or being limited to what subtitle capabilities are in Kodi.  Mezzmo can support internal, external, text and image formats.  It can also transcode and burn in embedded subtitles.  You can view the current subtitles associated with a video by clicking on the [Subtitiles Tab](http://www.mezzmo.com/wiki/doku.php?id=adding_subtitles) in the video properties window.  You can [click here](http://www.mezzmo.com/wiki/doku.php?id=using_subtitles) to learn more about using subtitles with Mezzmo.
 
 
 ### Automatic Discovery
