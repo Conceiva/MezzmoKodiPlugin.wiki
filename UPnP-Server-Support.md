@@ -1,4 +1,4 @@
-Last updated September 12, 2023
+Last updated September 13, 2023
 
 ### Mezzmo Kodi Addon Generic UPnP Server Support
 
@@ -28,9 +28,13 @@ Here are the latest results (September 2023):
 | SiliconDust           | Video                                                                       |
 | PlayOn                | Video                                                                       |
 | Tversity              | Video, Music   (via UPnP protocol)                                          |
-| Plex                  | Video, Music, Pictures  (via DLNA mode. Good metadata but no actor artwork) |
+| Plex                  | Video, Music, Pictures  (via DLNA mode. See note 1 below)                   |
 | Synology NAS          | Video, Music, Pictures                                                      |
 | Twonky                | Video, Music, Pictures                                                      | 
+
+<br>
+
+**Note 1** - Plex provides good metadata and artwork.  Actor / actress artwork will display when browsing Plex actor / actress playlists like By Starring Actor or By Starring Director.  However actor / actress artwork will not be displayed when viewing a video information panel when positioned on a video.  This is because those information panels leverage Kodi video database queries and syncing to Kodi's video database is only currently supported with Mezzmo servers. 
 
 <br>
 
