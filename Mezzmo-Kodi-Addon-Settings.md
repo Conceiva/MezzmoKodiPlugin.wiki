@@ -1,10 +1,11 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated September 5, 2023
+Last updated September 16, 2023
 
 ### Timers & Servers
 
-![addon_settings25](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/1b8e4e31-a0b9-46f6-854c-7819d875102c)
+![addon_settings26](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/c19431f5-5ed5-4ee6-9849-387e5c9e9d2e)
+
 <br><br>
 
 **Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. Default is 0 seconds. <br>
@@ -13,6 +14,7 @@ Last updated September 5, 2023
 **Other UPnP Server Timeout** - non-Mezzmo UPnP server response timeout value.  Default is 60 seconds. <br>
 **Server Search Time** - Mezzmo addon new UPnP server discovery timeout value.  Default is 5 seconds. <br>
 **Pause Autostop** - Automatically stop paused video / music in minutes.  0 = never automatically stop paused playback.  <br>
+**Only Discover Mezzmo Servers** - When enabled only Mezzmo severs are discovered by UPnP.  Otherwise all UPnP servers are found.  Default is disabled. **Note** - A Refresh is required after changing the setting to discover the new server setting. <br>
 **Server No Response Dialog Box** - Display dialog box for server not responding.  Enable displays a dialog box.  Disable displays a notification.  Default is enabled. <br>
 **Select Mezzmo Sync Server** - Select and view Mezzmo server to sync with Kodi.  If only one Mezzmo server is found it will be selected automatically. <br>
 <br>
