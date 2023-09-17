@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated September 9, 2023
+Updated September 17, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -30,6 +30,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 <br>
 
 **Major New Features and Fixes**
+
+Versions 1.1.9.4 / 2.1.9.4 add a feature and [addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) to allow only discovering and saving Mezzmo servers vs. all UPnP servers on your network.  When enabled this allows the addon to start faster and not be bothered by other UPnP servers going up / down.
 
 Versions 1.1.9.3 / 2.1.9.3 add a [new setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) called Sever No Response Dialog Box.  When enabled it will display an OK dialog box when a sever stops responding.  When disabled it displays a Kodi notification message.  This release improves stability for the sync process since the introduction of Fast Sync in releases 1.1.8.9 / 2.1.8.9.
 
