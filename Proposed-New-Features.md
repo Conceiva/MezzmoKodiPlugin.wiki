@@ -1,4 +1,4 @@
-Last updated September 9, 2023
+Last updated September 17, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -13,7 +13,7 @@ Jeff
 ### Only Discover Mezzmo Servers
 
 Added September 9, 2023 <br>
-Status: Planned for Q4 2023
+Updated August 30, 2022 - **New feature Added to v1.1.9.4 and v2.1.9.4**
 
 The Mezzmo Kodi Addon currently attempts to find all UPnP servers on your network but you can limit displaying only Mezzmo servers in the [View Settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).  This proposal would add an additional option in the [Timers & Servers Settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) to only discover Mezzmo servers and ignore other UPnP servers on your network.  This would allow the addon to start faster and not be bothered by other UPnP servers going up / down.   
 
