@@ -70,3 +70,5 @@ Cancelling out allows individually selection of pictures to display with no time
 
 
 <br> <br> <br>
+
+![slideshow1](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/d5b1ff83-0faa-48d7-93b2-df31c90eeff9)
