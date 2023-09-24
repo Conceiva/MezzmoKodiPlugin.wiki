@@ -69,6 +69,7 @@ Beginning with versions 1.1.9.5 / 2.1.9.5 the slideshow capability was completel
 * Cancelling out allows individually selection of pictures to display with no timers or slideshows.
 * All three slideshow options have a feature rich [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301) which displays the image description in Mezzmo.
 * All slideshow movement controls can be triggered from either a keyboard or a remote control.
+* The description section on the information screen is limited to 8 lines.  Additional lines will be truncated on the display and three dots will replace the remaining description.
 
 <br>
 
