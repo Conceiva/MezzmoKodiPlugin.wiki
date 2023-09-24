@@ -1,4 +1,4 @@
-Last updated July 6, 2023
+Last updated September 24, 2023
 
 Here are some various views of a library in Mezzmo and in Kodi with the Mezzmo Kodi addon.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.   There are also a rich set of playlist builders including [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) and [Active Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#active-playlists).  These allow you to build your own specific playlists based upon a powerful set of database query tools.  In addition you can customize the sorting order of titles, add keywords for creating your own centralized favorites, customize how your [titles appear](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#display-titles) in Kodi and much more.  See the [Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
 
@@ -46,14 +46,28 @@ The Mezzmo metadata editor allows for quick and easy viewing and updating data. 
 
 ### Kodi Picture view
 
-![pictures2](https://user-images.githubusercontent.com/63779136/221387097-bc5f2426-ffd5-440f-9cd7-6e6ce81e033d.jpg)
+The Mezzmo Kodi addon allows full browsing of your Mezzmo picture library.
 
-**Slideshow** - Displays entire picture playlist as a slideshow with the [Picture Slideshow Pause setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) if [automatic slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) is enabled <br>
-**Slideshow - Continuous** - Same as Slideshow except continuous playback in a loop until stopped  <br>
+![pictures3](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/a9a6811c-545a-4cd0-b20b-7ca34961a843)
+
+Beginning with versions 1.1.9.5 / 2.1.9.5 the slideshow capability was completely rewritten to provide 3 different slide slow options with a full set of slide controls.
+
+![pictures4](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f93a03b3-adc2-4a52-9cf2-61de80fe5b6e)
+
+
+**Slideshow** - Manual slideshow with full set of controls including Next, Previous, Forward + 10, Back -10, Forward +25, Back -25, [Information](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301) and Exit <br>
+**Timed Slideshow** - Similar to the manual slideshow except pictures are advanced  based upon the [Picture Slideshow Pause setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) (2-20 seconds).  The timed slideshow has the same controls as the manual slideshow with the addition of Pause and Resume.  
+**Slideshow - Continuous** - Same as Timed Slideshow except continuous playback in a loop until stopped  <br>
 **Pictures Normal Delay** - Displays individual pictures for length of time in the [Picture Slideshow Pause setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) <br>
 **Pictures Extended Delay** - Same as Pictures Normal Delay except the view time is 3X longer <br>
 
-Cancelling out allows individually selection of pictures to display with no timers or slideshows.
+<br>
+
+**Picture / Slideshow Notes**
+
+* The slideshow menu can be made automation by enabling the [automatic slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) setting. 
+* Cancelling out allows individually selection of pictures to display with no timers or slideshows.
+* All three slideshow options have a feature rich [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301) which displays the image description in Mezzmo.
 
 <br>
 
