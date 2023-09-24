@@ -50,7 +50,7 @@ The Mezzmo Kodi addon allows full browsing of your Mezzmo picture library.
 
 ![pictures3](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/a9a6811c-545a-4cd0-b20b-7ca34961a843)
 
-Beginning with versions 1.1.9.5 / 2.1.9.5 the slideshow capability was completely rewritten to provide 3 different slide slow options with a full set of slide controls.
+Beginning with versions 1.1.9.5 / 2.1.9.5 the slideshow capability was completely rewritten to provide 3 different slideslow options with a full set of slide controls.
 
 ![pictures4](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f93a03b3-adc2-4a52-9cf2-61de80fe5b6e)
 
@@ -68,6 +68,7 @@ Beginning with versions 1.1.9.5 / 2.1.9.5 the slideshow capability was completel
 * The slideshow menu can be made automation by enabling the [automatic slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) setting. 
 * Cancelling out allows individually selection of pictures to display with no timers or slideshows.
 * All three slideshow options have a feature rich [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301) which displays the image description in Mezzmo.
+* All slideshow movement controls can be triggered from either a keyboard or a remote control.
 
 <br>
 
