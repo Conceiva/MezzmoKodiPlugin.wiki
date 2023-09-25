@@ -1,4 +1,4 @@
-Last updated September 24, 2023
+Last updated September 25, 2023
 
 Here are some various views of a library in Mezzmo and in Kodi with the Mezzmo Kodi addon.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.   There are also a rich set of playlist builders including [Smart Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#smart-playlists) and [Active Playlists](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#active-playlists).  These allow you to build your own specific playlists based upon a powerful set of database query tools.  In addition you can customize the sorting order of titles, add keywords for creating your own centralized favorites, customize how your [titles appear](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#display-titles) in Kodi and much more.  See the [Mezzmo website](http://www.conceiva.com/products/mezzmo/screenshots.asp) for even more information and screenshots. 
 
@@ -67,6 +67,7 @@ Beginning with versions 1.1.9.5 / 2.1.9.5 the slideshow capability was completel
 
 * The slideshow menu can be made automation by enabling the [automatic slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) setting. 
 * Cancelling out allows individually selection of pictures to display with no timers or slideshows.
+* Slideshows can handle up to 1,000 pictures
 * All three slideshow options have a feature rich [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301) which displays the image description in Mezzmo.
 * All slideshow movement controls can be triggered from either a keyboard or a remote control.
 * The description section on the information screen is limited to 8 lines.  Additional lines will be truncated on the display and three dots will replace the remaining description.
