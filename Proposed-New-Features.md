@@ -1,4 +1,4 @@
-Last updated September 17, 2023
+Last updated September 25, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -13,7 +13,7 @@ Jeff
 ### Only Discover Mezzmo Servers
 
 Added September 9, 2023 <br>
-Updated September 17, 2022 - **New feature Added to v1.1.9.4 and v2.1.9.4**
+Updated September 17, 2023 - **New feature Added to v1.1.9.4 and v2.1.9.4**
 
 The Mezzmo Kodi Addon currently attempts to find all UPnP servers on your network but you can limit displaying only Mezzmo servers in the [View Settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).  This proposal would add an additional option in the [Timers & Servers Settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) to only discover Mezzmo servers and ignore other UPnP servers on your network.  This would allow the addon to start faster and not be bothered by other UPnP servers going up / down.   
 
@@ -23,9 +23,9 @@ The Mezzmo Kodi Addon currently attempts to find all UPnP servers on your networ
 ### Add full controls to slideshow viewer
 
 Added September 9, 2023 <br>
-Status: Being researched
+Updated September 25, 2023 - **New feature Added to v1.1.9.5 and v2.1.9.5**
 
-The Mezzmo Kodi Addon has a built-in picture / image slide show viewer with [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) to control playback.  The slide show viewer can handle up to 1,000 images.  The current controls though are limited to Stop, Pause and Resume.  This proposal would add controls to go forward and backwards in the slideshow.
+The Mezzmo Kodi Addon has a built-in picture / image slide show viewer with [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) to control playback.  The slide show viewer can handle up to 1,000 images.  The current controls though are limited to Stop, Pause and Resume.  This proposal would add controls to go forward and backwards in the slideshow.  See [Library Picture Views](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) for complete details on the implemented feature updates. 
 
 <br>
 
