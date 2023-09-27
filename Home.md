@@ -45,6 +45,7 @@ Versions 1.1.8.9 / 2.1.8.9 add another major new feature, [Mezzmo Fast Sync](htt
 
 Versions 1.1.8.7 / 2.1.8.7 add a major new feature, [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) to provide a theater like experience by playing a predefined set of movie trailers prior to the main feature.  The previews can be from the current year or the year the movie was released.  The main feature automatically starts after the previews, just like at the movies. 
 
+<br>
 
 ***
 ### Mezzmo addon features
