@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated September 17, 2023
+Updated September 27, 2023
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -31,6 +31,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
+Versions 1.1.9.5 / 2.1.9.5 feature a complete rewriting of the built-in [slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) now providing provide 3 different slideslow options (manual, automatic and continuous) with a full set of slide navigation controls and an [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301).  It continues to support up to 1,000 pictures / images.
+
 Versions 1.1.9.4 / 2.1.9.4 add a feature and [addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) to allow only discovering and saving Mezzmo servers vs. all UPnP servers on your network.  When enabled this allows the addon to start faster and not be bothered by other UPnP servers going up / down.
 
 Versions 1.1.9.3 / 2.1.9.3 add a [new setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) called Sever No Response Dialog Box.  When enabled it will display an OK dialog box when a sever stops responding.  When disabled it displays a Kodi notification message.  This release improves stability for the sync process since the introduction of Fast Sync in releases 1.1.8.9 / 2.1.8.9.
@@ -42,13 +44,6 @@ Versions 1.1.9.1 / 2.1.9.1 add support for MediaMonkey UPnP servers and an optio
 Versions 1.1.8.9 / 2.1.8.9 add another major new feature, [Mezzmo Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-fast-sync), which allows selecting a faster sync refresh interval between Mezzmo and Kodi.  You can now select 1-5 minutes.  This is primarily important when running the Mezzmo Kodi addon in native mode operation.  In GUI mode updates are instantaneous due to GUI mode reading directly from the Mezzmo database vs. native mode reads from the Kodi database.
 
 Versions 1.1.8.7 / 2.1.8.7 add a major new feature, [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) to provide a theater like experience by playing a predefined set of movie trailers prior to the main feature.  The previews can be from the current year or the year the movie was released.  The main feature automatically starts after the previews, just like at the movies. 
-
-[Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) feature is an additional context menu item, like Mezzmo Moviesets and Collections, which will provide a quick access listing of all Mezzmo keywords (Kodi tags) and when clicked with return a listing of library content that contains the selected keyword. Now you don't even need to create a Smart Playlist if you were using the keywords in Mezzmo just to filter on favorite content. Just add the keywords to your library content in Mezzmo and it is automatically available in Mezzmo Keywords.  This is an innovative, quick and easy way to access your favorite content.
-
-[ Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) is a new feature which allows quick context menu access to all movies in a user defined movie collection. Other solutions either don't support movie collections (sometimes called versions) or require complicated file naming conventions, folder structures and similar. The Mezzmo Kodi Addon approach requires nothing complicated and is simply driven by Mezzmo keywords which contain the string ### in a keyword. Movie collections can be different versions, releases, formats or any other movie collection grouping you wish to define. They don't need to have anything in common other than the same keyword containing ###.  The Mezzmo music collection feature also supports music videos and the context menu will change to Mezzmo Music Video Collection when positioned on a music video. 
-
-The Mezzmo Kodi addon has long supported moviesets automatically.  [Movieset Quick Access](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#movieset-quick-access) has been added to both GUI and Native modes to allow quick access to moviesets.  This feature searches your Mezzmo server and returns all of the movies in the set.
-
 
 
 ***
