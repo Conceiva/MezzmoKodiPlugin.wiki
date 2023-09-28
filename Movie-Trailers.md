@@ -108,7 +108,7 @@ When launched the Mezzmo Movie Previews feature will play movie trailers prior t
 **Mezzmo Movie Preview Notes**
 
 * When you first install the Mezzmo Kodi addon or upgrade to versions 1.1.8.7 / 2.1.8.7 the Mezzmo Movie Previews feature will not work and you will get a message stating that no trailers were found and the main movie is starting.  This is because the Mezzmo Movie Previews feature needs information from Mezzmo like the release year of the movie and such. This will get updated during the daily sync process or you can initiate a manual [on demand](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) full sync. New movies added to Mezzmo will update the trailer database as they are added and then sync'd with Kodi.<br>
-* If you are not running [local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) but have prefer local trailers enabled,  you will encounter the same situation as above.  This is because the addon has setup to prefer local trailers but none were found.  If you disable prefer local trailers the Mezzmo Movie Previews will operate but with You Tube trailers.  This will work but is unlikely to be an optimal experience. <br> 
+* If you are not running [local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) but have prefer local trailers enabled,  you will encounter the same situation as above.  This is because the addon is setup to prefer local trailers but none were found.  If you disable prefer local trailers the Mezzmo Movie Previews will operate but with You Tube trailers.  This will work but is unlikely to be an optimal experience. <br> 
 
  
  
