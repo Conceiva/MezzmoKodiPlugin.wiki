@@ -188,7 +188,7 @@ The new selective sync setting would only be visible if Kodi Native Mode Sync is
 <br>
 <br>
 
-![resume_error](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/b39f9f21-fb5c-4134-a207-2e6d22ea76a1)
+
 
 
 
