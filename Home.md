@@ -31,9 +31,9 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
-Versions 1.1.9.6/2.1.9.6 Improved sync timer logic to avoid potential race condition between fast sync and hourly sync timers.  They also added safety check to reset fast sync timer flag after an hour.  Version 2.1.9.6 Updated the video database version for Kodi Omega 21 Alpha 3 and higher support  
+Versions 1.1.9.6/2.1.9.6 Improved sync timer logic to avoid potential race condition between fast sync and hourly sync timers.  They also added safety check to reset fast sync timer flag after an hour.  Version 2.1.9.6 updated the video database version for Kodi Omega 21 Alpha 3 and higher support  
 
-Versions 1.1.9.5 / 2.1.9.5 feature a complete rewriting of the built-in [slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) now providing provide 3 different slideslow options (manual, automatic and continuous) with a full set of slide navigation controls and an [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301).  It continues to support up to 1,000 pictures / images.
+Versions 1.1.9.5 / 2.1.9.5 feature a complete rewriting of the built-in [slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) now providing provide 3 different slideshow options (manual, automatic and continuous) with a full set of slide navigation controls and an [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301).  It continues to support up to 1,000 pictures / images.
 
 Versions 1.1.9.4 / 2.1.9.4 add a feature and [addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) to allow only discovering and saving Mezzmo servers vs. all UPnP servers on your network.  When enabled this allows the addon to start faster and not be bothered by other UPnP servers going up / down.
 
