@@ -1,4 +1,4 @@
-Last updated September 25, 2023
+Last updated October 28, 2023
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -7,6 +7,18 @@ This Wiki page is to present new feature proposals for users to comment and prov
 Thanks,
 
 Jeff
+
+<br>
+
+
+### Trailer Playback Counters
+
+Added October 28, 2023 <br>
+Status - Being researched
+
+The [Mezzmo Movie Previews feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) is a great way to have a theater-like experience from your movie library.  With the [trailer addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) you can select up to 6 movie trailers to watch prior to starting the main movie.  This feature tracks whether you have already seen a specific trailer for the current day and will not present the same trailer twice in a single day.  However, the trailer playcount is reset each night during the daily maintenance process.
+
+What this proposal would do is add an additional setting to the [trailer addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) which would allow retaining the playcounts for multiple days, based upon the setting.  An option might be for 1 day, 1 week or 1 month afterwards the playcounts get reset to 0.  Noe that this is a Kodi client-by-client basis and trailer playcounts (or last time played) values are not shared amongst clients.    
 
 <br>
 
