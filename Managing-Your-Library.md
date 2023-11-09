@@ -269,7 +269,7 @@ Here is a table of examples and the associated keyword handling:
 | Mezzmo Keyword Example  |                       Mezzmo Keyword Results                             |
 |-------------------------|--------------------------------------------------------------------------|
 | My Movies               |  Syncs to Kodi tags and visible in Mezzmo Keywords feature               |
-| ###My Movies            |  Mezzmo collection no sync to Kodi tags not visible in Mezzmo Keywords   |
+| ###My Movies            |  Mezzmo collection sync to Kodi tags not visible in Mezzmo Keywords      |
 | ###My Movies nosync     |  Mezzmo collection no sync to Kodi tags not visible in Mezzmo Keywords   |
 | My movies nosync        |  No sync to Kodi tags and visible in Mezzmo Keywords                     |
 | My movies noview        |  Syncs to Kodi tags not visible in Mezzmo Keywords                       |
