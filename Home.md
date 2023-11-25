@@ -32,9 +32,7 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 **Major New Features and Fixes**
 
 November 24, 2023 - Versions 1.1.9.7/2.1.9.7 provide a couple of minor bug fixes but but are mostly focused on adding tight integration with
-the recently released[ Mezzmo Movie Trailers 2 channel](https://github.com/Conceiva/MovieTrailer/wiki) and upcoming Mezzmo
-TV Shows trailer channel. Now you can browse new, upcoming, popular and more
-movie trailers while having [quick access](https://github.com/Conceiva/MovieTrailer/wiki/Library-Views) to see if the movies are already in your
+the recently released[ Mezzmo Movie Trailers 2 channel](https://github.com/Conceiva/MovieTrailer/wiki) and upcoming [Mezzmo TV Show Trailers channel](https://github.com/Conceiva/TVTrailer/wiki). Now you can browse new, upcoming, popular and more movie trailers while having [quick access](https://github.com/Conceiva/MovieTrailer/wiki/Library-Views) to see if the movies are already in your
 Mezzmo / Kodi library, all without any additional Kodi addons or changes.
 
 October 21, 2023 - Versions 1.1.9.6/2.1.9.6 Improved sync timer logic to avoid potential race condition between fast sync and hourly sync timers.  They also added safety check to reset fast sync timer flag after an hour.  Version 2.1.9.6 updated the video database version for Kodi Omega 21 Alpha 3 and higher support  
