@@ -116,7 +116,7 @@ Click here to ([see more](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Nati
 
 ### GUI Based Library Editor
 
-Mezzmo provides a powerful GUI driven library editor which gives you full control and easier ways to update your library without writing SQL code or struggling through file naming standards, complicated metadata scrapers, complex path statements and similar.  [Click here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) to see a better way to manage your library across all clients. <br> <br>
+Mezzmo provides a powerful GUI driven library editor which gives you full control and easier ways to update your library without writing SQL code or struggling through file naming standards, complicated metadata scrapers, complex path statements, NFO files and similar.  [Click here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) to see a better way to manage your library across all clients. <br> <br>
 
 ![mezzmo_properties_combined](https://user-images.githubusercontent.com/63779136/164066248-c48f89c3-665e-4991-b881-2ca6b22fb435.jpg)
 
