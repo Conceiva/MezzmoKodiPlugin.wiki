@@ -31,6 +31,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
+December 9, 2023 - Versions 1.1.9.8/2.1.9.8 provide a bug fix introduced in version v1.1.9.7/2.1.9.7 which was causing an exception error when browsing non-video library items.  This was due to the introduction of the Mezzmo Movie Trailers and Mezzmo TV Show Trailers Kodi library matching for existing movies and TV series. 
+
 November 24, 2023 - Versions 1.1.9.7/2.1.9.7 provide a couple of minor bug fixes but but are mostly focused on adding tight integration with
 the recently released[ Mezzmo Movie Trailers 2 channel](https://github.com/Conceiva/MovieTrailer/wiki) and upcoming [Mezzmo TV Show Trailers channel](https://github.com/Conceiva/TVTrailer/wiki). Now you can browse new, upcoming, popular and more movie trailers while having [quick access](https://github.com/Conceiva/MovieTrailer/wiki/Library-Views) to see if the movies are already in your
 Mezzmo / Kodi library, all without any additional Kodi addons or changes.
@@ -45,7 +47,6 @@ September 5, 2023 - Versions 1.1.9.3 / 2.1.9.3 add a [new setting](https://githu
 
 July 18, 2023 - Versions 1.1.9.2 / 2.1.9.2 add a [new setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) to address issue where some Kodi skins (such as Confluence) do not automatically refresh after playing a Kodi playlist created by [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews).  This new setting allows for the Mezzmo Kodi addon to perform the refresh automatically. 
 
-July 7, 2023 - Versions 1.1.9.1 / 2.1.9.1 add support for MediaMonkey UPnP servers and an option for dynamic music playlists for UPnP servers.  This feature will build an automatic music playlist when browsing UPnP music sources and add a context menu item to launch it for playback.  These versions also improve local trailer support information by allowing users to select the colors and more information for local YouTube, local IMDB and Internet YouTube trailers.  Now you can [easily distinguish](https://user-images.githubusercontent.com/63779136/249785704-9693acfd-9445-4585-ba7c-bbb82b6e1e69.jpg) which trailer you want to play and the source type. 
 
 <br>
 
