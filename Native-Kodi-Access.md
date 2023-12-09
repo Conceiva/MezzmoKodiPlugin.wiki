@@ -59,7 +59,7 @@ The Mezzmo Selective Sync Tag setting is only be visible if Kodi Native Mode Syn
 
 Mezzo Fast Sync is a feature for native mode operation in Kodi to speed up how often each Kodi client checks the Mezzmo server for new content and new bookmarks / resume points.  This feature is available in versions 1.1.8.9 / 2.1.8.9 of the Mezzmo Kodi addon and requires Mezzmo version 6.0.7.14 or higher.  A Mezzmo patch can be requested from [support](mailto:support@conceiva.com) at Mezzmo.  The Fast Sync option is enabled in the Native section of the [addon options](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#native--mode).
 
-The options are 0 to 5 minutes.  0 is the default setting.  1-5 sets the check frequency, in minutes, for how often the Mezzmo Kodi addon will check the Mezzmo server.  If something is playing in Kodi or another sync process is running (i.e. hourly or daily) Fast Sync will skip checking the Mezzmo server until the video or sync process completes.  
+The options are 0 to 5 minutes.  0 is the default setting / disabled.  1-5 sets the check frequency, in minutes, for how often the Mezzmo Kodi addon will check the Mezzmo server.  If something is playing in Kodi or another sync process is running (i.e. hourly or daily) Fast Sync will skip checking the Mezzmo server until the video or sync process completes.  
 
 The Fast Sync process does not write full sync statistics to the Kodi logfile or the Mezzmo Kodi addon [Performance & Stats](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) database, like the hourly / daily processes do.  This is to avoid cluttering the logs and database.  Instead, when  Fast Sync is enabled, it will write a log message once an hour similar to this:
 
@@ -110,7 +110,7 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | CSV data export        |       Yes        |       Yes          |
 | Non-UPnP servers       |       Yes        |        No          |
 | Server autodiscovery   |       Yes        |       Yes          |
-| Mezzmo channels        |       No         | See note 1         |
+| Mezzmo Channels        |       No         | See note 1         |
 
 
 Note 1 - Mezzmo playlists and channels (including Smart, Active and others) can be added to Kodi favourites. <br>
