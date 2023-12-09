@@ -67,7 +67,7 @@ The Fast Sync process does not write full sync statistics to the Kodi logfile or
 info <general>: Mezzmo Fast Sync normal. 30 syncs since last log message.
 
 
-**Note that Fast Sync and Selective Sync currently do not work together with the desired results.  If both are enabled the Fast Sync process will sync things outside of you Selective Sync folder, since it syncs the full Mezzmo server library vs. a subset set of library items like Selective Sync.  If there is a desire  for a Fast Sync solution for Selective Sync uses, it can be looked at for a future release.**
+**Note that Fast Sync and Selective Sync currently do not work together with the desired results.  If both are enabled the Fast Sync process will sync things outside of your Selective Sync folder, since it syncs the full Mezzmo server library vs. a subset set of library items like Selective Sync.  If there is a desire for a Fast Sync solution for Selective Sync uses, it can be looked at for a future release.**
 
 
 
