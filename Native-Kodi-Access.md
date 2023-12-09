@@ -1,4 +1,4 @@
-Last updated May 25, 2023 
+Last updated December 9, 2023 
 
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other UPnP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other UPnP](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support) server content is accessible via the addon GUI mode. 
 
@@ -110,9 +110,10 @@ I've attempted to make as much Mezzmo functionality as possible available via th
 | CSV data export        |       Yes        |       Yes          |
 | Non-UPnP servers       |       Yes        |        No          |
 | Server autodiscovery   |       Yes        |       Yes          |
+| Mezzmo channels        |       No         | See note 1         |
 
 
-Note 1 - Mezzmo playlists (including Smart, Active and others) can be added to Kodi favourites. <br>
+Note 1 - Mezzmo playlists and channels (including Smart, Active and others) can be added to Kodi favourites. <br>
 Note 2 - In Kodi native mode bookmark sharing to Kodi clients and  syncing of new library content from Mezzmo to Kodi are both handled via the sync process and can be delayed up to 60 minutes for the hourly sync.  Leverage [Mezzmo Fast Sync](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-fast-sync) to speed up native mode bookmark / resume point sharing and new content addition to Kodi.   GUI mode bookmark sharing and content additions are immediate since both read directly from the Mezzmo server.
 
 
