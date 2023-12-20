@@ -6,7 +6,7 @@ In addition to tight integration with Mezzmo media servers the Mezzmo Kodi addon
 
 ![UPnP1](https://user-images.githubusercontent.com/63779136/164065047-f8abd3ac-f565-4b88-8d6b-b449b0f534a5.jpg)
 
-Once all have been discovered the Mezzmo Kodi addon will display all UPnP servers it has found.  In addition it will try and maximize the experience based upon what metadata the UPnP server provides.  Mezzmo, by far, will have the broadest set of metadata.  In addition things like background sync and such will only work with a Mezzmo server.  However, displaying of videos, music and pictures will work, if supported by the UPnP server.  In addition the picture slideshow feature is available.  
+Once all have been discovered the Mezzmo Kodi addon will display all UPnP servers it has found.  In addition it will try and maximize the experience based upon what metadata the UPnP server provides.  Mezzmo, by far, will have the broadest set of metadata.  In addition things like background sync and such will only work with a Mezzmo server.  However, displaying of videos, music and pictures will work, if supported by the UPnP server.  In addition the [picture slideshow feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) is available.  
 <br>
 
 ![UPnP2](https://user-images.githubusercontent.com/63779136/164065105-0eabb549-0891-4ae8-8b82-504cb6665e49.jpg)
