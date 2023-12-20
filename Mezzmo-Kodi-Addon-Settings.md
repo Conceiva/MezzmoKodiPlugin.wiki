@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated September 16, 2023
+Last updated December 19, 2023
 
 ### Timers & Servers
 
@@ -83,7 +83,7 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 ### Trailers
 
-The Mezzmo Kodi addon provides a set of capabilities for managing trailers and providing a unique experience with Mezzmo Movie Previews.  
+The Mezzmo Kodi addon provides a set of capabilities for managing trailers and providing a unique experience with [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews).  
 
 ![addon_settings24](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/fc050111-bc10-4b02-812f-77963898d905)
 
