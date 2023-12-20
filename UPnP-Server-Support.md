@@ -1,4 +1,4 @@
-Last updated September 16, 2023
+Last updated December 20, 2023
 
 ### Mezzmo Kodi Addon Generic UPnP Server Support
 
