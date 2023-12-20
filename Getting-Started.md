@@ -11,7 +11,7 @@ The Mezzmo Kodi addon was designed to minimize the time spent supporting your Ko
 
 Using the Mezzmo and the Mezzmo Kodi addon is a fairly simple 3 step process:
 
-1. Install Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#installing_mezzmo).  If you are using the Mezzmo Kodi addon with another UPnP / DLNA server then skip to step 3.
+1. Install Mezzmo.  [Detailed instructions.](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_windows_troubleshooting#installing_mezzmo).  If you are using the Mezzmo Kodi addon with [another UPnP / DLNA server](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support) then skip to step 3.
 2. Import your video, music and pictures into Mezzmo.  Click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) to see how to manage your library and add content.  For this phase I suggest going slow and starting with a single folder (i.e. path) in your existing Kodi library.  Remember you are building a new library in Mezzmo but Mezzmo can import your existing NFO files.   
 3. Installation of the Mezzmo Kodi addon is as simple as downloading from [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin) and installing from the zipfile in Kodi.  Detailed instructions can be [found here](http://www.mezzmo.com/wiki/doku.php?id=mezzmo_for_kodi_user_guide#installing_the_mezzmo_for_kodi_add-on_into_your_kodi_setup) .
 
