@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated December 19, 2023
+Last updated December 20, 2023
 
 ### Timers & Servers
 
@@ -73,6 +73,7 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 ![addon_settings18](https://user-images.githubusercontent.com/63779136/235354189-3571bd4f-4bfc-49a5-881d-2be4ecfbd736.jpg)
 
+![addon_settings27](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f76f5c77-e785-4ec4-bcee-3f4b21fcfca0)
 
 
 **Only Show Mezzmo Servers** - The Mezzmo addon works with many other UPnP servers.  Disabling this will display all UPnP servers found.  Default is enabled. <br>
