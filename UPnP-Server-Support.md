@@ -23,7 +23,7 @@ Here are the latest results (September 2023):
 | Windows 10            | Video, Music, Pictures                                                      |
 | Bubble UPnP           | Video, Music  (via proxy mode)                                              |
 | Jellyfin              | Video, Music                                                                |
-| Kodi 18/19            | Video, Music                                                                |
+| Kodi 18-21            | Video, Music                                                                |
 | MediaMonkey           | Music                                                                       |
 | SiliconDust           | Video                                                                       |
 | PlayOn                | Video                                                                       |
