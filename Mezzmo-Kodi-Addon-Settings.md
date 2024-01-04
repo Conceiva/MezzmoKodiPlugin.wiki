@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated December 20, 2023
+Last updated January 4, 2024
 
 ### Timers & Servers
 
@@ -20,11 +20,14 @@ Last updated December 20, 2023
 <br>
 ### Content Control
 
-![addon_settings7](https://user-images.githubusercontent.com/63779136/169711699-477161fc-5ad4-4888-b5e7-3207dcc37bcb.jpg)
+![addon_settings28](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/e3a80e0c-6fd7-42f3-864e-3bf0479dd452)
+trol
+
+
 <br> <br>
 
 **PIN to unlock all content** - Entering Mezzmo assigned PIN will override parental controls for this Kodi client <br>
-**Cache Mezzmo images** - Disable Kodi thumbnail caching always during Mezzmo browsing otherwise Kodi cache timers are updated every 30 minutes.  Disabling can slow down performance.  Default is enabled.<br>
+**Cache Mezzmo images** - Set Kodi thumbnail caching options for Mezzmo artwork.  On enables caching.  off disables caching and clears the cache as you browse the Mezzmo server.  On demand adds a context menu item to allow you to clear the cache at any time.   Default is On.  Even if off the background cache process sets recently used artwork to be refetched every 30 minutes.<br>
 **Kodi DB actor information copy** - Add Mezzmo actor information to Kodi database during playlist browsing.  Automatically disabled by background sync option when enabled and sync is achieved. <br>
 **Add TV Episodes to Kodi DB** - Adds Mezzmo TV episodes to the Kodi database.  By Season checks for a valid season and episode number.  By category checks for the category being TV Show.  Video items which don't match the setting will be added to the Kodi movies folder.  Default is Season. <br>
 **Kodi DB Change detection** - Detect Mezzmo metadata changes during playlist browsing.  Automatically disabled by background sync option when enabled and sync is achieved. <br>
