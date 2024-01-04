@@ -1,4 +1,4 @@
-Last updated August 21, 2023
+Last updated January 4, 2024
 
 ### Mezzmo Kodi Addon Context Menu Additions
 
@@ -39,8 +39,7 @@ After clicking on Mezzmo Set Autostart you will be given a confirmation dialog b
 
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (Handled by Mezzmo Clear Bookmark below).  Another option for resetting the resume position with Mezzmo is to start the video and go to where you want in the file.  Mezzmo automatically picks up the correct resume position when you stop / pause a file or saves it every 30 seconds to Mezzmo while a video or music file is playing.   
 
-
-![item_context10](https://user-images.githubusercontent.com/63779136/216815974-89686401-e69b-4164-b091-1bbbefcf9734.jpg)
+![item_context13](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/1a9e5aa3-8c1b-489b-b500-93127a98ad86)
 
 
 This Mezzmo context submenu will populate based upon certain conditions of the selected movie.  The watched status will be detected, along with trailers, moviesets and bookmarks. Depending on whether these exist will determine if the associated menu option is displayed.
@@ -53,7 +52,7 @@ This Mezzmo context submenu will populate based upon certain conditions of the s
 **Mezzmo Keywords** - Allows quick access to library [content with keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) without the need for smart playlists. <br> 
 **Mezzmo Clear Bookmark** - Clears Mezzmo and Kodi bookmark <br>
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
-
+**Clear Kodi cache** - Clears Kodi cache for Mezzmo Thumbnails.  Needs to be enabled in the addon [Content Control settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control). <br> 
 
 
 ### Music Item Context Menu Additions
