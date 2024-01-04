@@ -1,4 +1,4 @@
-Last updated December 9, 2023 
+Last updated January 4, 2024 
 
 Beginning with versions 1.1.5.5 and 2.1.5.5 the Mezzmo Kodi addon offers significant improvements accessing Mezzmo video content via the native Kodi skin interface.  This is done via additional Kodi database updates for artwork and other metadata via the background sync process and adding many of the context menu options available via the normal Mezzmo GUI. Note that native mode is only available when accessing a Mezzmo server and not other UPnP servers.  This is due to native mode requiring Kodi database updates which are only available via the sync process with Mezzmo servers. [Other UPnP](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support) server content is accessible via the addon GUI mode. 
 
@@ -17,7 +17,7 @@ You can right click on your video items to see an additional set of Mezzmo funct
 
 ![native_kodi2](https://user-images.githubusercontent.com/63779136/168548935-bc3acdeb-7476-4ac1-b386-057b47a3ab2d.jpg)
 
-![native_kodi6](https://user-images.githubusercontent.com/63779136/216816160-c4c07acc-730e-4aff-a2cc-d1f5de15c2d0.jpg)
+![native_kodi7](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/4c7bcf67-7205-4a20-acf0-5bd6e187385f)
 
 
 
@@ -31,6 +31,7 @@ You can right click on your video items to see an additional set of Mezzmo funct
 **Mezzmo Logs & Stats** - Opens the Mezzmo Kodi addon [logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) feature . <br>
 **Mezzmo Search** - Launches the Mezzmo [search feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Searching-Your-Library) which allows searching of your Mezzmo content. <br>
 **Mezzmo Addon GUI** - Launches the Mezzmo addon GUI for browsing your Mezzmo library how it is presented by Mezzmo and the rich Mezzmo features. <br>
+**Clear Kodi cache** - Clears Kodi cache for Mezzmo Thumbnails.  Needs to be enabled in the addon [Content Control settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control). <br> 
 
 
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (handled by Mezzmo Clear Bookmark). 
