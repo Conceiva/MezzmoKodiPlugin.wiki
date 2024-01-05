@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated November 24, 2023
+Updated January 5, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -31,6 +31,9 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
+
+January 5, 2024 - Versions 1.1.9.9/2.1.9.9 contain a couple of new features options [reduce logging](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) to the Kodi.log file and to clear the Kodi cache of Mezzmo data on demand from the [item context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions). There are also a few bug fixes mostly associated with the recent Mezzmo Movie and TV Show Trailers channel updates.  v2.1.9.9 added support for the Kodi Omega beta 2 release.
+
 December 9, 2023 - Versions 1.1.9.8/2.1.9.8 provide a bug fix introduced in version v1.1.9.7/2.1.9.7 which was causing an exception error when browsing non-video library items.  This was due to the introduction of the Mezzmo Movie Trailers and Mezzmo TV Show Trailers Kodi library matching for existing movies and TV series. 
 
 November 24, 2023 - Versions 1.1.9.7/2.1.9.7 provide a couple of minor bug fixes but but are mostly focused on adding tight integration with
@@ -43,9 +46,6 @@ September 25, 2023 - Versions 1.1.9.5 / 2.1.9.5 feature a complete rewriting of 
 
 September 17, 2023 - Versions 1.1.9.4 / 2.1.9.4 add a feature and [addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) to allow only discovering and saving Mezzmo servers vs. all UPnP servers on your network.  When enabled this allows the addon to start faster and not be bothered by other UPnP servers going up / down.
 
-September 5, 2023 - Versions 1.1.9.3 / 2.1.9.3 add a [new setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) called Sever No Response Dialog Box.  When enabled it will display an OK dialog box when a sever stops responding.  When disabled it displays a Kodi notification message.  This release improves stability for the sync process since the introduction of Fast Sync in releases 1.1.8.9 / 2.1.8.9.
-
-July 18, 2023 - Versions 1.1.9.2 / 2.1.9.2 add a [new setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) to address issue where some Kodi skins (such as Confluence) do not automatically refresh after playing a Kodi playlist created by [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews).  This new setting allows for the Mezzmo Kodi addon to perform the refresh automatically. 
 
 
 <br>
