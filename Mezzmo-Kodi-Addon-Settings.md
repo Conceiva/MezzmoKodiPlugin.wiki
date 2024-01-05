@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated January 4, 2024
+Last updated January 5, 2024
 
 ### Timers & Servers
 
@@ -121,10 +121,13 @@ Searches can be initiated from the [context menu](https://github.com/Conceiva/Me
 
 Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and UPnP servers.  This avoids putting Kodi into debug mode to gather this information.
 
-![addon_settings14](https://user-images.githubusercontent.com/63779136/183397991-8b704c0c-bc72-4fef-85f6-2dac7d58cb82.jpg)
+![addon_settings29](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/3bd91153-ab66-45de-b14e-42ceca01ee84)
+
 
 **Mezzmo Server Response Logging** - Enables logging a specific number of Mezzmo server responses before automatically disabling.  Default is disabled. Maximum is 25.<br>
 **UPnP Server Response Logging** - Enables logging a specific number of UPnP server responses before automatically disabling.  Default is disabled. Maximum is 25.
+**Mezzmo Reduced General Logging** - When enabled fewer general information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi addon log viewer. <br>
+**Mezzmo Reduced Sync Logging** - When enabled fewer background sync process information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi addon log viewer. <br> 
 
 <br>
 <br>
