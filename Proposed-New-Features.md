@@ -1,4 +1,4 @@
-Last updated October 28, 2023
+Last updated January 13, 2024
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -11,6 +11,43 @@ Jeff
 <br>
 
 
+### Kodi Movie Versions Integration
+
+Added January 13, 2024 <br>
+Status - Being researched and tracking Kodi feature development
+
+Kodi is introducing a new capability called [Movie Versions](https://forum.kodi.tv/showthread.php?tid=337992) beginning with Kodi 21, Omega.  This feature will become native to Kodi and very useful for stand-alone Kodi instances but does require management of the versions on a Kodi client-by-client basis across multiple Kodi instandes.  The Mezzmo Kodi addon already has this capability called [Mezzmo Movie Collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) which is far more flexible in that it doesn't require any special media naming standards, is centrally managed and supports a broader set of media types.  
+
+What this proposal would do is sync and integrate the Mezzmo Movie Collections into the Kodi Movie Versions which would allow you to leverage the additional Kodi screens / organizational structures and centrally manage the Kodi Movie Versions across Kodi clients via the Mezzmo GUI and the add Movie Collections feature.  It would not allow managing Mezzmo Movie Collections and Kodi's Movie Versions from a Kodi client.  If implemented this sync feature would be an an option setting to enable / disable. 
+
+<br>
+
+### Automatic Playcount Reset
+
+Added January 13, 2024 <br>
+Status - Awaiting feedback
+
+In versions 1.1.9.9 / 2.1.9.9 of the Mezzmo Kodi Addon a safety feature was added which would fix instances where the play count in Mezzmo was negative for some reason and then reset it to 0.  This check is done during the [background sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync).  This proposal would add an option setting where you could set the maximum value of the Mezzmo play count value and when it is reached the Mezzmo Kodi addon would reset it to 0. This would be a global setting and not for individual library media items or media types.  The main value for this could be a sanity check against a runaway play counter.  
+
+<br>
+
+### Local Trailer Volume Adjust
+
+Added January 13, 2024 <br>
+Status - Awaiting feedback
+
+The Mezzmo Kodi addon has a rich set of [movie trailer features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) not found natively in Kodi including support for multiple trailers, high quality local trailers, Mezzmo Movie Previews and more.  If you leverage the [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki) tool to download high quality trailers you have the ability upon download to adjust the volume of the trailers via the [configuration file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).  This is a nice feature but is a one time thing and if you don't get the configuration option right you need to adjust the volume manually during trailer playback.  
+
+This feature is being proposed to provide and on-the-fly ability to adjust the volume on local trailer playback.  I am finding that You Tube trailers often have a higher volume that normal media, especially when using Kodi's stereo upmix to playback the 2 channel trailer audio into a multichannel output.  This can be a bit annoying when using the [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) feature to get a theater-like experience and you have to change  the volume when trailers are playing vs. the main movie.  The current proposal would allow a +/- 10db adjustment of the playback volume.  This could easily be wider, if needed.  It would be a global setting for all local trailers.
+
+Here's a screenshot of the proposed setting.
+
+![local_trailer_volume1](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f1a5de04-90d9-41b9-bd75-b3ec313d9e32)
+
+
+
+<br>
+
 ### Trailer Playback Counters
 
 Added October 28, 2023 <br>
@@ -18,7 +55,7 @@ Status - Being researched
 
 The [Mezzmo Movie Previews feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) is a great way to have a theater-like experience from your movie library.  With the [trailer addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) you can select up to 6 movie trailers to watch prior to starting the main movie.  This feature tracks whether you have already seen a specific trailer for the current day and will not present the same trailer twice in a single day.  However, the trailer playcount is reset each night during the daily maintenance process.
 
-What this proposal would do is add an additional setting to the [trailer addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) which would allow retaining the playcounts for multiple days, based upon the setting.  An option might be for 1 day, 1 week or 1 month afterwards the playcounts get reset to 0.  Noe that this is a Kodi client-by-client basis and trailer playcounts (or last time played) values are not shared amongst clients.    
+What this proposal would do is add an additional setting to the [trailer addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) which would allow retaining the playcounts for multiple days, based upon the setting.  An option might be for 1 day, 1 week or 1 month afterwards the playcounts get reset to 0.  Note that this would be on a Kodi client-by-client basis and trailer playcounts (or last time played) values are not shared amongst clients.    
 
 <br>
 
