@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated January 5, 2024
+Updated January 13, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -25,7 +25,8 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 **Upcoming New Features**
 
 The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  <br>
-**Note that a new feature proposal was added on October 28, 2023.  Please review and provide your input.**
+
+**January 13, 2024 -** new feature proposals were added for [Kodi Movie Versions Integration](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-movie-versions-integration), [Automatic Playcount Reset](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#automatic-playcount-reset) and [Local Trailer Volume Adjust](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#local-trailer-volume-adjust).  Please review these new feature proposals, provide feedback and feel free to suggest others.
 
 <br>
 
