@@ -223,16 +223,21 @@ In order to really stress the system I also had a 10TB file copy running on the 
 
 Kodi can run on a multitude of endpoint devices and operating systems. These various environments have a different performance characteristics and code support for hardware decoding.  This table is a representation of devices which I have tested with Mezzmo and the Mezzmo Kodi addon to help provide same relative performance information. The exact performance for these devices in your environment may be different.    
 
+Check back for updates.
+
+
 |     Device        |     Processor     |     OS       |         HW Decode         |  Display 150 items |   Full sync  |
 |-------------------|-------------------|--------------|---------------------------|--------------------|--------------|
 | Intel NUC 8i7BEH  | i7-8559U  4C/8T   | LibreElec    | MPEG2/4, h264, h265,      |  102 items/sec     |  4m 50s      |
 |                   |                   |              | AV1, VP8/9                |                    |              |
-| Desktop Computer  | i7-4790k 4C/8T    | Windows      | N/A                       |  102 items/sec     |  8m 39s      |
-| Raspberry Pi 4    | BCM2711 ARM 4C/4T | LibreElec    |                           |                    | 51m 20s      |
-| Vero 4K+          | S905D ARM 4C/4T   | OSMC         |                           |                    |              |
+| Desktop Computer  | i7-4790k 4C/8T    | Windows      | N/A                       |  100 items/sec     |  8m 39s      |
+| Raspberry Pi 4    | BCM2711 ARM 4C/4T | LibreElec    | MPEG2/4, h264, VC-1       |   52 items/sec     | 18m 43s      |
+| Raspberry Pi 5    | BCM2712 ARM 4C/4T | Not tested yet                                                               |        
+| Vero 4K+          | S905D ARM 4C/4T   | OSMC         | MPEG2/4, h264, h265, VP9  |   59 items/sec     | 18m 11s      |
 | Vero V            | S905X4 ARM 4C/4T  | OSMC         | MPEG2/4, h264, h265,      |   71 items/sec     | 14m 20s      |
 |                   |                   |              | AV1, HDR, VP9             |                    |              |
-| Beelink n100      | Intel N100 4C/4T  | LibreElec    |                           |                    |              |
+| Beelink N100      | Intel N100 4C/4T  | LibreElec    | MPEG2/4, h264, h265,      |   72 items/sec     |  8m 39s      |
+|                   |                   |              | AV1, VP8/9 , VC-1         |                    |              | 
 
  
 
