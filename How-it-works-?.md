@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated August 13, 2023
+Updated February 5, 2024
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -219,8 +219,17 @@ In order to really stress the system I also had a 10TB file copy running on the 
 ![performance2](https://user-images.githubusercontent.com/63779136/206909258-4449cd5c-54db-47bc-b3a4-cf1ccff0ba7e.jpg)
 
 
+### Endpoint Devices
 
+Kodi can run on a multitude of endpoint devices and operating systems. These various environments have a different performance characteristics and code support for hardware decoding.  This table is a representation of devices which I have tested with Mezzmo and the Mezzmo Kodi addon to help provide same relative performance information. The exact performance for these devices in your environment may be different.    
 
+|     Device        |     Processor     |     OS       |       HW Decode       |  Display 150 items |   Full sync  |
+|-------------------|-------------------|--------------|-----------------------|--------------------|--------------|
+| Intel NUC 8i7BEH  | i7-8559U  4C/8T   | LibreElec    |                       |                    | 5m 21s       |
+| Vero 4K+          | S905D ARM 4C/4T   | LibreElec    |
+| Vero V            | S905X ARM 
+
+ 
 
 
 <br>
