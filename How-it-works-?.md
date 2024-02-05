@@ -225,10 +225,12 @@ Kodi can run on a multitude of endpoint devices and operating systems. These var
 
 |     Device        |     Processor     |     OS       |               HW Decode              |  Display 150 items |   Full sync  |
 |-------------------|-------------------|--------------|--------------------------------------|--------------------|--------------|
-| Intel NUC 8i7BEH  | i7-8559U  4C/8T   | LibreElec    | MPEG2/4, h264, h265, AV1, VP8/9      |  102 items/sec     | 4m 50s       |
+| Intel NUC 8i7BEH  | i7-8559U  4C/8T   | LibreElec    | MPEG2/4, h264, h265, AV1, VP8/9      |  102 items/sec     |  4m 50s      |
+| Desktop Computer  | 
 | Raspberry Pi 4    | BCM2711 ARM 4C/4T | LibreElec    |                                      |                    | 51m 20s      |
-| Vero 4K+          | S905D ARM 4C/4T   | LibreElec    |                                      |                    |              |
-| Vero V            | S905X4 ARM 4C/4T  | LibreElec    | MPEG2/4, h264, h265, AV1, HDR, VP9   |   71 items/sec     | 14m 20s      |
+| Vero 4K+          | S905D ARM 4C/4T   | OSMC         |                                      |                    |              |
+| Vero V            | S905X4 ARM 4C/4T  | OSMC         | MPEG2/4, h264, h265, AV1, HDR, VP9   |   71 items/sec     | 14m 20s      |
+| Beelink n100      | Intel N100 4C/4T  | LibreElec    |
 
  
 
