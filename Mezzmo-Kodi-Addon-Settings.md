@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated January 5, 2024
+Last updated February 16, 2024
 
 ### Timers & Servers
 
@@ -21,10 +21,8 @@ Last updated January 5, 2024
 ### Content Control
 
 ![addon_settings28](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/e3a80e0c-6fd7-42f3-864e-3bf0479dd452)
-trol
 
-
-<br> <br>
+<br> 
 
 **PIN to unlock all content** - Entering Mezzmo assigned PIN will override parental controls for this Kodi client <br>
 **Cache Mezzmo images** - Set Kodi thumbnail caching options for Mezzmo artwork.  On enables caching.  off disables caching and clears the cache as you browse the Mezzmo server.  On demand adds a context menu item to allow you to clear the cache at any time.   Default is On.  Even if off the background cache process sets recently used artwork to be refetched every 30 minutes.<br>
@@ -42,7 +40,6 @@ trol
 **Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Default is enabled. <br>
 **Context Menu Confirmations** - Enable to provide context menu confirmation dialogs for bookmark clearing and watch status updates to protect against accidental changes.  Default is enabled. <br>
 **UPnP Dynamic Music Playlists** - When enabled will create dynamic music playlists for UPnP servers and add a context menu item to play them.  Default is disabled. <br>
-**Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br>
 **Kodi DB clear Mezzmo data on startup** - Clears and/or resync the Mezzmo entries in your Kodi database upon Mezzmo addon startup.  Clear: Just clears Mezzmo data in the Kodi DB.  Full sync: Clears and rebuilds all Mezzmo data in the Kodi DB.  Option will be set to Off when complete. A regular database clear is part of the daily sync process.  This option is for one time clearing.
 <br> <br>
 
@@ -51,7 +48,6 @@ trol
 The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of your Kodi native mode experience.
 
 ![addon_settings20](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/1c4a5177-48f9-4cae-b072-512dde9d43fa)
-
 
 
 **Kodi Native Mode Sync** - Enable for native Kodi Mezzmo data sync.  This is needed to display cast metadata, movie sets and similar in native mode operation.  Default is disabled.  With Mezzmo Kodi addon version 2.1.6.4 and higher along with Kodi 20 (Nexus) or higher this setting also enables the Mezzmo [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) in native mode.  With Kodi 19 and lower the context menu is always enabled. (See note 1) <br>
@@ -89,12 +85,13 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 The Mezzmo Kodi addon provides a set of capabilities for managing trailers and providing a unique experience with [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews).  
 
-![addon_settings24](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/fc050111-bc10-4b02-812f-77963898d905)
-
+![addon_settings31](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/4750f4fe-4ab9-4263-8ad9-3826020f4487)
 
 
 **Multiple Trailer Count** - Sets the number of trailers to display when accessed via the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers).  0 is disabled, 10 is default and 20 is maximum. <br>
 **Mezzmo Movie Preview Count** - [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) feature number of trailers to play before the main movie 0-6. 0 = disabled. Default is 3. <br>
+**Mezzmo Preview Trailer Volume Adjust %** - Adjusts Mezzmo Preview trailer playback volume.  This can be used when the Mezzmo Preview trailer volume is different than the main movie.  Default is 100 percent. <br>
+**Mezzmo Preview Movie Volume Adjust %**- Adjusts Mezzmo Preview movie playback volume.  This can be used when the Mezzmo Preview movie volume is different than the trailer volume.  Default is 100 percent. <br>
 **Prefer Local Trailers** - When enabled will only sync local trailers to Kodi when found otherwise You Tube trailers will sync.  Also the Mezzmo Movie Preview feature will only play local trailers.  Default is enabled. See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) for more information. <br>
 **Release Year Trailers** - When enabled the Mezzmo Movie Preview trailers will be from the year the movie was released to recreate a theater like experience.  If disabled they will be from the current year.  Default is enabled. <br>
 **Refresh Screen After Preview Playback** - When enabled will refresh the Kodi screen after playback of the main movie completes.  Not all Kodi skins (such as Confluence) refresh properly after playing a playlist.  Enabling this resolves the issue.  Default is disabled. <br>
@@ -121,13 +118,15 @@ Searches can be initiated from the [context menu](https://github.com/Conceiva/Me
 
 Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and UPnP servers.  This avoids putting Kodi into debug mode to gather this information.
 
-![addon_settings29](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/3bd91153-ab66-45de-b14e-42ceca01ee84)
+![addon_settings30](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/6152a1c6-0b3f-491b-810c-076836d94a83)
+
 
 
 **Mezzmo Server Response Logging** - Enables logging a specific number of Mezzmo server responses before automatically disabling.  Default is disabled. Maximum is 25.<br>
 **UPnP Server Response Logging** - Enables logging a specific number of UPnP server responses before automatically disabling.  Default is disabled. Maximum is 25. <br>
 **Mezzmo Reduced General Logging** - When enabled fewer general information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi addon log viewer. <br>
-**Mezzmo Reduced Sync Logging** - When enabled fewer background sync process information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi [addon log viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics). <br> 
+**Mezzmo Reduced Sync Logging** - When enabled fewer background sync process information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi [addon log viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics). <br>
+**Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br> 
 
 <br>
 <br>
