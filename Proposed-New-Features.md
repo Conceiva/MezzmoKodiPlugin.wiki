@@ -1,4 +1,4 @@
-Last updated January 13, 2024
+Last updated February 16, 2024
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -34,7 +34,7 @@ In versions 1.1.9.9 / 2.1.9.9 of the Mezzmo Kodi Addon a safety feature was adde
 ### Local Trailer Volume Adjust
 
 Added January 13, 2024 <br>
-Status - Awaiting feedback
+Updated February 16, 2024 - **New feature Added to v2.2.0.0.  Not added to Kodi 18 addon version**
 
 The Mezzmo Kodi addon has a rich set of [movie trailer features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) not found natively in Kodi including support for multiple trailers, high quality local trailers, Mezzmo Movie Previews and more.  If you leverage the [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki) tool to download high quality trailers you have the ability upon download to adjust the volume of the trailers via the [configuration file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).  This is a nice feature but is a one time thing and if you don't get the configuration option right you still need to adjust the volume manually during trailer playback.  
 
