@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated January 13, 2024
+Updated February 19, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -26,12 +26,14 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  <br>
 
-**January 13, 2024 -** new feature proposals were added for [Kodi Movie Versions Integration](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-movie-versions-integration), [Automatic Playcount Reset](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#automatic-playcount-reset) and [Local Trailer Volume Adjust](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#local-trailer-volume-adjust).  Please review these new feature proposals, provide feedback and feel free to suggest others.
+**January 13, 2024 -** new feature proposals were added for [Kodi Movie Versions Integration](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-movie-versions-integration) and [Automatic Playcount Reset](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#automatic-playcount-reset).  Please review these new feature proposals, provide feedback and feel free to suggest others.
 
 <br>
 
 **Major New Features and Fixes**
 
+
+February 19, 2024 - Versions 1.2.0.0/2.2.0.0 have a number of bug fixes, improved sync process hardening and other fixes.  New features include the ability to quick launch into all episodes in a TV series from the context menu, the ability to [adjust the volume for trailers and movies](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) in advance for [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers), support for Kodi Omega v21 Beta 3 and more. 
 
 January 5, 2024 - Versions 1.1.9.9/2.1.9.9 contain a couple of new features options [reduce logging](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) to the Kodi.log file and to clear the Kodi cache of Mezzmo data on demand from the [item context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions). There are also a few bug fixes mostly associated with the recent Mezzmo Movie and TV Show Trailers channel updates.  v2.1.9.9 added support for the Kodi Omega beta 2 release.
 
@@ -42,10 +44,6 @@ the recently released[ Mezzmo Movie Trailers 2 channel](https://github.com/Conce
 Mezzmo / Kodi library, all without any additional Kodi addons or changes.
 
 October 21, 2023 - Versions 1.1.9.6/2.1.9.6 Improved sync timer logic to avoid potential race condition between fast sync and hourly sync timers.  They also added safety check to reset fast sync timer flag after an hour.  Version 2.1.9.6 updated the video database version for Kodi Omega 21 Alpha 3 and higher support  
-
-September 25, 2023 - Versions 1.1.9.5 / 2.1.9.5 feature a complete rewriting of the built-in [slideshow viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) now providing provide 3 different slideshow options (manual, automatic and continuous) with a full set of slide navigation controls and an [information screen](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/86e8bc8b-5fb3-4241-b0a4-e1ecca978301).  It continues to support up to 1,000 pictures / images.
-
-September 17, 2023 - Versions 1.1.9.4 / 2.1.9.4 add a feature and [addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers) to allow only discovering and saving Mezzmo servers vs. all UPnP servers on your network.  When enabled this allows the addon to start faster and not be bothered by other UPnP servers going up / down.
 
 
 
