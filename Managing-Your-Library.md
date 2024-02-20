@@ -1,5 +1,5 @@
 
-<br>Last updated January 16, 2024
+<br>Last updated February 20, 2024
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -69,6 +69,28 @@ If you do want to sync your home movies and personal content with Kodi (mainly f
 
 
 You can see the count of nosync videos in the [sync statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics#mezzmo-kodi-addon-logs--statistics).  If you want a complete list of all items marked for nosync use the [CSV export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export#csv-data-export) function in the addon and select ADDON DB - No Sync Videos.   
+
+
+### Kodi Selective Sync
+
+ **New feature Added to v1.1.6.6 and v2.1.6.6**
+
+The Mezzmo Kodi addon, like a number of other synchronization solutions which sync Kodi data to an external source, is an all or nothing solution except for [parental controls](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#parental-controls). Even with parental controls it becomes an all or nothing per device so if you wanted to run multiple profiles in Kodi, each with a different view of your Mezzmo library in Kodi, that currently isn't supported by the addon or many other external sync solutions. 
+
+What this proposal may provide is up to 4 different user selectable, fully customizable, sync profiles for your Kodi instances.  These can be shared across Kodi instances and tied to your Kodi profiles.  
+
+Here's how it might work.  First, in Mezzmo you would create a smart playlist for each sync profile with a special name tag that the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) would tie to your Kodi profile and/or device.  There are a couple of specific items that would need to be in the smart playlist, specifically be located at the video level in your Mezzmo library, have a tag in the name of ###1, ###2, ###3 or ###4, and be sorted by most recently added.  Everything else could leverage the full power of the Mezzmo [smart playlists](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists).  
+
+In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1".  The Shared Folders part of the name is irrelevant and can be anything you want.  The ###1 is the important part.
+
+![proposal7](https://user-images.githubusercontent.com/63779136/190845421-82093270-5b1f-4ace-b726-9fd0b165bfb1.jpg)
+
+The second step would be to select the associated tag in the Mezzmo Kodi addon native mode settings.  The new selective sync setting would have 5 options, All, ###1,  ###2, ###3 and ###4 which would align to special tags in the smart playlists with the default setting being All.  If you wanted to change what is shared via the sync process you simply would update the smart playlist criteria on Mezzmo which would either then be picked up automatically by the hourly / daily sync process on each Kodi instance or you could force an immediate between Kodi and Mezzmo in the recently [added feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features/_edit#immediate-full-sync) above.  
+
+The new selective sync setting would only be visible if Kodi Native Mode Sync is enabled, which controls the overall sync process. It also would have a safety feature that if the selected smart playlist tag isn't found on Mezzmo it would fall back to synchronizing everything and write a message to the sync logs indicated the selective sync tag wasn't found.  An option could be to have a popup user notification but that might be more difficult to track state and avoid multiple popups, unless it also resets the addon setting back to All when a tag isn't found.
+      
+
+![proposal8](https://user-images.githubusercontent.com/63779136/190846049-008d3408-bf7c-49ac-b4d2-9d1469e77d9e.jpg)
 
 
 ### UserPoster
