@@ -217,20 +217,7 @@ The Mezzmo Kodi addon, like a number of other synchronization solutions which sy
 
 What this proposal may provide is up to 4 different user selectable, fully customizable, sync profiles for your Kodi instances.  These can be shared across Kodi instances and tied to your Kodi profiles.  
 
-Here's how it might work.  First, in Mezzmo you would create a smart playlist for each sync profile with a special name tag that the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) would tie to your Kodi profile and/or device.  There are a couple of specific items that would need to be in the smart playlist, specifically be located at the video level in your Mezzmo library, have a tag in the name of ###1, ###2, ###3 or ###4, and be sorted by most recently added.  Everything else could leverage the full power of the Mezzmo [smart playlists](http://www.mezzmo.com/wiki/doku.php?id=using_smart_playlists).  
-
-In this example I chose to sync two folders with the smart playlist name of "Shared Folders ###1".  The Shared Folders part of the name is irrelevant and can be anything you want.  The ###1 is the important part.
-
-![proposal7](https://user-images.githubusercontent.com/63779136/190845421-82093270-5b1f-4ace-b726-9fd0b165bfb1.jpg)
-
-The second step would be to select the associated tag in the Mezzmo Kodi addon native mode settings.  The new selective sync setting would have 5 options, All, ###1,  ###2, ###3 and ###4 which would align to special tags in the smart playlists with the default setting being All.  If you wanted to change what is shared via the sync process you simply would update the smart playlist criteria on Mezzmo which would either then be picked up automatically by the hourly / daily sync process on each Kodi instance or you could force an immediate between Kodi and Mezzmo in the recently [added feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features/_edit#immediate-full-sync) above.  
-
-The new selective sync setting would only be visible if Kodi Native Mode Sync is enabled, which controls the overall sync process. It also would have a safety feature that if the selected smart playlist tag isn't found on Mezzmo it would fall back to synchronizing everything and write a message to the sync logs indicated the selective sync tag wasn't found.  An option could be to have a popup user notification but that might be more difficult to track state and avoid multiple popups, unless it also resets the addon setting back to All when a tag isn't found.
-      
-
-![proposal8](https://user-images.githubusercontent.com/63779136/190846049-008d3408-bf7c-49ac-b4d2-9d1469e77d9e.jpg)
-
-![dynamic_playlist](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/bf403935-c22a-45ff-8e03-02ea6eedeeea)
+[Click here for more Kodi Selective Sync feature details](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library/_edit#kodi-selective-sync)
 
 
 <br>
