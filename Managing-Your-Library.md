@@ -1,5 +1,5 @@
 
-<br>Last updated February 20, 2024
+<br>Last updated March 2, 2024
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -110,6 +110,21 @@ This will select all items you want to change.  Then, while they are all selecte
  
 ![bulk_update2](https://user-images.githubusercontent.com/63779136/175782198-d03a8ca9-4478-43b3-842e-15de3e42dd31.jpg)
 
+
+### Mezzmo Maximum Playcount
+
+If you have Mezzmo playlists which are based upon the playcount for a specific video you may notice that it is possible for for things to go askew where a Mezzmo playcount can go negative or very high.  I have found that this is rare but when it occurs the cause is often playing back live OTA DVR streams while they are still recording while also stopping pausing, rewinding and similar.  The bottom line is that things can go wrong with playcounts and Kodi (nor most clients) provide a real way to manage this.  
+
+Beginning with version 2.2.0.1 of the Mezzmo Kodi addon a new feature called Mezzmo Maximum Playcount was introduced as a settings option [under the Diagnostics tab](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics).  This option has settings which allow for handling negative playcounts or excessively high playcounts with an option on how to handle them.  The default setting is **OFF** which disables the feature.  Then there are 3 main actions, which correspond with what to do and a value which corresponds when to take the action.  
+
+|    **Option**   |                        **Action Taken**                                                                        |
+|-----------------|----------------------------------------------------------------------------------------------------------------|
+|  **Log**        | Logs to the [addon sync logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) indicate the maximum playcount value has been exceeded
+| **LastPlayed**    | Action taken will correspond to whether a video has been played or not (i.e. it has a last played value).  If the maximum playcount is exceeded and the video has a lastplayed value the playcount will be reset to 1.  If the maximum playcount has been exceeded and the file has never been played (a rare condition) the playcount will be set to 0. 
+| **NotPlayed**     | If the maximum playcount is exceeded the playcount will be reset to 0, regardless of whether thee is a LastPlayed date/time value for the video.
+|  **Reset**        | If the maximum playcount is exceeded the playcount will be reset to 1, regardless of whether thee is a LastPlayed date/time value for the video. 
+
+The value options for the maximum playcount and when action will be taken are 50, 100, 250, 500 and 1000. Note that the Mezzmo Maximum Playcount feature is only available on the Kodi 19+ version of the Mezzmo Kodi Addon. 
  
 
 ### Playlists and Keywords
