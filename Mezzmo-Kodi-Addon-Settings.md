@@ -120,7 +120,8 @@ Searches can be initiated from the [context menu](https://github.com/Conceiva/Me
 
 Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and UPnP servers.  This avoids putting Kodi into debug mode to gather this information.
 
-![addon_settings30](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/6152a1c6-0b3f-491b-810c-076836d94a83)
+![addon_settings33](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/37de729c-4338-4bb6-b1e0-3f6c98457134)
+
 
 
 
