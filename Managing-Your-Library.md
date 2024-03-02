@@ -124,7 +124,13 @@ Beginning with version 2.2.0.1 of the Mezzmo Kodi addon a new feature called Mez
 | **NotPlayed**     | If the maximum playcount is exceeded the playcount will be reset to 0, regardless of whether thee is a LastPlayed date/time value for the video.
 |  **Reset**        | If the maximum playcount is exceeded the playcount will be reset to 1, regardless of whether thee is a LastPlayed date/time value for the video. 
 
-The value options for the maximum playcount and when action will be taken are 50, 100, 250, 500 and 1000. Note that the Mezzmo Maximum Playcount feature is only available on the Kodi 19+ version of the Mezzmo Kodi Addon. 
+The value options for the maximum playcount and when action will be taken are 50, 100, 250, 500 and 1000. 
+
+**Notes** <br>
+* The Mezzmo Maximum Playcount feature is only available on the Kodi 19+ version of the Mezzmo Kodi Addon. <br>
+* If you are running multiple Kodi clients this feature only needs to be enabled on one client since it updates the Mezzmo database and is run from the Mezzmo Kodi Addon sync process. <br>
+* If this feature is enabled on multiple clients, the first one which finds the excessive playcount will modify the Mezzmo database and then the other clients will sync to Mezzmo to get the updated playcount value. <br> 
+* The LastPlayed, NotPlayed and Reset actions will uopdate the Mezzmo playcount value and also log.  Log takes no action.
  
 
 ### Playlists and Keywords
