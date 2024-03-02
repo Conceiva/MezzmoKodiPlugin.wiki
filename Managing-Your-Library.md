@@ -113,7 +113,7 @@ This will select all items you want to change.  Then, while they are all selecte
 
 ### Mezzmo Maximum Playcount
 
-If you have Mezzmo playlists which are based upon the playcount for a specific video you may notice that it is possible for for things to go askew where a Mezzmo playcount can go negative or very high.  I have found that this is rare but when it occurs the cause is often playing back live OTA DVR streams while they are still recording while also stopping pausing, rewinding and similar.  The bottom line is that things can go wrong with playcounts and Kodi (nor most clients) provide a real way to manage this.  
+If you have Mezzmo playlists which are based upon the playcount for a specific video you may notice that it is possible for things to go askew where a Mezzmo playcount can go negative or very high.  I have found that this is rare but when it occurs the cause is often playing back live OTA DVR streams while they are still recording while also stopping pausing, rewinding and similar.  The bottom line is that things can go wrong with playcounts and Kodi (nor most clients) provide a real way to manage this.  
 
 Beginning with version 2.2.0.1 of the Mezzmo Kodi addon a new feature called Mezzmo Maximum Playcount was introduced as a settings option [under the Diagnostics tab](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics).  This option has settings which allow for handling negative playcounts or excessively high playcounts with an option on how to handle them.  The default setting is **OFF** which disables the feature.  Then there are 3 main actions, which correspond with what to do and a value which corresponds when to take the action.  
 
@@ -131,6 +131,7 @@ The value options for the maximum playcount and when action will be taken are 50
 * If you are running multiple Kodi clients this feature only needs to be enabled on one client since it updates the Mezzmo database and is run from the Mezzmo Kodi Addon sync process. <br>
 * If this feature is enabled on multiple clients, the first one which finds the excessive playcount will modify the Mezzmo database and then the other clients will sync to Mezzmo to get the updated playcount value. <br> 
 * The LastPlayed, NotPlayed and Reset actions will uopdate the Mezzmo playcount value and also log.  Log takes no action.
+* Negative playcounts will be reset to 0 regardless of the option setting action
  
 
 ### Playlists and Keywords
