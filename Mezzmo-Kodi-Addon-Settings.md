@@ -129,7 +129,7 @@ Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics
 **UPnP Server Response Logging** - Enables logging a specific number of UPnP server responses before automatically disabling.  Default is disabled. Maximum is 25. <br>
 **Mezzmo Reduced General Logging** - When enabled fewer general information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi addon log viewer. <br>
 **Mezzmo Reduced Sync Logging** - When enabled fewer background sync process information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi [addon log viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics). <br>
-**Mezzmo Maximum Playcount** - Option to limit the maximum value of playcounts for video items in your Mezzmo library.  See [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) feature Wiki page for complete option setting details <br>
+**Mezzmo Maximum Playcount** - Option to limit the maximum value of playcounts for video items in your Mezzmo library.  See [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) feature Wiki page for complete option setting details <br>
 **Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br> 
 
 <br>
