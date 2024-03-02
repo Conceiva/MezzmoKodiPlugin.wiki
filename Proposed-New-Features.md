@@ -1,4 +1,4 @@
-Last updated February 16, 2024
+Last updated March 2, 2024
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -14,7 +14,7 @@ Jeff
 ### Kodi Movie Versions Integration
 
 Added January 13, 2024 <br>
-Status - Being researched and tracking Kodi feature development
+Updated March 2, 2024 - **Basic feature integration added to v2.2.0.1.**
 
 Kodi is introducing a new capability called [Movie Versions](https://forum.kodi.tv/showthread.php?tid=337992) beginning with Kodi 21, Omega.  This feature will become native to Kodi and very useful for stand-alone Kodi instances but does require management of the versions on a Kodi client-by-client basis across multiple Kodi instandes.  The Mezzmo Kodi addon already has this capability called [Mezzmo Movie Collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) which is far more flexible in that it doesn't require any special media naming standards, is centrally managed and supports a broader set of media types.  
 
@@ -25,7 +25,7 @@ What this proposal would do is sync and integrate the Mezzmo Movie Collections i
 ### Automatic Playcount Reset
 
 Added January 13, 2024 <br>
-Status - Awaiting feedback
+Updated March 2, 2024 **New feature added to v2.2.0.1 as [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount). Not added to Kodi 18 addon version**
 
 In versions 1.1.9.9 / 2.1.9.9 of the Mezzmo Kodi Addon a safety feature was added which would fix instances where the play count in Mezzmo was negative for some reason and then reset it to 0.  This check is done during the [background sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync).  This proposal would add an option setting where you could set the maximum value of the Mezzmo play count value and when it is reached the Mezzmo Kodi addon would reset it to 0. This would be a global setting and not for individual library media items or media types.  The main value for this could be a sanity check against a runaway play counter.  
 
