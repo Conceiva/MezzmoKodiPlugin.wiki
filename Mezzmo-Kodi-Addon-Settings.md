@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated March 2, 2024
+Last updated March 3, 2024
 
 ### Timers & Servers
 
@@ -59,12 +59,13 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 **Kodi Music Video Sync** - Enable to sync Mezzmo category music video as Kodi music videos otherwise they will sync as movies.  Default is disabled.  (See note 1 and note 3)  <br>
 **Kodi Director / Writer Sync** - Enabled to sync Kodi director_link and writer_link tables to Mezzmo for Kodi skins which leverage this feature.  Enabling this may cause movies and TV episodes to appear in actor searchers where the selected actor is the director when using the Kodi information window actor search. This is skin dependent.  Default is disabled (See note 1) <br>
 **Kodi Single Studio Sync** - When enabled only syncs and displays one studio with Kodi. This is to address certain Kodi skins which can only handle a single studio.   Default is disabled. (See note 4) <br>
-**Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.   <br>
+**Kodi Native Skin Updates** - Reloads the Kodi skin, to show changes, after direct Kodi DB updates like the sync process and similar.  Default is disabled.  (See note 5) <br>
 
 **Note 1** - When enabling these settings a full sync cycle is needed for the Kodi database to update for additional native mode capabilities. <br>
 **Note 2** - When synchronizing TV show Keywords to Kodi Tags all episodes in Mezzmo must have the keyword which is mapped to the tag.  This is due to Mezzmo not having an exact equivalent to a TV Show in Kodi.  You can use the [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) feature to bulk update the keyword all episodes in a TV series. <br>
 **Note 3** - Not all Kodi skins support native music videos.  Keep option disabled for those skins <br>
-**Note 4** - Only available on Kodi 19+ and higher version of the Mezzmo Kodi Addon beginning with 2.2.0.0 <br> 
+**Note 4** - Only available on Kodi 19+ and higher version of the Mezzmo Kodi Addon beginning with 2.2.0.0 <br>
+**Note 5** - Do not enable if you only use GUI mode.  Enabling can interfere with GUI mode searches by the background refresh causing the search history dialog box to appear while searching. <br> 
 
 <br>
 
