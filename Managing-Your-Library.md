@@ -1,5 +1,5 @@
 
-<br>Last updated March 2, 2024
+<br>Last updated March 4, 2024
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -129,9 +129,10 @@ The value options for the maximum playcount and when action will be taken are 50
 **Notes** <br>
 * The Mezzmo Maximum Playcount feature is only available on the Kodi 19+ version of the Mezzmo Kodi Addon. <br>
 * If you are running multiple Kodi clients this feature only needs to be enabled on one client since it updates the Mezzmo database and is run from the Mezzmo Kodi Addon sync process. <br>
-* If this feature is enabled on multiple clients, the first one which finds the excessive playcount will modify the Mezzmo database and then the other clients will sync to Mezzmo to get the updated playcount value. <br> 
-* The LastPlayed, NotPlayed and Reset actions will uopdate the Mezzmo playcount value and also log.  Log takes no action.
-* Negative playcounts will be reset to 0 regardless of the option setting action
+* If this feature is enabled on multiple clients, the first one which finds the excessive playcount will modify the Mezzmo database and then the other clients will sync to Mezzmo to get the updated playcount value.  
+* The LastPlayed, NotPlayed and Reset actions will update the Mezzmo playcount value and also log.  Log takes no action.
+* Negative playcounts will be reset to 0 regardless of the option setting action.
+* It is highly suggested to run Mezzmo version 6.0.7.22 and higher with this feature enabled otherwise you risk loosing the lastplayed date/time. value when the playcount is set to 1.  When resetting the playcount to 0 the lastplayed value is cleared, which aligns with never being played.
  
 
 ### Playlists and Keywords
