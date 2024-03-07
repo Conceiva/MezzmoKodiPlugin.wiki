@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated February 19, 2024
+Updated March 6, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -32,6 +32,7 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
+March 6, 2024 - Versions 1.2.0.1/2.2.0.1 have a number of bug fixes and some new features.  One major new feature is [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) which allows automatic management of your Mezzmo / Kodi playcount counters and setting them to predetermined values when they exceed your desired limits.  Improved support for Kodi 21 Omega beta 3 was added where the new Kodi Movie Version feature broke the Kodi actor / actress search.  This has been resolved.  The Mezzmo Kodi addon already has its own similar Movie Version feature called [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) which has far more flexibility and shares your versions / collections across Kodi clients.  Full integration with the Kodi Movie version feature [is being reviewed](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-movie-versions-integration).
 
 February 19, 2024 - Versions 1.2.0.0/2.2.0.0 have a number of bug fixes, improved sync process hardening and other fixes.  New features include the ability to quick launch into all episodes in a TV series from the context menu, the ability to [adjust the volume for trailers and movies](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) in advance for [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers), support for Kodi Omega v21 Beta 3 and more. 
 
