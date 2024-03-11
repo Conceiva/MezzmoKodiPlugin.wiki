@@ -2,7 +2,7 @@ Last updated December 20, 2023
 
 ### Mezzmo Kodi Addon Generic UPnP Server Support
 
-In addition to tight integration with Mezzmo media servers the Mezzmo Kodi addon has generic UPnP support for other UPnP servers.  If you have multiple UPnP sources on your network you can now leverage one Kodi addon for accessing them, which is superior to the Generic UPnP support in Kodi.  The Kodi Mezzmo Addon will attempt to leverage HTTP vs. UPnP connectivity for superior performance when streaming content.  When enabled in [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) the addon will first discover all UPnP servers on your network.  You can use the Mezzmo Kodi addon with your current UPnP server even if you don't have a Mezzmo server. Beginning with versions 1.1.9.4 / 2.1.9.4 discovery of UPnP servers can be disabled by enabling Only Discover Mezzmo Servers in the [Timers & Servers addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers). 
+In addition to tight integration with Mezzmo media servers the Mezzmo Kodi addon has generic UPnP/DLNA support for other UPnP servers.  If you have multiple UPnP/DLNA sources on your network you can now leverage one Kodi addon for accessing them, which is superior to the Generic UPnP support in Kodi.  The Kodi Mezzmo Addon will attempt to leverage HTTP vs. UPnP connectivity for superior performance when streaming content.  When enabled in [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) the addon will first discover all UPnP/DLNA servers on your network.  You can use the Mezzmo Kodi addon with your current UPnP server even if you don't have a Mezzmo server. Beginning with versions 1.1.9.4 / 2.1.9.4 discovery of UPnP/DLNA servers can be disabled by enabling Only Discover Mezzmo Servers in the [Timers & Servers addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers). 
 
 ![UPnP1](https://user-images.githubusercontent.com/63779136/164065047-f8abd3ac-f565-4b88-8d6b-b449b0f534a5.jpg)
 
@@ -11,9 +11,9 @@ Once all have been discovered the Mezzmo Kodi addon will display all UPnP server
 
 ![UPnP2](https://user-images.githubusercontent.com/63779136/164065105-0eabb549-0891-4ae8-8b82-504cb6665e49.jpg)
 
-If your UPnP server is not automatically discovered in the server list you can add it manually.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) for more details. <br><br>
+If your UPnP/DLNA server is not automatically discovered in the server list you can add it manually.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) for more details. <br><br>
 
-A number of common UPnP servers have been tested for video, music and picture support.  
+A number of common UPnP/DLNA servers have been tested for video, music and picture support.  
 Here are the latest results (September 2023):  
 
 | UPnP Server           |                         Media types and features                            |
@@ -38,7 +38,7 @@ Here are the latest results (September 2023):
 
 <br>
 
-For additional information regarding Mezzmo and other UPnP server capabilities please see the [Mezzmo website comparison](http://www.conceiva.com/products/mezzmo/faqs.asp#Competitors).
+For additional information regarding Mezzmo and other UPnP/DLNA server capabilities please see the [Mezzmo website comparison](http://www.conceiva.com/products/mezzmo/faqs.asp#Competitors).
 
 
 
