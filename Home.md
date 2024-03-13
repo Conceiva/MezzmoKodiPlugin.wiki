@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated March 9, 2024
+Updated March 13, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -47,9 +47,6 @@ December 9, 2023 - Versions 1.1.9.8/2.1.9.8 provide a bug fix introduced in vers
 November 24, 2023 - Versions 1.1.9.7/2.1.9.7 provide a couple of minor bug fixes but but are mostly focused on adding tight integration with
 the recently released[ Mezzmo Movie Trailers 2 channel](https://github.com/Conceiva/MovieTrailer/wiki) and upcoming [Mezzmo TV Show Trailers channel](https://github.com/Conceiva/TVTrailer/wiki). Now you can browse new, upcoming, popular and more movie trailers while having [quick access](https://github.com/Conceiva/MovieTrailer/wiki/Library-Views) to see if the movies are already in your
 Mezzmo / Kodi library, all without any additional Kodi addons or changes.
-
-October 21, 2023 - Versions 1.1.9.6/2.1.9.6 Improved sync timer logic to avoid potential race condition between fast sync and hourly sync timers.  They also added safety check to reset fast sync timer flag after an hour.  Version 2.1.9.6 updated the video database version for Kodi Omega 21 Alpha 3 and higher support  
-
 
 
 <br>
