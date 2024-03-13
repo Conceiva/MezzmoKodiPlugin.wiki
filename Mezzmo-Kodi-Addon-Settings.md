@@ -1,12 +1,14 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated March 3, 2024
+Last updated March 13, 2024
+
+<br>
 
 ### Timers & Servers
 
-![addon_settings26](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/c19431f5-5ed5-4ee6-9849-387e5c9e9d2e)
+![addon_settings34](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/de660dcb-5512-487d-8052-075bdae6f7fc)
 
-<br><br>
+<br>
 
 **Bookmark Delay** - Set bookmark delay 0-30 secs behind current playback resume position. Default is 0 seconds. <br>
 **Picture Slideshow Pause** - Adjust slideshow pause between photos / images 2-20 secs.  Default is 3 seconds.<br>
@@ -14,7 +16,8 @@ Last updated March 3, 2024
 **Other UPnP Server Timeout** - non-Mezzmo UPnP server response timeout value.  Default is 60 seconds. <br>
 **Server Search Time** - Mezzmo addon new UPnP server discovery timeout value.  Default is 5 seconds. <br>
 **Pause Autostop** - Automatically stop paused video / music in minutes.  0 = never automatically stop paused playback.  <br>
-**Only Discover Mezzmo Servers** - When enabled only Mezzmo severs are discovered by UPnP.  Otherwise all UPnP servers are found.  Default is disabled. **Note** - A Refresh is required after changing the setting to discover the new server setting. <br>
+**Only Discover Mezzmo Servers** - When enabled only Mezzmo severs are discovered by UPnP.  Otherwise all UPnP servers are found.  Default is disabled. **Note** - A server discovery Refresh is required after changing the setting to discover the new server setting. <br>
+**Only Show Mezzmo Servers** - The Mezzmo addon works with many other UPnP servers.  Disabling this will display all UPnP servers found.  Default is enabled. <br>
 **Server No Response Dialog Box** - Display dialog box for server not responding.  Enable displays a dialog box.  Disable displays a notification.  Default is enabled. <br>
 **Select Mezzmo Sync Server** - Select and view Mezzmo server to sync with Kodi.  If only one Mezzmo server is found it will be selected automatically. <br>
 <br>
@@ -73,12 +76,11 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-![addon_settings18](https://user-images.githubusercontent.com/63779136/235354189-3571bd4f-4bfc-49a5-881d-2be4ecfbd736.jpg)
+![addon_settings35](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f95f68fe-0604-41f2-8372-8ba84372873b)
+
 
 ![addon_settings27](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f76f5c77-e785-4ec4-bcee-3f4b21fcfca0)
 
-
-**Only Show Mezzmo Servers** - The Mezzmo addon works with many other UPnP servers.  Disabling this will display all UPnP servers found.  Default is enabled. <br>
 **Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
 **Automatic Slideshow Viewer** - Enable slideshow viewer when browsing pictures.  When enabled [a prompt](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) will be displayed asking if the pictures should be shown using a slideshow viewer.  Default is enabled. <br>
 **View settings** - You can set your view preferences by skin (Estuary, Confluence, Aeon Nox 5).  If you don't see your skin use Confluence, which is also the default mapping.  The Mezzmo Kodi addon will detect the various media types and present them with the view mapping selected for each type.  If a playlist has mixed media types then the view will be based upon the last item in the list. <br> <br>
