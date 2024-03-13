@@ -32,6 +32,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
+March 13, 2024 - Versions 1.2.0.3/2.2.0.3 contain a few bug fixes including not displaying the cast properly in GUI mode caused by versions 1.2.0.2 / 2.2.0.2.
+
 March 9, 2024 - Versions 1.2.0.2/2.2.0.2 contain a few bug fixes to address sync and logging issues, as well as continued reductions in excessive logging information. Testing was completed with Kodi 21 Omega RC 1. 
 
 March 6, 2024 - Versions 1.2.0.1/2.2.0.1 have a number of bug fixes and some new features.  One major new feature is [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) which allows automatic management of your Mezzmo / Kodi playcount counters and setting them to predetermined values when they exceed your desired limits.  Improved support for Kodi 21 Omega beta 3 was added where the new Kodi Movie Version feature broke the Kodi actor / actress search.  This has been resolved.  The Mezzmo Kodi addon already has its own similar Movie Version feature called [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) which has far more flexibility and shares your versions / collections across Kodi clients.  Full integration with the Kodi Movie version feature [is being reviewed](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-movie-versions-integration).
