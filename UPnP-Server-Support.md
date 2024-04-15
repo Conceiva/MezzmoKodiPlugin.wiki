@@ -31,7 +31,7 @@ Here are the latest results (April 2024):
 | Plex                  | Video, Music, Pictures  (via DLNA mode. See note 1 below)                   |
 | Synology NAS          | Video, Music, Pictures                                                      |
 | Twonky                | Video, Music, Pictures                                                      | 
-| Grebera               | Video, Music, Pictures                                                      | 
+| Gerera               | Video, Music, Pictures                                                      | 
 | minidlna              | Video, Music  (via UPnP protocol)                                           |
 
 <br>
