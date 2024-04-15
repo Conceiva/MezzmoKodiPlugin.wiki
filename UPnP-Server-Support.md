@@ -1,4 +1,4 @@
-Last updated March 13, 2024
+Last updated April 15, 2024
 
 ### Mezzmo Kodi Addon Generic UPnP Server Support
 
@@ -14,7 +14,7 @@ Once all have been discovered the Mezzmo Kodi addon will display all UPnP server
 If your UPnP/DLNA server is not automatically discovered in the server list you can add it manually.  See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) for more details. <br><br>
 
 A number of common UPnP/DLNA servers have been tested for video, music and picture support.  
-Here are the latest results (September 2023):  
+Here are the latest results (April 2024):  
 
 | UPnP Server           |                         Media types and features                            |
 |-----------------------|-----------------------------------------------------------------------------|
@@ -31,6 +31,8 @@ Here are the latest results (September 2023):
 | Plex                  | Video, Music, Pictures  (via DLNA mode. See note 1 below)                   |
 | Synology NAS          | Video, Music, Pictures                                                      |
 | Twonky                | Video, Music, Pictures                                                      | 
+| Grebera               | Video, Music, Pictures                                                      | 
+| minidlna              | Video, Music                                                                |
 
 <br>
 
