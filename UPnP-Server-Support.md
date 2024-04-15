@@ -32,7 +32,7 @@ Here are the latest results (April 2024):
 | Synology NAS          | Video, Music, Pictures                                                      |
 | Twonky                | Video, Music, Pictures                                                      | 
 | Grebera               | Video, Music, Pictures                                                      | 
-| minidlna              | Video, Music                                                                |
+| minidlna              | Video, Music  (via UPnP protocol)                                           |
 
 <br>
 
