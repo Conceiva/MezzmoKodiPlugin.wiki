@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated March 13, 2024
+Last updated April 18, 2024
 
 <br>
 
@@ -76,13 +76,15 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-![addon_settings35](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f95f68fe-0604-41f2-8372-8ba84372873b)
+![addon_settings36](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/52f879e4-a719-4084-b327-649620068e7f)
+
 
 
 ![addon_settings27](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f76f5c77-e785-4ec4-bcee-3f4b21fcfca0)
 
 **Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
 **Automatic Slideshow Viewer** - Enable slideshow viewer when browsing pictures.  When enabled [a prompt](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) will be displayed asking if the pictures should be shown using a slideshow viewer.  Default is enabled. <br>
+**Kodi UPnP Pictures / Photos** - Playing of pictures / photos via UPnP with Kodi doesn't always work.  You can enable this setting to try with a UPnP server.  Default is disabled.  When disabled you will see a popup saying UPnP photos aren't supported, if you browse a UPnP server which leverages UPnP vs. HTTP(s) for pictures.  This option is only available on the Kodi 19+ version of the addon <br>.
 **View settings** - You can set your view preferences by skin (Estuary, Confluence, Aeon Nox 5).  If you don't see your skin use Confluence, which is also the default mapping.  The Mezzmo Kodi addon will detect the various media types and present them with the view mapping selected for each type.  If a playlist has mixed media types then the view will be based upon the last item in the list. <br> <br>
 
 
