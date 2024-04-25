@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated February 8, 2024
+Updated April 25, 2024
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -236,7 +236,7 @@ Check back for updates.
 | Vero 4K+          | S905D ARM 4C/4T      | OSMC         | MPEG2/4, h264, h265, VP9  |   59 items/sec     | 18m 11s      |
 | Vero V            | S905X4 ARM 4C/4T     | OSMC         | MPEG2/4, h264, h265,      |   71 items/sec     | 14m 20s      |
 |                   |                      |              | AV1, HDR, VP9             |                    |              |
-| Beelink N100      | Intel N100 4C/4T     | LibreElec    | MPEG2/4, h264, h265,      |   72 items/sec     |  8m 13s      |
+| Beelink N100      | Intel N100 4C/4T     | LibreElec    | MPEG2/4, h264, h265,      |  108 items/sec     |  4m 3s       |
 |                   |                      |              | AV1, VP8/9 , VC-1         |                    |              | 
 
  
