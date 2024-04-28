@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated March 13, 2024
+Updated April 28, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -32,6 +32,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
+April 18, 2024 - Versions 1.2.0.4/2.2.0.4 contain a bug fixes including eliminating multiple New Search listitems on large searches and a number of fixes for certain UPnP servers with unusual XML metadata responses.   
+
 March 13, 2024 - Versions 1.2.0.3/2.2.0.3 contain a few bug fixes including not displaying the cast properly in GUI mode caused by versions 1.2.0.2 / 2.2.0.2.
 
 March 9, 2024 - Versions 1.2.0.2/2.2.0.2 contain a few bug fixes to address sync and logging issues, as well as continued reductions in excessive logging information. Testing was completed with Kodi 21 Omega RC 1. 
@@ -44,17 +46,13 @@ January 5, 2024 - Versions 1.1.9.9/2.1.9.9 contain a couple of new features opti
 
 December 9, 2023 - Versions 1.1.9.8/2.1.9.8 provide a bug fix introduced in version v1.1.9.7/2.1.9.7 which was causing an exception error when browsing non-video library items.  This was due to the introduction of the Mezzmo Movie Trailers and Mezzmo TV Show Trailers Kodi library matching for existing movies and TV series. 
 
-November 24, 2023 - Versions 1.1.9.7/2.1.9.7 provide a couple of minor bug fixes but but are mostly focused on adding tight integration with
-the recently released[ Mezzmo Movie Trailers 2 channel](https://github.com/Conceiva/MovieTrailer/wiki) and upcoming [Mezzmo TV Show Trailers channel](https://github.com/Conceiva/TVTrailer/wiki). Now you can browse new, upcoming, popular and more movie trailers while having [quick access](https://github.com/Conceiva/MovieTrailer/wiki/Library-Views) to see if the movies are already in your
-Mezzmo / Kodi library, all without any additional Kodi addons or changes.
-
 
 <br>
 
 ***
 ### Mezzmo addon features
 
-- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19, 20 and 21](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% feature parity and [seamless upgrades / downgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
+- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19, 20 and 21](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% major feature parity and [seamless upgrades / downgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
 - Kodi clients **do not** need to be on the same version.  You can mix versions 18,19, 20 and 21.  
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) / Watched statuses between other devices through the Mezzmo server
