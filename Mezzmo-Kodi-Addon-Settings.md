@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated April 18, 2024
+Last updated May 13, 2024
 
 <br>
 
@@ -76,12 +76,12 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-![addon_settings36](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/52f879e4-a719-4084-b327-649620068e7f)
-
+![addon_settings37](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/91f6c215-c4a8-4358-adca-fbae88ba28d2)
 
 
 ![addon_settings27](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f76f5c77-e785-4ec4-bcee-3f4b21fcfca0)
 
+Playlist / Folder Backdrop - Selects backdrop when browsing playlists.  Choices are standard [Mezzmo addon backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/b49a1dee-de8f-4de9-992e-3a862d96534a) , [Mezzmo playlist / folder backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/3ab31d59-d977-4663-afdb-4b5f0a521de3) or None.  Default is Mezzmo. <br>
 **Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
 **Automatic Slideshow Viewer** - Enable slideshow viewer when browsing pictures.  When enabled [a prompt](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) will be displayed asking if the pictures should be shown using a slideshow viewer.  Default is enabled. <br>
 **Kodi UPnP Pictures / Photos** - Playing of pictures / photos via UPnP with Kodi doesn't always work.  You can enable this setting to try with a UPnP server.  Default is disabled.  When disabled you will see a popup saying UPnP photos aren't supported, if you browse a UPnP server which leverages UPnP vs. HTTP(s) for pictures.  This option is only available on the Kodi 19+ version of the addon. <br>
