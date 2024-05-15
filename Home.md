@@ -32,7 +32,7 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
-**May 15, 2024** - Versions 1.2.0.5/2.2.0.5 contain a minor bug fix and adds new feature where you can select folder / playlist backdrops served from your Mezzmo [folder / playlist backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/b49a1dee-de8f-4de9-992e-3a862d96534a) artwork, the [standard addon backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/3ab31d59-d977-4663-afdb-4b5f0a521de3) or none.  Previously only the standard addon backdrop was available.   
+**May 15, 2024** - Versions 1.2.0.5/2.2.0.5 contain a minor bug fix and add new feature where you can select folder / playlist backdrops served from your Mezzmo [folder / playlist backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/b49a1dee-de8f-4de9-992e-3a862d96534a) artwork, the [standard addon backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/3ab31d59-d977-4663-afdb-4b5f0a521de3) or none.  Previously only the standard addon backdrop was available.   
 
 **April 18, 2024** - Versions 1.2.0.4/2.2.0.4 contain a bug fixes including eliminating multiple New Search listitems on large searches and a number of fixes for certain UPnP servers with unusual XML metadata responses.   
 
