@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated April 28, 2024
+Updated May 15, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -32,19 +32,19 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
-April 18, 2024 - Versions 1.2.0.4/2.2.0.4 contain a bug fixes including eliminating multiple New Search listitems on large searches and a number of fixes for certain UPnP servers with unusual XML metadata responses.   
+**May 15, 2024** - Versions 1.2.0.5/2.2.0.5 contain a minor bug fix and adds new feature where you can select folder / playlist backdrops served from your Mezzmo folder / playlist backdrop artwork, the standard addon backdrop or none.  Previously only the standard addon backdrop was available.   
 
-March 13, 2024 - Versions 1.2.0.3/2.2.0.3 contain a few bug fixes including not displaying the cast properly in GUI mode caused by versions 1.2.0.2 / 2.2.0.2.
+**April 18, 2024** - Versions 1.2.0.4/2.2.0.4 contain a bug fixes including eliminating multiple New Search listitems on large searches and a number of fixes for certain UPnP servers with unusual XML metadata responses.   
 
-March 9, 2024 - Versions 1.2.0.2/2.2.0.2 contain a few bug fixes to address sync and logging issues, as well as continued reductions in excessive logging information. Testing was completed with Kodi 21 Omega RC 1. 
+**March 13, 2024** - Versions 1.2.0.3/2.2.0.3 contain a few bug fixes including not displaying the cast properly in GUI mode caused by versions 1.2.0.2 / 2.2.0.2.
 
-March 6, 2024 - Versions 1.2.0.1/2.2.0.1 have a number of bug fixes and some new features.  One major new feature is [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) which allows automatic management of your Mezzmo / Kodi playcount counters and setting them to predetermined values when they exceed your desired limits.  Improved support for Kodi 21 Omega beta 3 was added where the new Kodi Movie Version feature broke the Kodi actor / actress search.  This has been resolved.  The Mezzmo Kodi addon already has its own similar Movie Version feature called [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) which has far more flexibility and shares your versions / collections across Kodi clients.  Full integration with the Kodi Movie version feature [is being reviewed](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-movie-versions-integration).
+**March 9, 2024** - Versions 1.2.0.2/2.2.0.2 contain a few bug fixes to address sync and logging issues, as well as continued reductions in excessive logging information. Testing was completed with Kodi 21 Omega RC 1. 
 
-February 19, 2024 - Versions 1.2.0.0/2.2.0.0 have a number of bug fixes, improved sync process hardening and other fixes.  New features include the ability to quick launch into all episodes in a TV series from the context menu, the ability to [adjust the volume for trailers and movies](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) in advance for [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers), support for Kodi Omega v21 Beta 3 and more. 
+**March 6, 2024** - Versions 1.2.0.1/2.2.0.1 have a number of bug fixes and some new features.  One major new feature is [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) which allows automatic management of your Mezzmo / Kodi playcount counters and setting them to predetermined values when they exceed your desired limits.  Improved support for Kodi 21 Omega beta 3 was added where the new Kodi Movie Version feature broke the Kodi actor / actress search.  This has been resolved.  The Mezzmo Kodi addon already has its own similar Movie Version feature called [Mezzmo Movie Collection](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) which has far more flexibility and shares your versions / collections across Kodi clients.  Full integration with the Kodi Movie version feature [is being reviewed](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-movie-versions-integration).
 
-January 5, 2024 - Versions 1.1.9.9/2.1.9.9 contain a couple of new features options [reduce logging](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) to the Kodi.log file and to clear the Kodi cache of Mezzmo data on demand from the [item context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions). There are also a few bug fixes mostly associated with the recent Mezzmo Movie and TV Show Trailers channel updates.  v2.1.9.9 added support for the Kodi Omega beta 2 release.
+**February 19, 2024** - Versions 1.2.0.0/2.2.0.0 have a number of bug fixes, improved sync process hardening and other fixes.  New features include the ability to quick launch into all episodes in a TV series from the context menu, the ability to [adjust the volume for trailers and movies](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers) in advance for [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#trailers), support for Kodi Omega v21 Beta 3 and more. 
 
-December 9, 2023 - Versions 1.1.9.8/2.1.9.8 provide a bug fix introduced in version v1.1.9.7/2.1.9.7 which was causing an exception error when browsing non-video library items.  This was due to the introduction of the Mezzmo Movie Trailers and Mezzmo TV Show Trailers Kodi library matching for existing movies and TV series. 
+**January 5, 2024** - Versions 1.1.9.9/2.1.9.9 contain a couple of new features options [reduce logging](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#diagnostics) to the Kodi.log file and to clear the Kodi cache of Mezzmo data on demand from the [item context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions). There are also a few bug fixes mostly associated with the recent Mezzmo Movie and TV Show Trailers channel updates.  v2.1.9.9 added support for the Kodi Omega beta 2 release.
 
 
 <br>
