@@ -121,8 +121,8 @@ Beginning with version 2.2.0.1 of the Mezzmo Kodi addon a new feature called Mez
 |-----------------|----------------------------------------------------------------------------------------------------------------|
 |  **Log**        | Logs to the [addon sync logs](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics) indicate the maximum playcount value has been exceeded
 | **LastPlayed**    | Action taken will correspond to whether a video has been played or not (i.e. it has a last played value).  If the maximum playcount is exceeded and the video has a lastplayed value the playcount will be reset to 1.  If the maximum playcount has been exceeded and the file has never been played (a rare condition) the playcount will be set to 0. 
-| **NotPlayed**     | If the maximum playcount is exceeded the playcount will be reset to 0, regardless of whether thee is a LastPlayed date/time value for the video.
-|  **Reset**        | If the maximum playcount is exceeded the playcount will be reset to 1, regardless of whether thee is a LastPlayed date/time value for the video. 
+| **NotPlayed**     | If the maximum playcount is exceeded the playcount will be reset to 0, regardless of whether there is a LastPlayed date/time value for the video.
+|  **Reset**        | If the maximum playcount is exceeded the playcount will be reset to 1, regardless of whether there is a LastPlayed date/time value for the video. 
 
 The value options for the maximum playcount and when action will be taken are 50, 100, 250, 500 and 1000. 
 
