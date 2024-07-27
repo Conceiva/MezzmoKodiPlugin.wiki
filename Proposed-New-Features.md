@@ -1,4 +1,4 @@
-Last updated March 2, 2024
+Last updated July 27, 2024
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -10,6 +10,49 @@ Jeff
 
 <br>
 
+
+### Kodi Additional Artwork
+
+Added July 27, 2024 <br>
+Status: Being researched
+
+When the Mezzmo Kodi addon was first developed years ago Kodi only had a few artwork types including posters, icons, thumbnails and fanart / backdrops.  Since then Kodi has added a number of [new artwork types](https://kodi.wiki/view/Artwork_types) including banner, clearart, clearlogo and more.  This feature would add those artwork types, including support for both the current JPG type artwork and adding support for PNG artwork. This feature would be made available by extending the [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#userposter) feature to support the artwork in a named artwork approach similar to Kodi except you could do it on the fly without rescraping the items in your library.  
+
+The naming structure would be the movie title in Mezzmo followed by the artwork type in this example:
+
+Avengers avengers-clearlogo.png <br>
+Avengers avengers-banner.jpg <br>
+Avengers avenegrs-keyart.jpg <br>
+
+Here's an example of what the artwork choices look like today:
+
+![proposal11](https://github.com/user-attachments/assets/e55cf780-08c2-4d40-a45b-ad2b07ac0083)
+
+And where is the new proposed feature showing some of the new artwork types:
+ 
+![proposal12](https://github.com/user-attachments/assets/c1d50751-3c27-497d-afa0-a3eb6e7aeca2)
+
+This feature would be enabled via an addon setting and have an option for GUI, Native or both.  A Mezzmo update to 6.0.7.25 is needed to add support for PNG artwork.  You would need to add the artwork to the UserPoster folder from a scraper or method of your choosing.  Scraping of this additional artwork would not be added to the Mezzmo scraper itself.  I am looking to add additional artwork scraping to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) in the future.  
+
+
+### Enhanced Media Descriptions
+
+Added July 27, 2024 <br>
+Status: Being researched
+
+One of Kodi's best features is the widely available set of skins to allow you to tailor your user interface how you would like.  even with that and all of its other features there are times where you might want some additional information to be displayed which would require either modifying a skin yourself or working with the skin developer.  This proposed feature allows enabling the addition of some additional information by prepending the description for a movie or episode.  Initially it would just add the Last Played time and play counter, since most skins don't expose that information.
+
+Here's an example of what it looks like today:
+
+![proposal9](https://github.com/user-attachments/assets/4140c2f7-354c-4cc4-9748-43d85f4d6c4d)
+
+And what it could look like with this feature:
+
+![proposal10](https://github.com/user-attachments/assets/bf5deca3-46d3-469a-a7b3-84d26ca4a076)
+
+This feature would be enabled via an addon setting and have an option for GUI, Native or both.
+
+<br>
 
 ### Kodi Movie Versions Integration
 
