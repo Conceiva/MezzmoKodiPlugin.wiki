@@ -32,7 +32,7 @@ And where is the new proposed feature showing some of the new artwork types:
  
 ![proposal12](https://github.com/user-attachments/assets/c1d50751-3c27-497d-afa0-a3eb6e7aeca2)
 
-This feature would be enabled via an addon setting and have an option for GUI, Native or both.  A Mezzmo update to 6.0.7.25 is needed to add support for PNG artwork.  You would need to add the artwork to the UserPoster folder from a scraper or method of your choosing.  Scraping of this additional artwork would not be added to the Mezzmo scraper itself.  I am looking to add additional artwork scraping to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) in the future.  
+This feature would be enabled via an addon setting and have an option for GUI, Native or both.  A Mezzmo update to 6.0.7.25 is needed to add support for PNG artwork.  You would need to add the artwork to the UserPoster folder from a scraper or method of your choosing.  Scraping of this additional artwork would not be added to the Mezzmo scraper itself.  There is the potential to add additional artwork scraping to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) in the future. If this proposal is enacted an additional section will be added to the Wiki to detail out how to fully manage your library artwork. 
 
 
 ### Enhanced Media Descriptions
