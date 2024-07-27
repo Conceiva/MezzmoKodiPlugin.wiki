@@ -16,7 +16,7 @@ Jeff
 Added July 27, 2024 <br>
 Status: Being researched
 
-When the Mezzmo Kodi addon was first developed years ago Kodi only had a few artwork types including posters, icons, thumbnails and fanart / backdrops.  Since then Kodi has added a number of [new artwork types](https://kodi.wiki/view/Artwork_types) including banner, clearart, clearlogo and more.  This feature would add those artwork types, including support for both the current JPG type artwork and adding support for PNG artwork. This feature would be made available by extending the [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#userposter) feature to support the artwork in a named artwork approach similar to Kodi except you could do it on the fly without rescraping the items in your library.  
+When the Mezzmo Kodi Addon was first developed years ago Kodi only had a few artwork types including posters, icons, thumbnails and fanart / backdrops.  Since then Kodi has added a number of [new artwork types](https://kodi.wiki/view/Artwork_types) including banner, clearart, clearlogo and more.  This feature would add those artwork types, including support for both the current JPG type artwork and adding support for PNG artwork. This feature would be made available by extending the [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#userposter) feature to support the artwork in a named artwork approach similar to Kodi except you could do it on the fly without rescraping the items in your library.  
 
 The naming structure would be the movie title in Mezzmo followed by the artwork type in this example:
 
