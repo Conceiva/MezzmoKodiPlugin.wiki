@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated June 15, 2024
+Updated July 27, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -26,7 +26,7 @@ Additional Wiki updates were added which discuss how to [manage Kodi upgrades](h
 
 The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) page highlights current suggestions and ideas for upcoming Mezzmo Kodi addon enhancements.  <br>
 
-**January 13, 2024 -** new feature proposals were added for [Kodi Movie Versions Integration](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-movie-versions-integration) and [Automatic Playcount Reset](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#automatic-playcount-reset).  Please review these new feature proposals, provide feedback and feel free to suggest others.
+**July 27, 2024 -** new feature proposals were added for [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#enhanced-media-descriptions).  Both are being targeted for the August release.  Please review these new feature proposals, provide feedback and feel free to suggest others.
 
 <br>
 
