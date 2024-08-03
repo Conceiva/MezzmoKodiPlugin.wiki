@@ -1,3 +1,32 @@
 <br>Last updated August 3, 2024
 
-Mezzmo and the Mezzmo Kodi addon have a rich set of tools to help you manage your Mezzmo artwork.  
+Mezzmo and the Mezzmo Kodi addon have a rich set of tools to help you manage your Mezzmo artwork.  Like your media, metadata and similar Mezzmo manages artwork centrally and serves it to Kodi via the Mezzmo Kodi addon.  This combination means that you can easily manage your artwork in one location with a powerful set of tools and avoid some of the labor intensive and complexities of managing artwork natively within Kodi.  
+
+### Basic Setup
+
+
+The [Managing Your Library](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) Wiki page introduces how to add content to your Mezzmo library, which is the first step.  Mezzmo has its own builtin scrapers to grab the initial artwork for video and music media.  Mezzmo has settings for managing the source of the scraping (i.e. from the scraper sites, from local artwork, scraping from files and similar.  These settings can be found in the [Metadata Retrieval Settings](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings) in Mezzmo.  I would recommend you start with the default settings until you get comfortable with the other options and your specific use cases.  The next thing to consider is the size of your artwork images.  These too are managed centrally in Mezzmo with the [Streaming Options](http://www.mezzmo.com/wiki/doku.php?id=options_streaming) settings.  I leave the default setting for backdrops and set the poster size to 360x360 but you can set it larger.
+
+
+### Artwork locations
+
+Mezzmo stores and serves all artwork centrally.  This means no more fiddling with artwork on each Kodi device.  The Mezzmo Kodi addon will fetch the artwork from the Mezzmo server and insert it into Kodi as needed.  Mezzmo stores artwork in 3 central folders on the server based upon the Mezzmo database location under the [Mezzmo General Setings](http://www.mezzmo.com/wiki/doku.php?id=options_general) .  
+
+| Artwork Folder        |                              Artwork types and description                             |
+|-----------------------|----------------------------------------------------------------------------------------|
+| \Artwork\Poster       | Poster and folder artwork managed by Mezzmo's scrapers and database                    |
+| \Artwork\Backdrop     | Backdrop artwork managed by Mezzmo's scrapers and database                             |
+| Artwork\UserPoster    | User and third party tool managed artwork.  See UserPoster and Kodi Additional Artwork |
+
+
+### UserPoster
+
+Have you ever had actor / actress images which have been scraped from the Internet database sites where you just don't like the image which was retrieved ?  Or have you struggled to determine which actors / actresses in your library have images and which ones don't ?  If so, Mezzmo has a feature called UserPoster.  Essentially it provides the ability to override actor / actress images which have been scraped by Mezzmo.  In the Mezzmo database Artwork folder structure there are two folders called Poster and UserPoster.  Poster is managed by Mezzmo and UserPoster is where you can place images which will override Poster images.  So, for instance, if an actor image is found in UserPoster and an image for the same actor is found in Poster, Mezzmo will serve the UserPoster image to the clients. In this way you will always be certain which image the clients see even if it changes on the Internet or similar.  
+
+I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.  It also allows you to continually download new actor / actress artwork without rescraping the media in your library. 
+
+
+
+
+
+
