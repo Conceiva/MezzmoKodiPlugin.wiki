@@ -2,11 +2,13 @@
 
 Mezzmo and the Mezzmo Kodi addon have a rich set of tools to help you manage your Mezzmo artwork.  Like your media, metadata and similar Mezzmo manages artwork centrally and serves it to Kodi via the Mezzmo Kodi addon.  This combination means that you can easily manage your artwork in one location with a powerful set of tools and avoid some of the labor intensive and complexities of managing artwork natively within Kodi.  
 
-### Basic Setup
+<br>
 
+### Basic Setup
 
 The [Managing Your Library](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) Wiki page introduces how to add content to your Mezzmo library, which is the first step.  Mezzmo has its own builtin scrapers to grab the initial artwork for video and music media.  Mezzmo has settings for managing the source of the scraping (i.e. from the scraper sites, from local artwork, scraping from files and similar.  These settings can be found in the [Metadata Retrieval Settings](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings) in Mezzmo.  I would recommend you start with the default settings until you get comfortable with the other options and your specific use cases.  The next thing to consider is the size of your artwork images.  These too are managed centrally in Mezzmo with the [Streaming Options](http://www.mezzmo.com/wiki/doku.php?id=options_streaming) settings.  I leave the default setting for backdrops and set the poster size to 360x360 but you can set it larger.
 
+<br>
 
 ### Artwork locations
 
@@ -16,8 +18,9 @@ Mezzmo stores and serves all artwork centrally.  This means no more fiddling wit
 |-----------------------|----------------------------------------------------------------------------------------|
 | \Artwork\Poster       | Poster and folder artwork managed by Mezzmo's scrapers and database                    |
 | \Artwork\Backdrop     | Backdrop artwork managed by Mezzmo's scrapers and database                             |
-| Artwork\UserPoster    | User and third party tool managed artwork.  See [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#userposter) and Kodi Additional Artwork |
+| Artwork\UserPoster    | User and third party tool managed artwork.  See [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#userposter) and [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) |
 
+<br>
 
 ### UserPoster
 
@@ -25,9 +28,54 @@ Have you ever had actor / actress images which have been scraped from the Intern
 
 I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.  It also allows you to continually download new actor / actress artwork without rescraping the media in your library. 
 
+<br>
 
 ### Kodi Additional Artwork
 
 Beginning with Mezzmo Kodi Addon version 2.2.0.7 a new setting was added called [Kodi additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).  This feature leverages the UserPoster feature to add support for [additional artwork types](https://kodi.wiki/view/Artwork_types) which Kodi supports.  The Kodi additional artwork feature currently just supports additional movie artwork.  If there is interest for other media types they can be added upon request. 
+
+| Artwork Type          |              UserPoster Artwork Naming Standard                |
+|-----------------------|----------------------------------------------------------------|
+| banner                | movie-title-banner.jpg  (or .png)                              |
+| clearart              | movie-title-clearart.png                                       |
+| clearlogo             | movie-title-clearlogo.png                                      |
+| discart               | movie-title-discart.png                                        |
+| keyart                | movie-title-keyart.jpg                                         |
+| landscape             | movie-title-landscape.jpg                                      |
+
+When you update artwork in the UserPoster folder it immediately becomes available to all Kodi instances.  No other scraping or changes are needed. If the Kodi textures cache is causing the changes not to be seen immediately you can either wait for the 30 minute Kodi cache clear function of the Mezzmo Kodi Addon or you can clear it immediately via the [Mezzmo Context Menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#individual-item-context-menu-additions).   
+
+Here is an example of the additional artwork for the movie "The Avengers"
+
+![artwork2](https://github.com/user-attachments/assets/960d198c-8fee-4669-9ad6-5236e35544ab)
+
+and here is how it looks within Kodi itself from the CSV export of artwork:
+
+![artwork3](https://github.com/user-attachments/assets/596edb7f-a4aa-40c8-a509-813bfff70620)
+
+The URL column indicates the various artwork filenames that Kodi and the Mezzmo server will be looking for in the UserPoster folder.  The artwork filename will be after the imagesearch= portion of the URL with the actual filename in the UserPoster folder having a dash (-) instead of a plus sign (+).  Otherwise they are identical.
+  
+
+**Kodi Additional Artwork notes:**
+
+* Most users are unlikely to use this feature so teh default addon setting is disabled
+* If you change the addon setting from disabled to enabled a full sync is required for the new URLs to sync to Kodi
+* Mezzmo Kodi addon version 2.2.0.7 and Mezzmo version 6.0.7.25 and higher are required to leverage this feature
+* If you are unclear on the exact name for a specific piece of artwork you can  do a [CSV Export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) of the Art table and see the naming in Kodi.
+
+<br>
+
+**Under construction** <br>
+
+
+Add missing artwork feature <br>
+Add using poster, folder and poster artwork section <br>
+
+
+
+
+
+
+
 
 
