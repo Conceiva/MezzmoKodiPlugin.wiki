@@ -20,6 +20,8 @@ Mezzmo stores and serves all artwork centrally.  This means no more fiddling wit
 | \Artwork\Backdrop     | Backdrop artwork managed by Mezzmo's scrapers and database                             |
 | Artwork\UserPoster    | User and third party tool managed artwork.  See [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#userposter) and [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) |
 
+You can manage the artwork size for Kodi within its advanced settings tools and the texture cache is cleared every 30 minutes by the Mezzmo Kodi addon to ensure you get updated artwork.  
+
 <br>
 
 ### UserPoster
