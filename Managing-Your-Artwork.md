@@ -6,7 +6,8 @@ Mezzmo and the Mezzmo Kodi addon have a rich set of tools to help you manage you
 
 ### Basic Setup
 
-The [Managing Your Library](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) Wiki page introduces how to add content to your Mezzmo library, which is the first step.  Mezzmo has its own builtin scrapers to grab the initial artwork for video and music media.  Mezzmo has settings for managing the source of the scraping (i.e. from the scraper sites, from local artwork, scraping from files and similar.  These settings can be found in the [Metadata Retrieval Settings](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings) in Mezzmo.  I would recommend you start with the default settings until you get comfortable with the other options and your specific use cases.  The next thing to consider is the size of your artwork images.  These too are managed centrally in Mezzmo with the [Streaming Options](http://www.mezzmo.com/wiki/doku.php?id=options_streaming) settings.  I leave the default setting for backdrops and set the poster size to 360x360 but you can set it larger.
+The [Managing Your Library](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library) Wiki page introduces how to add content to your Mezzmo library, which is the first step.  Mezzmo has its own builtin scrapers to grab the initial artwork for video and music media.  Mezzmo has settings for managing the source of the scraping (i.e. from the scraper sites, from local artwork, scraping from files and similar.  These settings can be found in the [Metadata Retrieval Settings](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings) in Mezzmo.  I would recommend you start with the default settings until you get comfortable with the other options and your specific use cases.  The next thing to consider is the size of your artwork images.  These too are managed centrally in Mezzmo with the [Streaming Options](http://www.mezzmo.com/wiki/doku.php?id=options_streaming) settings.  I leave the default setting for backdrops and set the poster size to 360x360 but you can set it larger.  You can manage the artwork size for Kodi within its advanced settings tools and the texture cache is cleared every 30 minutes by the Mezzmo Kodi addon to ensure you get current updated artwork.  
+
 
 <br>
 
@@ -20,7 +21,6 @@ Mezzmo stores and serves all artwork centrally.  This means no more fiddling wit
 | \Artwork\Backdrop     | Backdrop artwork managed by Mezzmo's scrapers and database                             |
 | Artwork\UserPoster    | User and third party tool managed artwork.  See [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#userposter) and [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) |
 
-You can manage the artwork size for Kodi within its advanced settings tools and the texture cache is cleared every 30 minutes by the Mezzmo Kodi addon to ensure you get updated artwork.  
 
 <br>
 
@@ -56,6 +56,10 @@ and here is how it looks within Kodi itself from the CSV export of artwork:
 ![artwork3](https://github.com/user-attachments/assets/596edb7f-a4aa-40c8-a509-813bfff70620)
 
 The URL column indicates the various artwork filenames that Kodi and the Mezzmo server will be looking for in the UserPoster folder.  The artwork filename will be after the imagesearch= portion of the URL with the actual filename in the UserPoster folder having a dash (-) instead of a plus sign (+).  Otherwise they are identical.
+
+Here's how it looks in Kodi:
+
+![artwork4](https://github.com/user-attachments/assets/53fa3990-1aae-439a-858c-731475d3d563)
   
 
 **Kodi Additional Artwork notes:**
@@ -64,6 +68,7 @@ The URL column indicates the various artwork filenames that Kodi and the Mezzmo 
 * If you change the addon setting from disabled to enabled a full sync is required for the new URLs to sync to Kodi
 * Mezzmo Kodi addon version 2.2.0.7 and Mezzmo version 6.0.7.25 and higher are required to leverage this feature
 * If you are unclear on the exact name for a specific piece of artwork you can  do a [CSV Export](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) of the Art table and see the naming in Kodi.
+* Multiple fanart and backdrop images currently are not supported.  They can be added is there is enough demand.
 
 <br>
 
