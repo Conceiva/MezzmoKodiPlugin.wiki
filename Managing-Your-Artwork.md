@@ -16,7 +16,7 @@ Mezzmo stores and serves all artwork centrally.  This means no more fiddling wit
 |-----------------------|----------------------------------------------------------------------------------------|
 | \Artwork\Poster       | Poster and folder artwork managed by Mezzmo's scrapers and database                    |
 | \Artwork\Backdrop     | Backdrop artwork managed by Mezzmo's scrapers and database                             |
-| Artwork\UserPoster    | User and third party tool managed artwork.  See UserPoster and Kodi Additional Artwork |
+| Artwork\UserPoster    | User and third party tool managed artwork.  See [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#userposter) and Kodi Additional Artwork |
 
 
 ### UserPoster
@@ -26,7 +26,8 @@ Have you ever had actor / actress images which have been scraped from the Intern
 I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.  It also allows you to continually download new actor / actress artwork without rescraping the media in your library. 
 
 
+### Kodi Additional Artwork
 
-
+Beginning with Mezzmo Kodi Addon version 2.2.0.7 a new setting was added called [Kodi additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control).  This feature leverages the UserPoster feature to add support for [additional artwork types](https://kodi.wiki/view/Artwork_types) which Kodi supports.  The Kodi additional artwork feature currently just supports additional movie artwork.  If there is interest for other media types they can be added upon request. 
 
 
