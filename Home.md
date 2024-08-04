@@ -61,6 +61,7 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 - Shows media in the sort order from the server
 - More metadata than standard UPnP view with support for most [UPnP servers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/UPnP-Server-Support)
 - Automatic Mezzmo and Kodi database synchronization using a background process with up to 5 [custom views](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#mezzmo-selective-sync)
+- Comprehensive [artwork management](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork) tools including automatic identification of [missing artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#finding-missing-artwork).
 - [Automatic discovery](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#automatic-discovery) of new library content with a powerful built-in metadata and artwork scraper
 - Simplified [deletion](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#deleting-content) of Kodi library content
 - Automatic detection of [duplicate](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library/#duplicate-library-content) library content
