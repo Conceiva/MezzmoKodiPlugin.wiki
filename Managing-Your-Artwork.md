@@ -1,4 +1,6 @@
-<br>Last updated August 3, 2024
+<br>Last updated August 4, 2024
+
+**Please check back often for updates.  This page is new and still being updated.**
 
 Mezzmo and the Mezzmo Kodi addon have a rich set of tools to help you manage your Mezzmo artwork.  Like your media, metadata and similar Mezzmo manages artwork centrally and serves it to Kodi via the Mezzmo Kodi addon.  This combination means that you can easily manage your artwork in one location with a powerful set of tools and avoid some of the labor intensive and complexities of managing artwork natively within Kodi.  
  
@@ -77,21 +79,58 @@ In addition to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/Mezzmo
 
 Finding Missing Artwork is limited to Movies, Music Videos and Episodes.  
 You can match the Movie, Music Video and Episode numbers by exporting the corresponding table with the [CSV Export Tool](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export)
-     
+  
+
+### Local Artwork Files
+
+Mezzmo supports local artwork files which can be added into the same folders as your media.  Unlike Kodi you don't put them in separate subfolders.  Mezzmo will see them and use them as part of its metadata scraping process as long as you have the scraper enabled for use them under [Metadata Retrieval Settings](http://www.mezzmo.com/wiki/doku.php?id=metadata_retrieval_settings).  You need to enable the Get artwork From External Files option.
+      
+![artwork5](https://github.com/user-attachments/assets/5afd5ef7-2a5a-4f53-afcc-1d4e40acf4fb)
+
+I typically use this for TV Series but rarely for movies.  When you add a poster file, fanart or folder to a folder for Mezzmo to scrape Mezzmo copies it into the artwork locations folders described above (based upon the image resolution settings described above) and the original artwork is no longer used unless you rescrape your library with a maintenance function or similar.  For TV series I will place a poster, folder and fanart file in the series folder and each season folder.  That way I am ensured that each episode will have the same artwork.  Note that when you browse your Mezzmo library from Kodi you will not see the artwork files listed, only your media files.
+
+For example here is a TV series season with the local artwork files:
+
+![artwork6](https://github.com/user-attachments/assets/851164a4-a3b8-419d-9c2c-8c3f4d09bae2)
+
+But when browsing the season from Kodi the artwork files are not listed
+
+![artwork7](https://github.com/user-attachments/assets/4cd5528c-ebf4-4826-b48e-c479941694c6)
+  
+
+### Get Metadata and Artwork
+
+Suppose you want to get new metadata and artwork for a movie.  This is easily done via the properties tab within Mezzmo when positioned on the specific movie you want to update.
+ 
+![artwork8](https://github.com/user-attachments/assets/6deefdb7-ce80-4174-8a9b-10275922ab60)
+
+When you click on properties and scroll to the bottom you will see a Get Online Video Metadata button
+
+ 
+![artwork9](https://github.com/user-attachments/assets/f8e917ef-cf1f-401c-a566-220423c0de20)
+
+This instructs Mezzmo to go to the scraper site and fetch current information.  You will be asked to confirm whether you want to search for a TV Show or a movie and the title.  Mezzmo search based upon the title and type.
+
+![artwork10](https://github.com/user-attachments/assets/b8093be2-cae4-4162-8b73-2ed44d9dee5f)
+
+Mezzmo will present the search results.  The Search results 1/x will tell you how many title matches were found and you can use the navigation arrows to scroll through each title until you find the correct one.  Hitting OK will then update the library item in Mezzmo.  The image checkbox must be checked if you want to update the artwork.  Hitting cancel maintain the current artwork and metadata for the library item. 
+
+![artwork11](https://github.com/user-attachments/assets/9171be48-3b10-49ae-8944-8575a0d44854)
 
 
+### Artwork Locking
+  
+Have you ever gotten your library to a point where you want it and then a change is made on one of the Internet sites like TMDB, IMDB etc. and the next thing you know your metadata isn't how you wanted it ? If so, Mezzmo offers a couple of solutions. First, you can use NFO files or other external metadata but that may not always help with artwork changes and requires a lot more maintenance. Another way to do this in Mezzmo is to lock the metadata so that Mezzmo will not scrape it again once you have it how you want. This can be accomplished by simply clicking the lock icon on your content. This can be performed on an item by item basis or you can select a group of items or an entire playlist using the Multi-selecting / Bulk Changes feature described [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes).
 
-**Under construction** <br>
+The lock icon is at the top right when viewing a media item's properties.  It will appear closed when it is locked and open when it is not.  Locking will prevent Mezzmo maintenance and scraping from updating your metadata and artwork.  However, even when an item is locked you can still perform a manual [Get Metadata and Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork/get-metadata-and-artwork) described above without unlocking the media item.
+  
 
-
-
-Add using poster, folder and poster artwork section <br>
-Local artwork files <br>
-Get metadata <br>
-Maintenance <br>
-Locking artwork <br>
+![artwork12](https://github.com/user-attachments/assets/29e11bf5-001b-4869-9783-9031d3f6ee1a)
 
 
+<br>
+<br>
+<br>
 
 
 
