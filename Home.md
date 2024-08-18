@@ -32,6 +32,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
+**August 4/2004** - Version 2.2.0.7 adds [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features#enhanced-media-descriptions) and some other minor enhancements.
+
 **June 15, 2024** - Versions 1.2.0.6/2.2.0.6 contain a minor enhancement to stop syncing the Mezzmo Unknown Artist value to the Kodi database and fixes an issue caused by path table behavior change change in Kodi 21 where information panel for TV Episodes was not working in some instances using Kodi native mode.  
 
 **May 15, 2024** - Versions 1.2.0.5/2.2.0.5 contain a minor bug fix and add new feature where you can select folder / playlist backdrops served from your Mezzmo [folder / playlist backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/b49a1dee-de8f-4de9-992e-3a862d96534a) artwork, the [standard addon backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/3ab31d59-d977-4663-afdb-4b5f0a521de3) or none.  Previously only the standard addon backdrop was available.   
