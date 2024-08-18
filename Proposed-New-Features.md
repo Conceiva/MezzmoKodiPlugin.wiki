@@ -14,7 +14,7 @@ Jeff
 ### Kodi Additional Artwork
 
 Added July 27, 2024 <br>
-Status: Being researched
+Updated August 4, 2024 - **New feature Added to v2.2.0.7.  Not added to Kodi 18 addon version**
 
 When the Mezzmo Kodi Addon was first developed years ago Kodi only had a few artwork types including posters, icons, thumbnails and fanart / backdrops.  Since then Kodi has added a number of [new artwork types](https://kodi.wiki/view/Artwork_types) including banner, clearart, clearlogo and more.  This feature would add those artwork types, including support for both the current JPG type artwork and adding support for PNG artwork. This feature would be made available by extending the [UserPoster](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#userposter) feature to support the artwork in a named artwork approach similar to Kodi except you could do it on the fly without rescraping the items in your library.  
 
@@ -38,7 +38,7 @@ This feature would be enabled via an addon setting and have an option for GUI, N
 ### Enhanced Media Descriptions
 
 Added July 27, 2024 <br>
-Status: Being researched
+Updated August 4, 2024 - **New feature Added to v2.2.0.7.  Not added to Kodi 18 addon version**
 
 One of Kodi's best features is the widely available set of skins to allow you to tailor your user interface how you would like.  even with that and all of its other features there are times where you might want some additional information to be displayed which would require either modifying a skin yourself or working with the skin developer.  This proposed feature allows enabling the addition of some additional information by prepending the description for a movie or episode.  Initially it would just add the Last Played time and play counter, since most skins don't expose that information.
 
