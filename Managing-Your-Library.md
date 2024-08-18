@@ -1,5 +1,5 @@
 
-<br>Last updated August 4, 2024
+<br>Last updated August 18, 2024
 
 The real power of Mezzmo is its database and rich set of tools to manage your library.  In addition to hosting video, music and picture content it has a powerful SQL engine with an extremely flexible GUI to provide total control over how your library looks and feels.  Coupled with Kodi and the Mezzmo Kodi addon you end up with a very powerful solution with almost no limitations other than your imagination.  The Mezzmo Kodi addon takes care of integrating into Kodi so you no longer have to touch your Kodi database.  It's all automatic.
 
@@ -205,6 +205,21 @@ Here's another Smart Playlist showing the most recent new TV episodes which have
 And the results in Kodi.  Once an episode is watched it is removed from the playlist.
 
 ![library7](https://user-images.githubusercontent.com/63779136/164447051-99d7c20b-334e-46d8-b73d-784f343696a5.jpg)
+
+
+### Enhanced Media Descriptions
+
+One of Kodi's best features is the widely available set of skins to allow you to tailor your user interface how you would like.  Even with that and all of its other features there are times where you might want some additional information to be displayed which would require either modifying a skin yourself or working with the skin developer.  The Enhanced Media Descriptions feature allows enabling the addition of some additional information by prepending the description for a movie or episode.  Initially it adds the Last Played time and play counter, since most skins don't expose that information.
+
+Here's an example of what it looks like today with the feature disabled:
+
+![proposal9](https://github.com/user-attachments/assets/4140c2f7-354c-4cc4-9748-43d85f4d6c4d)
+
+Here's an example of what it looks like today with the feature enabled:
+
+![proposal10](https://github.com/user-attachments/assets/bf5deca3-46d3-469a-a7b3-84d26ca4a076)
+
+This feature can be enabled via the [addon setting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) and has an option for GUI, Native or both.  GUI only enables the enhanced descriptions when browsing the Mezzmo library, native enables enhanced descriptions for native mode viewing via the Kodi database and both enables enhanced descriptions in both modes of operation. 
 
 
 ### Active Playlists 
