@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated July 27, 2024
+Updated August 23, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -32,7 +32,7 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **Major New Features and Fixes**
 
-**August 4, 2004** - Version 2.2.0.7 adds the [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#enhanced-media-descriptions) features and some other minor enhancements.
+**August 4, 2004** - Version 2.2.0.7 adds the [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#enhanced-media-descriptions) features and some other minor enhancements. **Note that Mezzmo version 6.0.7.25 is required to take advantage of the Kodi Additional Artwork feature since it requires PNG file support in the UserPoster folder.**
 
 **June 15, 2024** - Versions 1.2.0.6/2.2.0.6 contain a minor enhancement to stop syncing the Mezzmo Unknown Artist value to the Kodi database and fixes an issue caused by path table behavior change change in Kodi 21 where information panel for TV Episodes was not working in some instances using Kodi native mode.  
 
