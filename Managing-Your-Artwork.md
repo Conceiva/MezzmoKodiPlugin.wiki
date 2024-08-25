@@ -1,4 +1,4 @@
-<br>Last updated August 8, 2024
+<br>Last updated August 25, 2024
 
 **Please check back often for updates.  This page is new and still being updated.**
 
@@ -12,7 +12,7 @@ The [Managing Your Library](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Ma
 
 ### Artwork locations
 
-Mezzmo stores and serves all artwork centrally.  This means no more fiddling with artwork on each Kodi device or worrying about an Internet site changing its artwork.  You retain full control and no longer need to worry about changing or missing artwork.  Also with local artwork hosting performance is blazing fast without Internet download delays.  
+Mezzmo stores and serves all artwork centrally.  This means no more fiddling with artwork on each Kodi device or worrying about an Internet site changing its artwork.  You retain full control and no longer need to worry about changing or missing artwork from the scraper artwork sites.  Also with local artwork hosting performance is blazing fast without Internet download delays.  
 
 The Mezzmo Kodi addon will fetch the artwork from the Mezzmo server and insert it into Kodi as needed as part of its background sync process.  Mezzmo stores artwork in 3 central folders on the server based upon the Mezzmo database location under the [Mezzmo General Setings](http://www.mezzmo.com/wiki/doku.php?id=options_general) .  
 
@@ -27,7 +27,12 @@ The Mezzmo Kodi addon will fetch the artwork from the Mezzmo server and insert i
 
 Have you ever had actor / actress images which have been scraped from the Internet database sites where you just don't like the image which was retrieved ?  Or have you struggled to determine which actors / actresses in your library have images and which ones don't ?  If so, Mezzmo has a feature called UserPoster.  Essentially it provides the ability to override actor / actress images which have been scraped by Mezzmo.  In the Mezzmo database Artwork folder structure there are two folders called Poster and UserPoster.  Poster is managed by Mezzmo and UserPoster is where you can place images which will override Poster images.  So, for instance, if an actor image is found in UserPoster and an image for the same actor is found in Poster, Mezzmo will serve the UserPoster image to the clients. In this way you will always be certain which image the clients see even if it changes on the Internet or similar.  
 
-I've written a [separate tool](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.  It also allows you to continually download new actor / actress artwork without rescraping the media in your library. 
+I've written a separate tool which will compare what is in Poster and UserPoster against the Mezzmo database so you can more easily manage your artwork.  It also allows you to continually download new actor / actress artwork without rescraping the media in your library.  It is far superior, easier to use and faster than any other Kodi scraper / artwork tool available. 
+
+Here's a sample screenshot of the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) in action:
+
+![artwork13](https://github.com/user-attachments/assets/368bbd48-8546-4d71-808d-f88e3763bcf9)
+
   
 
 ### Kodi Additional Artwork
