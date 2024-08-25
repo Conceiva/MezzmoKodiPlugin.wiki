@@ -77,7 +77,7 @@ Here's how it looks in Kodi:
 
 ### Finding Missing Artwork
 
-In addition to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) tool to help you automatically manage and find new / missing actor / actress artwork, beginning with version 2.2.0.7 of the Mezzmo Kodi addon there is a new feature which will log missing media artwork during the [https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync](sync process).  If artwork managed by Mezzmo that is in the poster and backdrop folders is missing and is supposed to sync to Kodi, the Mezzmo Kodi addon will log the missing artwork in the sync logs.
+In addition to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) tool to help you automatically manage and find new / missing actor / actress artwork, beginning with version 2.2.0.7 of the Mezzmo Kodi addon there is a new feature which will log missing media artwork during the [sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync).  If artwork managed by Mezzmo that is in the poster and backdrop folders is missing and is supposed to sync to Kodi, the Mezzmo Kodi addon will log the missing artwork in the sync logs.
 
 
 ![artwork1](https://github.com/user-attachments/assets/5c3a3fd9-7dad-424e-ac1c-00f31396426c)
