@@ -1,10 +1,13 @@
-Last updated April 24, 2022
+Last updated August 26, 2022
 
 ### Mezzmo Kodi Addon Search
 
-Mezzmo and the Mezzmo Kodi Addon have a powerful set of search tools allowing you to customize what to search for, allowing searching of all metadata and a quick recall search feature. The settings Search tab has options for controlling the search features of the Mezzmo Kodi addon.
+Mezzmo and the Mezzmo Kodi Addon have a powerful set of search tools allowing you to customize what to search for, allowing searching of all metadata and a quick recall search feature. The settings Search tab has options for controlling the search features of the Mezzmo Kodi addon.  Beginning with version 2.2.0.1 of the Mezzmo Kodi Addon you can adjust the maximum number of search results returned by your Mezzmo server between 25-500 with 100 as the default.  If you have large TV series or similar and want to return all episodes you may want to adjust this higher than the default.  This setting value can be changed without restarting the addon. 
 
-![addon_settings4](https://user-images.githubusercontent.com/63779136/164063909-3ce48105-90bd-450e-81f0-3cce24ab2ddf.jpg)
+![search4](https://github.com/user-attachments/assets/40ace2ae-e9b0-4d00-a583-7d8a7a9d6089)
+
+
+
 
 Starting with the Video option you can select what types of media and metadata will be included in a Mezzmo library searches.  The search history option selects how many prior searches you want the Mezzmo Kodi addon to retain for quick repeat searches.  If enabled you will see the search history when you click on the search [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) option.  
 
