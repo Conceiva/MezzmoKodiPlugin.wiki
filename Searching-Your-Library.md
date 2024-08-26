@@ -1,4 +1,4 @@
-Last updated August 26, 2022
+Last updated August 26, 2024
 
 ### Mezzmo Kodi Addon Search
 
