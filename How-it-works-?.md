@@ -1,7 +1,7 @@
 
 ## Mezzmo Overview
 
-Updated May 17, 2024
+Updated September 2, 2024
 
 Mezzmo is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! 
 
@@ -239,7 +239,9 @@ Check back for updates.
 | Beelink N100      | Intel N100 4C/4T     | LibreElec    | MPEG2/4, h264, h265,      |  105 items/sec     |  **4m 4s**       |
 |                   |                      |              | AV1, VP8/9 , VC-1         |                    |              | 
 
- Bold sync times indicate SSD storage for Kodi database and local artwork.
+**Bold sync times** indicate SSD storage for Kodi database and local artwork. <br>
+The 150 items are in a random unsorted Mezzmo Smart Playlist.  <br> 
+Sorted standard playlists are typically much faster. <br>
 
 
 <br>
