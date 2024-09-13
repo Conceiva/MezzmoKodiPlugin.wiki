@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated August 23, 2024
+Updated September 13, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -31,6 +31,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 <br>
 
 **Major New Features and Fixes**
+
+**September 12, 2004** - Version 2.2.0.8 adds support for Kodi 22 Piers interim development builds and improves actor / actress artwork support between Mezzmo and Kodi.  A new feature provides automatic generation of actor thumb records in the Kodi art table from Mezzmo so now all Kodi actors with Mezzmo artwork will display the actor image in the Kodi actor browse view. Previously the actor images only displayed in the Video Information cast view for Kodi library items.  This feature allows centrally managing all Kodi actor artwork across multiple Kodi instances and / or Kodi versions leveraging Mezzmo flat actor artwork structure (i.e. multiple images not required for the same actor in different movies, episodes etc..).  These are vast improvements over standalone Kodi instances and other Kodi sharing solutions.
 
 **August 4, 2004** - Version 2.2.0.7 adds the [Kodi Additional Artwork](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Artwork#kodi-additional-artwork) and [Enhanced Media Descriptions](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#enhanced-media-descriptions) features and some other minor enhancements. **Note that Mezzmo version 6.0.7.25 is required to take advantage of the Kodi Additional Artwork feature since it requires PNG file support in the UserPoster folder.**
 
@@ -52,8 +54,8 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 ***
 ### Mezzmo addon features
 
-- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19, 20 and 21](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with 100% major feature parity and [seamless upgrades / downgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
-- Kodi clients **do not** need to be on the same version.  You can mix versions 18,19, 20 and 21.  
+- [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19, 20, 21 and 22](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with almost 100% major feature parity and [seamless upgrades / downgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
+- Kodi clients **do not** need to be on the same version.  You can mix versions 18,19, 20, 21 and 22, while still sharing all features like play counters, resume pointers. artwork and other metadata 
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) / Watched statuses between other devices through the Mezzmo server
 - Automatic backup of resume points every 30 seconds while media is playing
