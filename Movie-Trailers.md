@@ -1,4 +1,4 @@
-Last updated June 29, 2023
+Last updated September 20, 2024
 
 Mezzmo locates movie trailers as part of its metadata scraping process.  The Mezzmo Kodi addon provides single trailers to the Kodi video information screen for playback.  In addition the Mezzmo Kodi addon adds support for displaying and playing up to 20 trailers per movie.  These additional trailers are gathered as part of the Mezzmo Kodi addon sync process.  Support for multiple trailers is enabled via the Mezzmo [Kodi addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view) options.  There are 3 options, 0, 10 and 20.  0 is disabled and the default is 10.  If the setting is 0 single movie trailers will still be available via the video information view.  Note that no other You Tube addons or similar are required for Mezzmo movie trailers.  This continues with the theme of no other dependencies.
 
@@ -34,6 +34,9 @@ Note that population of the trailer database is part of the background sync proc
 
 
 ![logs7](https://user-images.githubusercontent.com/63779136/166745574-5071a23e-e16f-48ec-95bc-50f49582011d.jpg)
+
+Multiple Movie Trailers has seamless support for [Mezzmo Movie Collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) when you have multiple versions of the same movie in a collection.  For instance you might have the regular movie, an extended version, a director's cut and similar in a collection.  Within the Mezzmo GUI only one of the movie will show trailer entries, since Mezzmo doesn't allow the exact same trailer to be in the database twice.  The Mezzmo Kodi addon Multiple Movie Trailers feature handles this by tracking the IMDB ID for the movies in the collection, which will all be the same since it is the same movie, just different versions.  Thus when you select Mezzmo Movie Trailers from the context menu, the same trailers will be displayed, regardless of which movie in the collection you are positioned on.  This innovative approach also keeps from duplicating trailer storage space when running local trailers.  If you have different movies in a collection then each one will have their own trailers, similar to movies not in a collection.
+
 
 ### Local Movie Trailers
 
