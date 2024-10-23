@@ -15,7 +15,7 @@ Channels are written in Python and geared towards providing additional content f
 
 **Channel listing**
 
-|    Channel             |   Gett8ing the channel          |              Channel    Description                            |
+|    Channel             |   Getting the channel          |              Channel    Description                            |
 |------------------------|---------------------------------|----------------------------------------------------------------|
 | iHeart Radio           | [Included with Mezzmo](http://www.mezzmo.com/wiki/doku.php?id=adding_channels)            | Stream [iHeart radio stations](https://www.iheart.com/).  iHeart podcasts are not currently included.                                  |
 
