@@ -1,6 +1,6 @@
-**Last updated October 23, 2024**
+**Last updated October 24, 2024**
 
-**Note - This page is still under construction**
+**Note - This page is still under construction.  Please check back often for the latest updates**
 
 
 Mezzmo offers a variety of ways to extend functionality for things like managing your library, managing your artwork, adding media content and more.  Some of these additional capabilities are Kodi specific but most extend to all Mezzmo clients, Kodi and non-Kodi.  This wiki page is an attempt to provide a place where you can get an up-to-date listing of Mezzmo tools and channels to improve your Mezzmo experience.
@@ -31,7 +31,27 @@ For channels Movie Trailers 2 and TV Show Trailers, when running with the Mezzmo
 | Movie Trailers 2       | [Available on GitHub](https://github.com/Conceiva/MovieTrailer/wiki)    |  An updated client/server version of the original [TMDB](https://www.themoviedb.org/movie) movie trailers channel  |
 | TV Show Trailers       | [Available on GitHub](https://github.com/Conceiva/TVTrailer/wiki)       | A client/server channel for watching the latest [TMDB](https://www.themoviedb.org/tv) TV Show Trailers |
 
+<br>
+
+### Mezzmo Tools & Utilities
+
+While Mezzmo does have a lot of built-in tools, scrapers and other things to maximize the efficiency of managing your streaming environment, there are additional tools available to help even further.  These tools include capabilities to automate getting updated actor / actress artwork as they change on the scraper sites (without requiring rescraping your media), downloading high quality movie trailers for your library without the need for another Kodi addon and more.    
+
+|    Tool / Utility      |   Getting the tool / utility    |                           Description                                      |
+|------------------------|---------------------------------|----------------------------------------------------------------------------| 
+| Mezzmo Artwork Checker | [Available on GitHub](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) |  Automates downloading and updating your actor / actress artwork without rescraping your library |
+| Mezzmo Trailer Checker | [Available on GitHub](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki) | Automates downloading high quality trailers and providing multiple movie trailers to Kodi clients. |
+| Mezzmo Folder Checker  | Coming soon              | A utility for backing up and restoring your folder / playlist information and the ability to do bulk updates |
 
 
-  
+
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+
 
