@@ -14,7 +14,9 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated October 3, 2024
+Updated October 25, 2024
+
+**New [Mezzmo Ecosystem wiki page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
