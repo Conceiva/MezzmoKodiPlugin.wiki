@@ -16,8 +16,6 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 Updated October 25, 2024
 
-**New [Mezzmo Ecosystem wiki page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
-
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
 Additional Wiki updates were added which discuss how to [manage Kodi upgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-upgrades) and [managing your storage](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-storage) with Mezzmo and the Mezzmo Kodi addon.  The managing storage updates include easily [adding capacity](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#adding-capacity) and [moving your library media](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#moving-media-locations) without rescraping your library or SQL tools. 
@@ -33,6 +31,10 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 <br>
 
 **Major New Features and Fixes**
+
+
+**New [Mezzmo Ecosystem wiki page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
+
 
 **October 1, 2024** - Version 2.2.0.9 updates the global search context menus to they provide the same functionality as when browsing your Mezzmo library within Kodi.  Additionally you can now mark music files watched and unwatched when browsing search results. Previously this was only available when browsing via GUI.  This will also clear the music bookmarks when marking unwatched.  Music bookmarks and the ability to resume music tracks is generally not available with native Kodi.  It is fully supported with the Mezzmo Kodi addon, regardless of the music track length.  An additional bug fix is included to improve context menu behavior and avoid dropping out of GUI mode when performing some search item context menu actions.
 
