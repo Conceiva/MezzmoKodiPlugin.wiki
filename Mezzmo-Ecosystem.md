@@ -1,4 +1,4 @@
-**Last updated October 24, 2024**
+**Last updated October 29, 2024**
 
 **Note - This page is still under construction.  Please check back often for the latest updates**
 
@@ -41,8 +41,9 @@ While Mezzmo does have a lot of built-in tools, scrapers and other things to max
 |------------------------|---------------------------------|----------------------------------------------------------------------------| 
 | Mezzmo Artwork Checker | [Available on GitHub](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) |  Automates downloading and updating your actor / actress artwork without rescraping your library |
 | Mezzmo Trailer Checker | [Available on GitHub](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki) | Automates downloading high quality trailers and providing multiple movie trailers to Kodi clients. |
-| Mezzmo Folder Checker  | Coming soon              | A utility for backing up and restoring your folder / playlist information and the ability to do bulk updates |
+| Mezzmo Folder Manager  | [Available on GitHub](https://github.com/jbinkley60/MezzmoFolderManager/wiki)| A utility for backing up and restoring your folder / playlist information and the ability to do bulk updates |
 
+**Note** - Mezzmo Folder Manager is new and still under development.
 
 
 <br>
