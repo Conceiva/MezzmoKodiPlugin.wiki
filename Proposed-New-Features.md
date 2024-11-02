@@ -1,4 +1,4 @@
-Last updated July 27, 2024
+Last updated November 2, 2024
 
 ### Mezzmo Kodi addon proposed new features
 
@@ -10,6 +10,28 @@ Jeff
 
 <br>
 
+
+### Mezzmo Volume Manager
+
+Added November 2, 2024 <br>
+Status - Being researched
+
+If your library is like mine, you have tried to standardize the video quality and volume for items in your library.  However, there are times where I have items where the volume level is lower or higher than I want and reripping the item seems like extra unnecessary work.  Kodi offers the ability on adjust the volume but this is limited to each Kodi instance vs. centrally managing this across all Kodi clients.  This proposal would not work for non-Kodi clients and would not work if Kodi audio is in passthrough mode, similar to [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews).
+
+The proposal for Mezzmo Volume Manager is to manage this centrally leveraging Mezzmo keywords / Kodi tag similarly to how [Mezzmo Movie Collections](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-movie-collection) and [Mezzmo Keywords](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-keywords) operate.  The difference with Mezzmo Volume Manager is that you would add a specific keyword the library items you wish to adjust the volume.  Leveraging Mezzmo's [multi-select / bulk change](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) capability could be used for handling an entire TV series or similar in one change.  Keyword changes with the volume adjustments would be sent to the Kodi clients via the sync process.  I'd prefer they were live on-the-fly but Kodi currently does not have this functionality.
+
+In this example I am proposing using a keyword structure like:
+
+**vol+20** - Adjusts the volume up 20% or 20db <br>
+**vol-10** - Adjusts the volume down 10% or 10db  <br>
+
+![proposal13](https://github.com/user-attachments/assets/d9cdee05-0ee0-4357-afda-74d912489cca)
+
+The Mezzmo Kodi addon would sync the keyword to the Kodi library settings table which tells Kodi to adjust the volume when played.  The keywords could be seen by Kodi as tags, in case you wanted to see a centralized vs. local volume adjustment.  Note that not all Kodi skins display tags so this may or may not be useful / desirable.  
+
+This feature could be helpful for scenarios where you might have things being automatically placed into your Mezzmo library (i.e. OTA / PVR recordings) which you may not want to rerip to adjust the volume.  Also being able to centrally manage and easily manage a set of items seems interesting.  I am thinking primarily TV series and similar.  However, the limitations of not using passthrough mode for audio and leveraging the sync process make this feature slightly less attractive.    
+
+<br>
 
 ### Kodi Additional Artwork
 
@@ -34,6 +56,7 @@ And where is the new proposed feature showing some of the new artwork types:
 
 This feature would be enabled via an addon setting and have an option for GUI, Native or both.  A Mezzmo update to 6.0.7.25 is needed to add support for PNG artwork.  You would need to add the artwork to the UserPoster folder from a scraper or method of your choosing.  Scraping of this additional artwork would not be added to the Mezzmo scraper itself.  There is the potential to add additional artwork scraping to the [Mezzmo Artwork Checker](https://github.com/jbinkley60/MezzmoArtworkChecker/wiki) in the future. If this proposal is enacted an additional section will be added to the Wiki to detail out how to fully manage your library artwork. 
 
+<br>
 
 ### Enhanced Media Descriptions
 
