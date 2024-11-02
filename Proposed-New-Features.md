@@ -29,7 +29,7 @@ In this example I am proposing using a keyword structure like:
 
 The Mezzmo Kodi addon would sync the keyword to the Kodi library settings table which tells Kodi to adjust the volume when played.  The keywords could be seen by Kodi as tags, in case you wanted to see a centralized vs. local volume adjustment.  Note that not all Kodi skins display tags so this may or may not be useful / desirable.  
 
-This feature could be helpful for scenarios where you might have things being automatically placed into your Mezzmo library (i.e. OTA / PVR recordings) which you may not want to rerip to adjust the volume.  Also being able to centrally manage and easily manage a set of items seems interesting.  I am thinking primarily TV series and similar.  However, the limitations of not using passthrough mode for audio and leveraging the sync process make this feature slightly less attractive.    
+This feature could be helpful for scenarios where you might have things being automatically placed into your Mezzmo library (i.e. OTA / PVR recordings) which you may not want to rerip to adjust the volume.  Also being able to centrally manage and easily manage a set of items seems interesting.  I am thinking primarily TV series and similar.  However, the limitations of not using passthrough mode for audio and leveraging the sync process make this feature slightly less attractive.   A setting would be added to the Mezzmo Kodi addon where you could disable Mezzmo Volume Manager if you wanted to disable it for a specific Kodi client but have other Kodi clients still leverage the feature.
 
 <br>
 
