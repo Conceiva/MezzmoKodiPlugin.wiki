@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated September 20, 2024
+Last updated November 2, 2024
 
 <br>
 
@@ -99,8 +99,8 @@ The Mezzmo Kodi addon provides a set of capabilities for managing trailers and p
 
 **Multiple Trailer Count** - Sets the number of trailers to display when accessed via the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers).  0 is disabled, 10 is default and 20 is maximum. <br>
 **Mezzmo Movie Preview Count** - [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) feature number of trailers to play before the main movie 0-6. 0 = disabled. Default is 3. <br>
-**Mezzmo Preview Trailer Volume Adjust %** - Adjusts Mezzmo Preview trailer playback volume.  This can be used when the Mezzmo Preview trailer volume is different than the main movie.  Default is 100 percent. <br>
-**Mezzmo Preview Movie Volume Adjust %**- Adjusts Mezzmo Preview movie playback volume.  This can be used when the Mezzmo Preview movie volume is different than the trailer volume.  Default is 100 percent. <br>
+**Mezzmo Preview Trailer Volume Adjust %** - Adjusts Mezzmo Preview trailer playback volume.  This can be used when the Mezzmo Preview trailer volume is different than the main movie.  Default is 100 percent.  **See note below.**<br>
+**Mezzmo Preview Movie Volume Adjust %**- Adjusts Mezzmo Preview movie playback volume.  This can be used when the Mezzmo Preview movie volume is different than the trailer volume.  Default is 100 percent. **See note below.**<br>
 **Prefer Local Trailers** - When enabled will only sync local trailers to Kodi when found otherwise You Tube trailers will sync.  Also the Mezzmo Movie Preview feature will only play local trailers.  Default is enabled. See [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) for more information. <br>
 **Release Year Trailers** - When enabled the Mezzmo Movie Preview trailers will be from the year the movie was released to recreate a theater like experience.  If disabled they will be from the current year.  Default is enabled. <br>
 **Refresh Screen After Preview Playback** - When enabled will refresh the Kodi screen after playback of the main movie completes.  Not all Kodi skins (such as Confluence) refresh properly after playing a playlist.  Enabling this resolves the issue.  Default is disabled. <br>
@@ -108,6 +108,8 @@ The Mezzmo Kodi addon provides a set of capabilities for managing trailers and p
 **Player Trailer Color** - Selects trailer information color for trailers which have been played. <br>
 **Local IMDB Trailer Color** - Selects trailer information color for local IMDB trailers. <br>
 **Local YouTube Trailer Color** - Selects trailer information color for local YouTube trailers. <br>
+
+**Note** - Mezzmo Preview Trailer and Movie volume adjustments will not work when Kodi is in audio passthrough mode since Kodi does not manage the volume, it just passes the audio streams through.
 
 <br>
 
