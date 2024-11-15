@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated November 2, 2024
+Last updated November 14, 2024
 
 <br>
 
@@ -117,11 +117,14 @@ The Mezzmo Kodi addon provides a set of capabilities for managing trailers and p
 
 Mezzmo offers a wide range of search capabilities from the Kodi addon.  These settings help you customize your searches.  
 
-![addon_settings38](https://github.com/user-attachments/assets/ad41aebc-ba86-46af-ba2d-12a8efe1e58b)
+![addon_settings39](https://github.com/user-attachments/assets/3d11eb82-4b55-4eda-bc62-70feb45abfad)
 
 
 **Maximum Mezzmo Search Results 25-500** - Limits the number of search results from Mezzmo to 25-500. Default is 100. <br>
-**Search History 0-30 (searches)** - Number of prior search histories to retain for quick searching.  Default is 10. <br> <br>
+**Search History 0-30 (searches)** - Number of prior search histories to retain for quick repeat searching.  Default is 10. <br>
+**Search Default Sort Order** - Selects the sort order for Mezzmo search results.  The default setting is Default.  <br>
+**Search Default Content Type** - Selects the default content type for Mezzmo search results.  The default setting is None which will use the search results content type. <br>
+
 The remaining settings allow selecting which media types and metadata elements will be included in searches.  <br>
 Searches can be initiated from the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions) in  any folder or playlist in GUI mode and from the [native mode context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access#context-menu) on any Kodi library item. 
 <br> <br> 
