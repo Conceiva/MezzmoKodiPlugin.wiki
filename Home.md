@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated October 25, 2024
+Updated November 15, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -37,6 +37,7 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 **New [Mezzmo Ecosystem wiki page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
 
+**November 15, 2024** - Version 2.2.1.0 version is heavily focused on improving the look and feel of the Mezzmo search capabilities. It has 2 new addon options to allow setting a default search sort order and content type, since (depending upon your search criteria) Mezzmo can return movies, TV episodes, music videos, songs and more. This release also adds a new feature to help better manage automatically discovered PVR recordings playcount values that you may be watching as they are being added to your Mezzmo / Kodi library. 
 
 **October 1, 2024** - Version 2.2.0.9 updates the global search context menus to they provide the same functionality as when browsing your Mezzmo library within Kodi.  Additionally you can now mark music files watched and unwatched when browsing search results. Previously this was only available when browsing via GUI.  This will also clear the music bookmarks when marking unwatched.  Music bookmarks and the ability to resume music tracks is generally not available with native Kodi.  It is fully supported with the Mezzmo Kodi addon, regardless of the music track length.  An additional bug fix is included to improve context menu behavior and avoid dropping out of GUI mode when performing some search item context menu actions.
 
@@ -47,10 +48,6 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 **June 15, 2024** - Versions 1.2.0.6/2.2.0.6 contain a minor enhancement to stop syncing the Mezzmo Unknown Artist value to the Kodi database and fixes an issue caused by path table behavior change change in Kodi 21 where information panel for TV Episodes was not working in some instances using Kodi native mode.  
 
 **May 15, 2024** - Versions 1.2.0.5/2.2.0.5 contain a minor bug fix and add new feature where you can select folder / playlist backdrops served from your Mezzmo [folder / playlist backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/b49a1dee-de8f-4de9-992e-3a862d96534a) artwork, the [standard addon backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/3ab31d59-d977-4663-afdb-4b5f0a521de3) or none.  Previously only the standard addon backdrop was available.   
-
-**April 18, 2024** - Versions 1.2.0.4/2.2.0.4 contain a bug fixes including eliminating multiple New Search listitems on large searches and a number of fixes for certain UPnP servers with unusual XML metadata responses.   
-
-**March 13, 2024** - Versions 1.2.0.3/2.2.0.3 contain a few bug fixes including not displaying the cast properly in GUI mode caused by versions 1.2.0.2 / 2.2.0.2.
 
 
 <br>
