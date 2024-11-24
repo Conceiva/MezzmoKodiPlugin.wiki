@@ -238,7 +238,7 @@ Check back for updates.
 |                   |                      |              | AV1, HDR, VP9             |                    |              |
 | Beelink N100      | Intel N100 4C/4T     | LibreElec    | MPEG2/4, h264, h265,      |  105 items/sec     |  **4m 4s**   |
 |                   |                      |              | AV1, VP8/9 , VC-1         |                    |              | 
-| Beelink SER5      | AMD R7 5800H 8C/16T  | LibreElec    | MPEG4, h264, h265,        |  104 items/sec     |  **3m 42s**  |
+| Beelink SER6      | AMD R7 5800H 8C/16T  | LibreElec    | MPEG4, h264, h265,        |  104 items/sec     |  **3m 42s**  |
 |                   |                      |              | AV1, VP8/9 , VC-1         |                    |              | 
 
 
