@@ -1,4 +1,4 @@
-Last updated December 20, 2023
+Last updated November 23, 2024
 
 There is a lot of information in this Wiki and it may feel a bit daunting to get started.  My experience is that running Mezzmo with Kodi, leveraging the Mezzmo Kodi addon, is actually much simpler than trying to manage Kodi itself with a multitude of addons all trying to manage your library and viewing experience.  This is especially true if you have a large library, different types of content and multiple Kodi clients.  If you also have non-Kodi clients then the other solutions support overhead is even greater, often with far more pieces to cobble together.
 
@@ -20,6 +20,15 @@ The Mezzmo Kodi Addon has two operating modes, GUI mode and [Native Kodi mode](h
 If you want to understand how the pieces fit together click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F). <br>
 If you want to see what it might look like running for you click [here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views).
 
+**Important Note**
+
+Beginning in April 2024 the TMDB folks have required that Mezzmo users each have their own TMDB API Key in order to fetch artwork and metadata for movies.  This is a one time activity involding these steps:
+
+**1.** Get patch from Mezzmo by E-mail at: [support@conceiva.com](mailto:support@conceiva.com) for version 6.0.7.23 or higher. <br>
+**2.** Get a TMDB API key [here](https://developer.themoviedb.org/docs/getting-started) <br>
+**3.** The value API_KEY= Your-API-Key should be placed in the General section of the MezzmoMediaServer.ini file with the TMDB API key you were issued.
+
+<br>
 
 ### Getting help
 I am here to help.  I volunteered to take over maintaining the Mezzmo Kodi addon as a labor of love and a passion to improve UPnP server integration with Kodi and provide a superior media sharing alternative for environments with multiple Kodi / non-Kodi clients.  I have tried some of the other solutions and decided to tackle the problem myself to improve my own Kodi experience.  Team Kodi has done a great job adding UPnP capabilities to Kodi and there are a number of other solutions available to share your media with Kodi. However, I found them lacking in features or overly complex and have watched too many people struggle and get frustrated with these solutions. A simple perusing of the Kodi support forums with the number of reported SMB sharing issues, metadata scraper and Kodi database issues will give you an idea of the complexities and challenges.  
