@@ -83,6 +83,8 @@ The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experienc
 
 ![addon_settings27](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f76f5c77-e785-4ec4-bcee-3f4b21fcfca0)
 
+
+**Last Played** - Enables the [Last Played Media](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Last-Played-Media) feature.  0 disables the feature. The default is 10 and 30 is the maximum. <br>
 **Playlist / Folder Backdrop** - Selects backdrop when browsing playlists.  Choices are standard [Mezzmo addon backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/3ab31d59-d977-4663-afdb-4b5f0a521de3) , [Mezzmo playlist / folder backdrop](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/b49a1dee-de8f-4de9-992e-3a862d96534a) or None.  Default is Mezzmo. <br>
 **Mezzmo View Mapping** - Allow Mezzmo to manage Kodi views based upon the media type and view settings.  Default is enabled. <br>
 **Automatic Slideshow Viewer** - Enable slideshow viewer when browsing pictures.  When enabled [a prompt](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Library-Views#kodi-picture-view) will be displayed asking if the pictures should be shown using a slideshow viewer.  Default is enabled. <br>
