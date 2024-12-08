@@ -1,4 +1,4 @@
-Last updated January 4, 2024
+Last updated December 8, 2024
 
 ### Mezzmo Kodi Addon Context Menu Additions
 
@@ -39,11 +39,13 @@ After clicking on Mezzmo Set Autostart you will be given a confirmation dialog b
 
 All other Kodi context menu items remain and operate normally except for Mark as Watched/Unwatched (handled by Mezzmo mark watched) and Reset Resume Position (Handled by Mezzmo Clear Bookmark below).  Another option for resetting the resume position with Mezzmo is to start the video and go to where you want in the file.  Mezzmo automatically picks up the correct resume position when you stop / pause a file or saves it every 30 seconds to Mezzmo while a video or music file is playing.   
 
-![item_context13](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/1a9e5aa3-8c1b-489b-b500-93127a98ad86)
+![item_context14](https://github.com/user-attachments/assets/c2b78856-e73c-4db2-b695-033a4023c80e)
+
 
 
 This Mezzmo context submenu will populate based upon certain conditions of the selected movie.  The watched status will be detected, along with trailers, moviesets and bookmarks. Depending on whether these exist will determine if the associated menu option is displayed.
 
+**Last Played** - Accesses the [Last Played Media](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Last-Played-Media) feature <br>
 **Mezzmo Mark Watched** - Sets Mezzmo and Kodi play counters to 1 for the selected item.  <br>
 **Mezzmo Mark Unwatched**  -   Sets Mezzmo and Kodi play counters to 0 and clears the last played time and bookmark / resume position for the selected item.   <br>
 **Mezzmo Play Trailers**  - Selects which [movie trailer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers) to view, if enabled in the Mezzmo Kodi [Addon settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view). <br> 
