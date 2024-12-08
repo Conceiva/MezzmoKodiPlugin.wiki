@@ -23,6 +23,19 @@ When you select Last Played the number of items in the Last Played addon option 
 ![last_played1](https://github.com/user-attachments/assets/42c17bc8-6d68-4a01-a7de-adf956781e37)
 
 
+### Native Mode Operation
+
+The Last Played feature operates the same was as GUI mode operation.  From the Mezzmo Context Menu you will see the Last Played menu item.
+
+![native_kodi9](https://github.com/user-attachments/assets/64f0b174-9fd3-43ae-b204-b721c530d4fb)
+
+
+The only difference with native mode is when the Last Played items appear, there will be a Kodi Home menu item to take you back to the Kodi native mode home screen.  Since, under the covers, the Last Played feature is really a Mezzmo GUI mode capability and not a native Kodi capability, the Kodi Home menu reduces the number of remote clicks to 1 to get back to the home screen.
+
+![last_played2](https://github.com/user-attachments/assets/20580fcd-06d5-49eb-890f-20154947e911)
+
+
+
 
 <br>
 <br>
