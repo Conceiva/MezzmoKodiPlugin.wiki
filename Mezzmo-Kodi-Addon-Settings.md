@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated November 14, 2024
+Last updated December 8, 2024
 
 <br>
 
@@ -78,7 +78,7 @@ The Mezzmo Kodi addon has a number of native mode settings to allow tailoring of
 
 The Mezzmo Kodi addon provides an easy way to manage your Kodi viewing experience.  The addon will detect media types as you browse your library and match the view mode to the settings below.  No more playlist or folder level managing of your views.
 
-![addon_settings37](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/91f6c215-c4a8-4358-adca-fbae88ba28d2)
+![addon_settings40](https://github.com/user-attachments/assets/59f8aa33-1e7e-45aa-9ef3-944bf40eb548)
 
 
 ![addon_settings27](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/f76f5c77-e785-4ec4-bcee-3f4b21fcfca0)
