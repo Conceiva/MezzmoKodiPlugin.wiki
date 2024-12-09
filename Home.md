@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated November 15, 2024
+Updated December 9, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -58,6 +58,7 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 - [Kodi 18](https://github.com/Conceiva/MezzmoKodiPlugin), [19, 20, 21 and 22](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) versions with almost 100% major feature parity and [seamless upgrades / downgrades](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades)
 - Kodi clients **do not** need to be on the same version.  You can mix versions 18,19, 20, 21 and 22, while still sharing all features like play counters, resume pointers. artwork and other metadata 
 - Play and resume videos with 0-30 sec rewind / [lookback option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#timers--servers)
+- [Last Played Media feature](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Last-Played-Media) for quick access to recently played media
 - Share [resume points](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#resume-point-sharing) / Watched statuses between other devices through the Mezzmo server
 - Automatic backup of resume points every 30 seconds while media is playing
 - Full [data exporting](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) of Kodi video database tables and Mezzmo addon data
