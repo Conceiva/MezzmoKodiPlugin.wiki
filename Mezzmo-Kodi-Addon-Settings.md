@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated December 8, 2024
+Last updated December 10, 2024
 
 <br>
 
@@ -40,7 +40,6 @@ Last updated December 8, 2024
 
 **Automatic background Sync** - Kodi automatically manages the Mezzmo Background Sync setting based upon the sync state with Mezzmo.  Default is enabled. Disable for more manual control. <br>
 **Mezzmo Duplicate Logging** -  Logs duplicate entries in the Mezzmo database to the Kodi logfile during daily sync process (Midnight to 6AM). A handy feature to keep your Mezzmo database clean.  A duplicate entry is two or more video titles with the exact same name.  <br>
-**Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Default is enabled. <br>
 **Context Menu Confirmations** - Enable to provide context menu confirmation dialogs for bookmark clearing and watch status updates to protect against accidental changes.  Default is enabled. <br>
 **UPnP Dynamic Music Playlists** - When enabled will create dynamic music playlists for UPnP servers and add a context menu item to play them.  Default is disabled. <br>
 **Enhanced Descriptions** - Prepends additional information such as Last Played Date / Time and Play Count to media item description. Default is Off. <br>
@@ -135,8 +134,7 @@ Searches can be initiated from the [context menu](https://github.com/Conceiva/Me
 
 Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and UPnP servers.  This avoids putting Kodi into debug mode to gather this information.
 
-![addon_settings33](https://github.com/Conceiva/MezzmoKodiPlugin/assets/63779136/37de729c-4338-4bb6-b1e0-3f6c98457134)
-
+![addon_settings41](https://github.com/user-attachments/assets/96db5a0e-6197-43c4-9a33-11e526c99e2b)
 
 
 
@@ -144,6 +142,7 @@ Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics
 **UPnP Server Response Logging** - Enables logging a specific number of UPnP server responses before automatically disabling.  Default is disabled. Maximum is 25. <br>
 **Mezzmo Reduced General Logging** - When enabled fewer general information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi addon log viewer. <br>
 **Mezzmo Reduced Sync Logging** - When enabled fewer background sync process information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi [addon log viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics). <br>
+**Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Default is enabled. <br>
 **Mezzmo Maximum Playcount** - Option to limit the maximum value of playcounts for video items in your Mezzmo library.  See [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) feature Wiki page for complete option setting details <br>
 **Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br> 
 
