@@ -123,7 +123,7 @@ Mezzmo offers a wide range of search capabilities from the Kodi addon.  These se
 
 **Maximum Mezzmo Search Results 25-500** - Limits the number of search results from Mezzmo to 25-500. Default is 100. <br>
 **Search History 0-30 (searches)** - Number of prior search histories to retain for quick repeat searching.  Default is 10. <br>
-**Search Default Sort Order** - Selects the sort order for Mezzmo search results.  The default setting is Default.  <br>
+**Search Default Sort Order** - Selects the sort order for Mezzmo search results.  The default setting is Default.  Default means that Kodi manages the sort order based upon the last time the specific search was run.<br>
 **Search Default Content Type** - Selects the default content type for Mezzmo search results.  The default setting is None which will use the search results content type. <br>
 
 The remaining settings allow selecting which media types and metadata elements will be included in searches.  <br>
