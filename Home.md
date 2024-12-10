@@ -14,7 +14,7 @@ With the Mezzmo Kodi addon there is full integration into Kodi and [its skins](h
 
 ### What's New ?
 
-Updated December 9, 2024
+Updated December 10, 2024
 
 The Mezzmo Kodi addon maintains a continuous development stream regularly deploying new fixes and features.  The release notes can be found [here.](https://github.com/Conceiva/MezzmoKodiPlugin/blob/Kodi-19%2B/README.txt).  The most recent releases have continued focusing on tightening the integration with Kodi for folks using the Mezzmo Kodi addon in [native mode](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Native-Kodi-Access) and adding full support for Kodi v20 Nexus.  
 
@@ -36,6 +36,10 @@ The [Proposed New Features](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Pr
 
 
 **New [Mezzmo Ecosystem wiki page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Ecosystem) providing a one stop place to find all of the available Mezzmo channels, tools and utilities.**
+
+**December 10, 2024** - Version 2.2.1.1 version a major feature enhancement called 
+[Last Played Media](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Last-Played-Media) which allows quickly switching between recently viewed video media without leveraging smart playlists and similar. Now you can quickly see or
+switch to what you watched recently with just 2 remote clicks.
 
 **November 15, 2024** - Version 2.2.1.0 version is heavily focused on improving the look and feel of the Mezzmo search capabilities. It has 2 new addon options to allow setting a default search sort order and content type, since (depending upon your search criteria) Mezzmo can return movies, TV episodes, music videos, songs and more. This release also adds a new feature to help better manage automatically discovered PVR recordings playcount values that you may be watching as they are being added to your Mezzmo / Kodi library. 
 
