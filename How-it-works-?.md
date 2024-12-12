@@ -235,7 +235,7 @@ Check back for updates.
 | Raspberry Pi 5    | BCM2712 ARM 4C/4T    | LibreElec    | h265                      |  106 items/sec     |  **7m.45s**  |        
 | Vero 4K+          | S905D ARM 4C/4T      | OSMC         | MPEG2/4, h264, h265, VP9  |   59 items/sec     | 18m 11s      |
 | Vero V            | S905X4 ARM 4C/4T     | OSMC         | MPEG2/4, h264, h265,      |   71 items/sec     | 14m 20s      |
-|                   |                      |              | AV1, HDR, VP9             |                    |              |
+|                   |                      |              | AV1, HDR, VP9, VC-1       |                    |              |
 | Beelink N100      | Intel N100 4C/4T     | LibreElec    | MPEG2/4, h264, h265,      |  105 items/sec     |  **4m 4s**   |
 |                   |                      |              | AV1, VP8/9 , VC-1         |                    |              | 
 | Beelink SER6      | AMD R7 5800H 8C/16T  | LibreElec    | MPEG4, h264, h265,        |  104 items/sec     |  **3m 42s**  |
