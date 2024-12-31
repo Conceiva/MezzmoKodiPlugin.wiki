@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated June 29, 2023
+Last updated December 31, 2024
 
 ### Mezzmo Kodi Addon General Questions
 
@@ -19,8 +19,8 @@ Last updated June 29, 2023
 **Q.** What about Kodi v20 (Nexus) ? <br>
 **A.** The Mezzmo Kodi addon fully supports Kodi v20 (Nexus) using the [Kodi 19+ version](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) 2.1.6.3 and higher of the addon.
 
-**Q.** And what about Kodi v21 (Nexus) ? <br>
-**A.** The Mezzmo Kodi addon fully supports Kodi v21 (Omega) using the [Kodi 19+ version](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) 2.1.8.2 and higher of the addon.
+**Q.** And what about Kodi v21 (Omega) and Kodi 22 (Piers) ? <br>
+**A.** The Mezzmo Kodi addon fully supports Kodi v21 (Omega) and Kodi 22 (Piers) using the [Kodi 19+ version](https://github.com/Conceiva/MezzmoKodiPlugin/tree/Kodi-19+) 2.1.8.2 and higher of the addon.
 
 **Q.** What systems will the Kodi Mezzmo Addon run on ? <br>
 **A.** The addon runs on top of Kodi and should run on anything which runs standard versions of Kodi.  It's been extensively tested running with Kodi on Windows, Linux and Android operating systems.
@@ -36,6 +36,9 @@ Last updated June 29, 2023
 
 **Q.**  How does the Mezzmo Kodi addon connect to my Mezzmo server ? <br>
 **A.**  The addon uses an autodiscovery mechanism via a network broadcast.  Normally this discovery process is automatic.  However, if your server can't be found you can enter the IP address for your Mezzmo server manually.  Make sure your Mezzmo server has been started in the Mezzmo GUI and [see here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation%2C-Updates-and-Support/_edit#managing-your-mezzmo-servers) for more information.
+
+**Q.**  I am running Windows 10 or 11 and the Mezzmo Kodi addon isn't finding my Mezzmo server or any UPnP device on my network.  <br>
+**A.**  This is likely because you have your network setup for public instead of private.  Windows 10/11 blocks broadcasts when running in public mode.  You can either [add your servers manually](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers) or switch [Windows 10/11 to private.](https://support.microsoft.com/en-us/windows/make-a-wi-fi-network-public-or-private-in-windows-0460117d-8d3e-a7ac-f003-7a0da607448d#WindowsVersion=Windows_10).  Note that if you switch to private for the automatic discovery you can always switch back to public since the addon remembers your servers.  You would only need to go back to private if you do a server refresh in the Mezzmo Kodi addon.
 
 **Q.**  I changed the IP address on my Mezzmo or UPnP server and now I keep getting a server not responding error when the Mezzmo Kodi addon starts.  How do I fix this ? <br>
 **A.**  After you OK the server not responding error message click the [refresh option](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Installation,-Updates-and-Support#managing-your-mezzmo-servers).  This will eliminate all current server entries and refresh your server list based upon a new autodiscovery, including the new IP address of your server.
@@ -104,7 +107,7 @@ Last updated June 29, 2023
 **A.** Starting with versions 1.1.4.4 and 2.1.4.4 the addon will do automatic updates against GitHub.  This is a standard [third party repository](https://kodi.wiki/view/Unofficial_add-on_repositories) feature in Kodi.  Note that automatic updates must be enabled in Kodi for this to work or you can manually update the addon via the Mezzmo repository in Kodi.  Otherwise you can download the latest versions from [GitHub](https://github.com/Conceiva/MezzmoKodiPlugin) .
 
 **Q.** Are there plans to stop development on the Kodi 18 version of the Mezzmo Kodi addon ? <br>
-**A.** Not at this time but this could change in the future if it became very difficult to maintain feature parity between the various versions of Kodi.  This topic will be reevaluated once Kodi 20 (Nexus) has been in production for a period of time. 
+**A.** Development of the Kodi 18 version of the addon ended with version 1.2.0.6 in June of 2024.  You can [download it here](https://github.com/Conceiva/MezzmoKodiPlugin/releases/tag/Kodi-18-v1.2.0.6).  There are no known major bugs in this version but you should be looking to migrate to Kodi 19 an higher by now. 
 
 **Q.** A number of Kodi addons have seen development wane or stop.  Is the Mezzmo Kodi addon being actively developed ? <br>
 **A.** Yes, the development activity has been continuous and was one of the primary reasons for adding the automatic update capability.  For a complete history of development activities please see the [readme.txt](https://github.com/Conceiva/MezzmoKodiPlugin/blob/master/README.txt) file.  You can also view the Proposed New Features [Wiki page](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Proposed-New-Features) for potential upcoming new features.
@@ -131,7 +134,7 @@ Last updated June 29, 2023
 **A.**  Yes, both [DVD ISO](http://www.mezzmo.com/wiki/doku.php?id=adding_dvds) and [Blu-Ray ISO](http://www.mezzmo.com/wiki/doku.php?id=adding_blu-rays) formats are fully supported by Mezzmo and the Mezzmo Kodi addon.   Note that the ISO file must not be encrypted and menus are not supported.  
 
 **Q.** Will Mezzmo with the Mezzmo Kodi addon eliminate the stuttering issues I am seeing with my SMB mount solution ? <br>
-**A.** Likely, yes.  SMB mount solutions require each client to grab chunks of the file via SMB from a file share and then process the video in Kodi. SMB wasn't designed to be a streaming protocol and these solutions often require very stable networks, more powerful clients or complex tuning.  With Mezzmo, Mezzmo will read the SMB mount once (vs. every client) and then will stream to the clients via HTTP.  This reduces the overhead on the clients and provides a smooth streaming experience.  Mezzmo adjusts its buffering based upon the speed of the network connection.  I've successfully tested full bitrate 4K HEVC video over 5ghz wireless to a Raspberry Pi 4 running LibreElec with no stuttering or buffering issues. 
+**A.** Likely, yes.  SMB mount solutions require each client to grab chunks of the file via SMB from a file share and then process the video in Kodi. SMB wasn't designed to be a streaming protocol and these solutions often require very stable networks, more powerful clients or complex tuning.  With Mezzmo, Mezzmo will read the SMB mount once (vs. every client) and then will stream to the clients via HTTP.  This reduces the overhead on the clients and provides a smooth streaming experience.  Mezzmo adjusts its buffering based upon the speed of the network connection.  I've successfully tested full bitrate 4K HEVC video over 5ghz wireless to a Raspberry Pi 4 running LibreElec with no stuttering or buffering issues.  Here's [a performance test ](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#performance)with 6 - 1080P / UHD streams running concurrently.  
 
 **Q.** Will Mezzmo and the Mezzmo Kodi addon address my Kodi database errors and maintenance issues ? <br>
 **A.** With Mezzmo and the Mezzmo Kodi addon your current Kodi data isn't needed and all Kodi database data is managed by the Mezzmo Kodi addon.  You no longer will need to do any Kodi database maintenance activities so you can likely delete your current Kodi video database (assuming you don't have other addons writing to the Kodi database) and let the Mezzmo Kodi addon manage it for you or you can keep it as is and just not perform Kodi DB maintenance.  Note with the later approach you will end up with duplicate entries in the database but the Mezzmo Kodi addon will ignore your prior data.  In either case I recommend doing a backup of your current Kodi database before installing the Mezzmo Kodi addon.     
