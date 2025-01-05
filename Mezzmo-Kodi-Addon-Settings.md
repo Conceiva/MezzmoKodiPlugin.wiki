@@ -1,6 +1,6 @@
 The Mezzmo Kodi addon has a rich set of controls to maximize your viewing and ease of use experience. <br>
 
-Last updated December 10, 2024
+Last updated January 5, 2025
 
 <br>
 
@@ -134,8 +134,7 @@ Searches can be initiated from the [context menu](https://github.com/Conceiva/Me
 
 Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics category of settings is available to assist with troubleshooting metadata responses from Mezzmo and UPnP servers.  This avoids putting Kodi into debug mode to gather this information.
 
-![addon_settings41](https://github.com/user-attachments/assets/96db5a0e-6197-43c4-9a33-11e526c99e2b)
-
+![addon_settings42](https://github.com/user-attachments/assets/006e4aae-f772-4323-8ffe-649d4bbf088c)
 
 
 **Mezzmo Server Response Logging** - Enables logging a specific number of Mezzmo server responses before automatically disabling.  Default is disabled. Maximum is 25.<br>
@@ -144,6 +143,7 @@ Beginning with the Mezzmo Kodi addon versions 1.1.6.2 / 2.1.6.2 this diagnostics
 **Mezzmo Reduced Sync Logging** - When enabled fewer background sync process information log messages will be written to the Kodi.log file. Errors and exceptions will still be written and all log messages will continue to be available in the Mezzmo Kodi [addon log viewer](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics). <br>
 **Performance Logging Enabled** - Logs performance Mezzmo and Kodi addon statistics to the Kodi logfile.  Default is enabled. <br>
 **Mezzmo Maximum Playcount** - Option to limit the maximum value of playcounts for video items in your Mezzmo library.  See [Mezzmo Maximum Playcount](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#mezzmo-maximum-playcount) feature Wiki page for complete option setting details <br>
+**Hide Watched Monitoring** - Monitors Hide Watched setting druing hourly background sync process.  Options are log to general logs or log and notify via GUI.  Default is Off. <br>
 **Export Data From Database** - Select Kodi DB or Mezzmo addon table(s) for export to CSV format for external use. <br> 
 
 <br>
