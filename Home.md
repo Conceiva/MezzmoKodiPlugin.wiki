@@ -14,7 +14,7 @@ Here are useful links to help with continuing support for the Mezzmo Kodi addon,
 
 The Kodi 18 version of the Mezzmo Kodi Addon which supports the new repository is [v1.2.0.7](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-18-v1.2.0.7) <br>
 
-The Kodi 18 version of the Mezzmo Kodi Addon which supports the new repository is [v2.2.1.3](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-19-v2.2.1.3) <br>
+The Kodi 19+ (currently 19-22) version of the Mezzmo Kodi Addon which supports the new repository is [v2.2.1.3](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-19-v2.2.1.3) <br>
 
 If you have been taking regular Mezzmo Kodi addon updates via the repository these new releases will automatically be updated in your Kodi clients and you need to do nothing.  
 
