@@ -1,31 +1,23 @@
-Last updated August 26, 2024
+### Update announcement January 24, 2025 
 
-### Mezzmo Kodi Addon Search
+**Note that with the [recent announcement](http://forum.conceiva.com/forumdisplay.php/18-Mezzmo-News-amp-Announcements) from Mezzmo to stop the sale and support of Mezzmo at the end of February 2025, this Wiki and the Mezzmo Kodi addon repository are moving.  The Mezzmo Kodi addon will continue to be supported.  New releases of the addon were published today to repoint the existing Mezzmo Kodi addon clients to the [new repository](https://github.com/jbinkley60/MezzmoKodiPlugin).**
 
-Mezzmo and the Mezzmo Kodi Addon have a powerful set of search tools allowing you to customize what to search for, allowing searching of all metadata and a quick recall search feature. The settings Search tab has options for controlling the search features of the Mezzmo Kodi addon.  Beginning with version 2.2.0.1 of the Mezzmo Kodi Addon you can adjust the maximum number of search results returned by your Mezzmo server between 25-500 with 100 as the default.  If you have large TV series or similar and want to return all episodes you may want to adjust this higher than the default.  This setting value can be changed without restarting the addon. 
+Here are useful links to help with continuing support for the Mezzmo Kodi addon, channels and such which are supported by jbinkley60. 
 
-![search4](https://github.com/user-attachments/assets/40ace2ae-e9b0-4d00-a583-7d8a7a9d6089)
+[New Mezzmo Kodi Addon Wiki](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki)  <br>
 
+[New Mezzmo Kodi Addon GitHub Code Repository](https://github.com/jbinkley60/MezzmoKodiPlugin)    <br>
 
+The Kodi 18 version of the Mezzmo Kodi Addon which supports the new repository is [v1.2.0.7](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-18-v1.2.0.7) <br>
 
+The Kodi 19+ (currently 19-22) version of the Mezzmo Kodi Addon which supports the new repository is [v2.2.1.3](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-19-v2.2.1.3) <br>
 
-Starting with the Video option you can select what types of media and metadata will be included in a Mezzmo library searches.  The search history option selects how many prior searches you want the Mezzmo Kodi addon to retain for quick repeat searches.  If enabled you will see the search history when you click on the search [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions#folder-and-playlist-context-menu-additions) option.  
+If you have been taking regular Mezzmo Kodi addon updates via the repository these new releases will automatically be updated in your Kodi clients and you need to do nothing.  
 
-
-![search1](https://user-images.githubusercontent.com/63779136/164974156-dd8594bf-31fd-44a6-88f7-157971091ea2.jpg)
-
-Clicking on the Enter New Search option will bring up a keyboard for entering a new search.
-
-![search2](https://user-images.githubusercontent.com/63779136/164974217-e26f1d37-8b0b-4988-8521-f850dfe12091.jpg)
-
-Clicking on a prior search will execute the search again.  In this example I clicked on Simon Pegg and got a listing of all movies and TV shows he has starred in. This search came from the Mezzmo server and took approximately 2 seconds to display.
-
-![search3](https://user-images.githubusercontent.com/63779136/164974263-75970029-1a0f-42d5-bc60-3feaed384076.jpg)
+Over the next week or so I'll be moving the remaining repos, updating some links in the Wiki pages and more.  Support will still be available via the [Kodi forum](https://forum.kodi.tv/showthread.php?tid=366906) or via [GitHub](https://github.com/jbinkley60/MezzmoKodiPlugin/issues).  
 
 
 <br>
-<br> 
-
-
-
- 
+<br>
+<br>
+<br>
