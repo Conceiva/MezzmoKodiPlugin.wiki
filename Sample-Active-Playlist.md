@@ -1,28 +1,23 @@
-Mezzmo active playlist configuration
+### Update announcement January 24, 2025 
 
-![active_rock1](https://user-images.githubusercontent.com/63779136/229530659-b304f044-c739-48d3-beee-54f83fd59327.jpg)
+**Note that with the [recent announcement](http://forum.conceiva.com/forumdisplay.php/18-Mezzmo-News-amp-Announcements) from Mezzmo to stop the sale and support of Mezzmo at the end of February 2025, this Wiki and the Mezzmo Kodi addon repository are moving.  The Mezzmo Kodi addon will continue to be supported.  New releases of the addon were published today to repoint the existing Mezzmo Kodi addon clients to the [new repository](https://github.com/jbinkley60/MezzmoKodiPlugin).**
 
+Here are useful links to help with continuing support for the Mezzmo Kodi addon, channels and such which are supported by jbinkley60. 
 
-Rock Albums View by Artist
+[New Mezzmo Kodi Addon Wiki](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki)  <br>
 
-![active_rock2](https://user-images.githubusercontent.com/63779136/229530682-e015d13a-9631-428b-ad15-2c44e778dd17.jpg)
+[New Mezzmo Kodi Addon GitHub Code Repository](https://github.com/jbinkley60/MezzmoKodiPlugin)    <br>
 
+The Kodi 18 version of the Mezzmo Kodi Addon which supports the new repository is [v1.2.0.7](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-18-v1.2.0.7) <br>
 
-Artist view
+The Kodi 19+ (currently 19-22) version of the Mezzmo Kodi Addon which supports the new repository is [v2.2.1.3](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-19-v2.2.1.3) <br>
 
-![active_rock3](https://user-images.githubusercontent.com/63779136/229529009-fb238969-dc53-4fc5-963b-29cdc29a2b28.jpg)
+If you have been taking regular Mezzmo Kodi addon updates via the repository these new releases will automatically be updated in your Kodi clients and you need to do nothing.  
 
-Album view
-
-![active_rock5](https://user-images.githubusercontent.com/63779136/229529012-139c3739-064f-4d1e-98cc-bf2bcc7ec11c.jpg)
-
-Track view
-
-![active_rock6](https://user-images.githubusercontent.com/63779136/229529913-6b275901-ff70-427d-a8e9-f06e8de66cf6.jpg)
-
-Mezzmo inserting track numbers with Display Title feature
-
-![active_rock7](https://user-images.githubusercontent.com/63779136/229539796-e55b2b03-6acf-4ce9-82e1-b366c22219f0.jpg)
+Over the next week or so I'll be moving the remaining repos, updating some links in the Wiki pages and more.  Support will still be available via the [Kodi forum](https://forum.kodi.tv/showthread.php?tid=366906) or via [GitHub](https://github.com/jbinkley60/MezzmoKodiPlugin/issues).  
 
 
-
+<br>
+<br>
+<br>
+<br>
