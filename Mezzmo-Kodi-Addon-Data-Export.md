@@ -1,25 +1,23 @@
-### CSV Data Export
+### Update announcement January 24, 2025 
 
-Last updated October 9. 2022
+**Note that with the [recent announcement](http://forum.conceiva.com/forumdisplay.php/18-Mezzmo-News-amp-Announcements) from Mezzmo to stop the sale and support of Mezzmo at the end of February 2025, this Wiki and the Mezzmo Kodi addon repository are moving.  The Mezzmo Kodi addon will continue to be supported.  New releases of the addon were published today to repoint the existing Mezzmo Kodi addon clients to the [new repository](https://github.com/jbinkley60/MezzmoKodiPlugin).**
 
-The Mezzmo Kodi Addon maintains a database on Kodi for [Performance Logs & statistics](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Logs-&-Statistics).  These are available via the addon GUI accessible from the [Context Menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions) from any playlist or folder.  In addition the addon is syncing data between Mezzmo and the Kodi video database.  
+Here are useful links to help with continuing support for the Mezzmo Kodi addon, channels and such which are supported by jbinkley60. 
 
-The Mezzmo Kodi Addon provides the ability to export data from both its addon database and the Kodi Video / Music databases in a CSV format.  The export facility is accessible in the addon [settings Content Control](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control) tab.
+[New Mezzmo Kodi Addon Wiki](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki)  <br>
 
-![export1](https://user-images.githubusercontent.com/63779136/164063219-c4350eb6-d053-4afe-bd59-53db9309d615.jpg)
+[New Mezzmo Kodi Addon GitHub Code Repository](https://github.com/jbinkley60/MezzmoKodiPlugin)    <br>
 
+The Kodi 18 version of the Mezzmo Kodi Addon which supports the new repository is [v1.2.0.7](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-18-v1.2.0.7) <br>
 
-Selecting the Export Data from Database settings option will bring up a multi-selection list box.  You can select one, many or all database tables to export.
+The Kodi 19+ (currently 19-22) version of the Mezzmo Kodi Addon which supports the new repository is [v2.2.1.3](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-19-v2.2.1.3) <br>
 
-![export2](https://user-images.githubusercontent.com/63779136/164063296-4a5325a6-f052-4626-b822-d553915ecc55.jpg)
+If you have been taking regular Mezzmo Kodi addon updates via the repository these new releases will automatically be updated in your Kodi clients and you need to do nothing.  
 
-When complete you should receive a dialog box with a completion message and letting you know where the CSV files were stored.
-
-![export3](https://user-images.githubusercontent.com/63779136/164063325-8a060c65-c610-4256-9eeb-f00f3e3abc88.jpg)
-
-The files will be named:  Mezzmo + database + the table name + a time stamp equating to the current day time the CSV export was requested.  
-
-![export5](https://user-images.githubusercontent.com/63779136/194742715-891b9cb8-1656-40f4-a17f-568ea4102a46.jpg)
+Over the next week or so I'll be moving the remaining repos, updating some links in the Wiki pages and more.  Support will still be available via the [Kodi forum](https://forum.kodi.tv/showthread.php?tid=366906) or via [GitHub](https://github.com/jbinkley60/MezzmoKodiPlugin/issues).  
 
 
-<br> <br>
+<br>
+<br>
+<br>
+<br>
