@@ -1,28 +1,23 @@
-### Mezzmo Kodi Addon Logs & Statistics
+### Update announcement January 25, 2025 
 
-The Mezzmo Kodi addon offers a comprehensive set of logs and performance statistics to improve your Kodi and Mezzmo experience.  These logs and stats can be accessed via the [context menu](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Context-Menu-Additions) on any folder or playlist.  The initial dialog box allows you to select which logs or statistics you would like to view.  Note that the performance statistics must be enabled in the Mezzmo Kodi Addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#content-control). For the logs there is no more going into the Kodi.log file to see what is happening.  The addon settings offer an export utility for logs and stats to CSV files so you can run additional reports.  The CSV [export utility](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Data-Export) also allows for exporting all of your Mezzmo data in your Kodi database. 
+**Note that with the [recent announcement](http://forum.conceiva.com/forumdisplay.php/18-Mezzmo-News-amp-Announcements) from Mezzmo to stop the sale and support of Mezzmo at the end of February 2025, this Wiki and the Mezzmo Kodi addon repository are moving.  The Mezzmo Kodi addon will continue to be supported.  New releases of the addon were published today to repoint the existing Mezzmo Kodi addon clients to the [new repository](https://github.com/jbinkley60/MezzmoKodiPlugin).**
 
-![logs1](https://user-images.githubusercontent.com/63779136/164061475-4ee3556f-800b-4085-9695-fd60c75c54dc.jpg)
+Here are useful links to help with continuing support for the Mezzmo Kodi addon, channels and such which are supported by jbinkley60. 
 
+[New Mezzmo Kodi Addon Wiki](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki)  <br>
 
-The performance statistics maintain a history of your Mezzmo browsing measuring the time it takes Mezzmo to serve up your request and for Kodi to process it.  
+[New Mezzmo Kodi Addon GitHub Code Repository](https://github.com/jbinkley60/MezzmoKodiPlugin)    <br>
 
-![logs2](https://user-images.githubusercontent.com/63779136/164061510-64e64524-1898-4592-b99b-1fac251f9e56.jpg)
+The Kodi 18 version of the Mezzmo Kodi Addon which supports the new repository is [v1.2.0.7](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-18-v1.2.0.7) <br>
 
+The Kodi 19+ (currently 19-22) version of the Mezzmo Kodi Addon which supports the new repository is [v2.2.1.3](https://github.com/jbinkley60/MezzmoKodiPlugin/releases/tag/Kodi-19-v2.2.1.3) <br>
 
-The Mezzmo Kodi Addon sync logs record all sync activities.  This allows quick viewing of the health and status of the background Mezzmo sync process.
+If you have been taking regular Mezzmo Kodi addon updates via the repository these new releases will automatically be updated in your Kodi clients and you need to do nothing.  
 
-![logs3](https://user-images.githubusercontent.com/63779136/164061611-73e1b31a-01f8-4910-b8d5-c35f24232283.jpg)
-
-
-When duplicate logging is enabled you can see a history of all duplicate video files in your Mezzmo database each time the daily sync process runs.  This makes it easy to manage duplicate video files in your library.  
-
-![logs4](https://user-images.githubusercontent.com/63779136/164061659-3155c231-314b-4b77-be67-7393800ecdf6.jpg)
+Over the next week or so I'll be moving the remaining repos, updating some links in the Wiki pages and more.  Support will still be available via the [Kodi forum](https://forum.kodi.tv/showthread.php?tid=366906) or via [GitHub](https://github.com/jbinkley60/MezzmoKodiPlugin/issues).  
 
 
-The general logs record everything else not covered above that the addon does and monitors including the cache process, media starts / stops, addon startups / shutdowns and more.  
-
-![logs5](https://user-images.githubusercontent.com/63779136/164061712-f290c04a-3c0b-4474-af00-1322dd5c3718.jpg)
-
-
-<br>  <br>  <br>
+<br>
+<br>
+<br>
+<br>
